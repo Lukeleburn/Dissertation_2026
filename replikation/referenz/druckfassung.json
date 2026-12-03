@@ -1,0 +1,45 @@
+{
+  "Druckfassung": {
+    "Datum": "2026-12-03",
+    "Datei": "Die-vielen-Gesichter-der-Demokratie-Endfassung.pdf",
+    "SHA256": "c12811ffacb0ecb782db77ed17d78d6179df20aceed90f1572115648d24f6305",
+    "Seiten": 297,
+    "Fassungen_der_geaenderten_Druckquellen_SHA256": {
+      "final_chapters/01_einleitung.qmd": "c8198f74e955261643f394d6ffdaead5a9faadfefd493c637f549144b9c75951",
+      "final_chapters/02_forschungsueberblick.qmd": "dea74396e52309ffb290a1a177ec6d091731a60381ec843794662d09047cd640",
+      "final_chapters/04_faelle.qmd": "8b1a066b2e7efa67cb9ff58d33aff781dc10f8dbc8235b06ad04a07f27156735",
+      "final_chapters/lebenslauf.qmd": "ac12777f221d2665960e334efa5b6278a09de09dbae7366fda3219ad60299e0b"
+    },
+    "Quellenangaben_Kapitel_1_und_4": {
+      "V-Dem 16.0": "https://doi.org/10.23696/vdemds26",
+      "Manifesto 2025a": "https://doi.org/10.25522/manifesto.mpds.2025a"
+    }
+  },
+  "Pruefung_der_aktuellen_Druckfassung": {
+    "Vorgehen": "Erneuter vollständiger Buchsatz mit den aktuellen Manuskriptquellen und den Ergebnissen des vollständig geprüften Archivlaufs vom selben Tag. Die Modelle wurden für diesen Vergleich nicht erneut geschätzt.",
+    "Exakte_Tabellensaetze": 26,
+    "Exakte_Abbildungen": 40,
+    "Davon_PNG_bytegleich": 34,
+    "Davon_Vektorgrafiken_mit_identischen_Zeichenbefehlen_und_Text": 6,
+    "Seiten_textgleich": 297,
+    "Seiten_zeichenbefehle_identisch": 297,
+    "Seiten_pixelgleich_144_dpi": 297,
+    "Navigation_gleich": true,
+    "Interne_Verweise_ohne_Ziel": 0,
+    "PDF_bytegleich": false,
+    "Unterschiede_der_Dateien": "Erstellungszeitpunkt und interne PDF-Kennungen unterscheiden sich."
+  },
+  "Vollstaendiger_Archivlauf": {
+    "Datum": "2026-12-03",
+    "Erfolgreiche_Schritte": 54,
+    "RQ3_exakte_Schaetzwerte_und_Intervallgrenzen": 5010
+  },
+  "Vergleich_des_Online_Anhangs_im_Archivlauf": {
+    "SHA256_Referenz": "9a9ff3e367b65c46708282d7628b5adcc04fd3d03abe8ebb7c33b08749109d91",
+    "Objekte": 58,
+    "Objekte_mit_identischen_Daten": 58,
+    "Seiten": 74,
+    "Seiten_pixelgleich_144_dpi": 73,
+    "Ausnahme": "S25 auf PDF-Seite 35. Alle 32 Kontraste und ihre Intervalle stimmen überein. 0,415 % der Pixel der Quellgrafik weichen ab."
+  }
+}

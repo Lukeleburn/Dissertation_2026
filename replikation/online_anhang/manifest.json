@@ -1,0 +1,124 @@
+{
+  "figures": [
+    {
+      "number": "S1",
+      "study": "GRC_2019",
+      "caption": "Verteilung der posterioren Profilwahrscheinlichkeiten über alle Befragten in Griechenland (2019)"
+    },
+    {
+      "number": "S2",
+      "study": "GRC_2019",
+      "caption": "Verteilung der Profile in allen zweidimensionalen Raumkonfigurationen in Griechenland (2019)"
+    },
+    {
+      "number": "S3",
+      "study": "DEU_2021",
+      "caption": "Verteilung der posterioren Profilwahrscheinlichkeiten über alle Befragten in Deutschland (2021)"
+    },
+    {
+      "number": "S4",
+      "study": "DEU_2021",
+      "caption": "Verteilung der Profile in allen zweidimensionalen Raumkonfigurationen in Deutschland (2021)"
+    },
+    {
+      "number": "S5",
+      "study": "AUT_2017",
+      "caption": "Verteilung der posterioren Profilwahrscheinlichkeiten über alle Befragten in Österreich (2017)"
+    },
+    {
+      "number": "S6",
+      "study": "AUT_2017",
+      "caption": "Verteilung der Profile in allen zweidimensionalen Raumkonfigurationen in Österreich (2017)"
+    },
+    {
+      "number": "S7",
+      "study": "DEU_2021",
+      "caption": "Deskriptive Verteilungen politischer Involviertheit und Aufmerksamkeit nach Demokratieprofilen in Deutschland (2021)"
+    },
+    {
+      "number": "S8",
+      "study": "DEU_2021",
+      "caption": "Deskriptive Verteilungen systembezogener Einstellungen nach Demokratieprofilen in Deutschland (2021)"
+    },
+    {
+      "number": "S9",
+      "study": "DEU_2021",
+      "caption": "Deskriptive Verteilungen von Policy-Einstellungen nach Demokratieprofilen in Deutschland (2021)"
+    },
+    {
+      "number": "S10",
+      "study": "DEU_2021",
+      "caption": "Deskriptive Verteilungen nativistischer Einstellungen nach Demokratieprofilen in Deutschland (2021)"
+    },
+    {
+      "number": "S11",
+      "study": "DEU_2021",
+      "caption": "Durchschnittliche Bewertungen der politischen Parteien nach Demokratieprofilen in Deutschland (2021)"
+    },
+    {
+      "number": "S12",
+      "study": "DEU_2021",
+      "caption": "Deskriptive Verteilungen von Parteinähe, Stärke der Parteinähe, Wahlbeteiligung und Parteiwechsel nach Demokratieprofilen in Deutschland (2021), demographisch gewichtet"
+    },
+    {
+      "number": "S13",
+      "study": "AUT_2017",
+      "caption": "Deskriptive Verteilungen politischer Involviertheit und Aufmerksamkeit nach Demokratieprofilen in Österreich (2017)"
+    },
+    {
+      "number": "S14",
+      "study": "AUT_2017",
+      "caption": "Deskriptive Verteilungen systembezogener Einstellungen nach Demokratieprofilen in Österreich (2017)"
+    },
+    {
+      "number": "S15",
+      "study": "AUT_2017",
+      "caption": "Deskriptive Verteilungen von Policy-Einstellungen nach Demokratieprofilen in Österreich (2017)"
+    },
+    {
+      "number": "S16",
+      "study": "AUT_2017",
+      "caption": "Deskriptive Verteilungen nativistischer Einstellungen nach Demokratieprofilen in Österreich (2017)"
+    },
+    {
+      "number": "S17",
+      "study": "AUT_2017",
+      "caption": "Durchschnittliche Bewertungen der politischen Parteien nach Demokratieprofilen in Österreich (2017)"
+    },
+    {
+      "number": "S18",
+      "study": "AUT_2017",
+      "caption": "Deskriptive Verteilungen von Parteinähe, Stärke der Parteinähe, Wahlbeteiligung und Parteiwechsel nach Demokratieprofilen in Österreich (2017), demographisch gewichtet"
+    },
+    {
+      "number": "S19",
+      "study": "GRC_2019",
+      "caption": "Deskriptive Verteilungen politischer Involviertheit und Aufmerksamkeit nach Demokratieprofilen in Griechenland (2019)"
+    },
+    {
+      "number": "S20",
+      "study": "GRC_2019",
+      "caption": "Deskriptive Verteilungen systembezogener Einstellungen nach Demokratieprofilen in Griechenland (2019)"
+    },
+    {
+      "number": "S21",
+      "study": "GRC_2019",
+      "caption": "Deskriptive Verteilungen von Policy-Einstellungen nach Demokratieprofilen in Griechenland (2019)"
+    },
+    {
+      "number": "S22",
+      "study": "GRC_2019",
+      "caption": "Deskriptive Verteilungen nativistischer Einstellungen nach Demokratieprofilen in Griechenland (2019)"
+    },
+    {
+      "number": "S23",
+      "study": "GRC_2019",
+      "caption": "Durchschnittliche Bewertungen der politischen Parteien nach Demokratieprofilen in Griechenland (2019)"
+    },
+    {
+      "number": "S24",
+      "study": "GRC_2019",
+      "caption": "Deskriptive Verteilungen von Parteinähe, Stärke der Parteinähe, Wahlbeteiligung und Parteiwechsel nach Demokratieprofilen in Griechenland (2019), demographisch gewichtet"
+    }
+  ]
+}

@@ -1,0 +1,21 @@
+bereich,land,einheit,anzahl_kontraste,gleiches_vorzeichen,modal_betrag_kleiner,ki_null_nur_ein_verfahren,ki_auf_entgegengesetzten_seiten,mediane_absolute_verschiebung,groesste_absolute_verschiebung
+Soziodemografie,Gesamt,Prozentpunkte,106,94,84,9,0,1.5162740933915644,15.8414090131538
+Soziodemografie,AUT,Prozentpunkte,40,34,32,3,0,1.874615335656489,13.546724074850793
+Politische Einstellungen,Gesamt,Prozentpunkte,130,122,103,14,0,1.2412357479520377,9.081421629967256
+Politische Einstellungen,AUT,Prozentpunkte,52,48,40,8,0,1.5016945937315764,9.081421629967256
+Soziodemografie,DEU,Prozentpunkte,33,31,25,1,0,1.232824205836911,15.609121497841706
+Politische Einstellungen,DEU,Prozentpunkte,39,38,30,2,0,1.0256822758359383,4.635790744297518
+Soziodemografie,GRC,Prozentpunkte,33,29,27,5,0,2.4941375766643965,15.8414090131538
+Politische Einstellungen,GRC,Prozentpunkte,39,36,33,4,0,1.5435674005521758,5.4355184215172265
+Parteiangabe,Gesamt,Prozentpunkte,213,194,142,42,0,1.5492591934375424,15.990405260704845
+Parteiangabe,AUT,Prozentpunkte,87,74,59,20,0,1.6603346865388744,15.990405260704845
+Parteiangabe,DEU,Prozentpunkte,64,64,46,13,0,1.5682807195243007,6.615175852155948
+Parteiangabe,GRC,Prozentpunkte,62,56,37,9,0,1.2568971434756249,15.444796649387769
+Polarisierung als Ergebnis,Gesamt,Skalenpunkte,21,21,21,2,0,0.24202306900112203,1.3290511506121
+Polarisierung als Ergebnis,AUT,Skalenpunkte,9,9,9,1,0,0.363767363380323,1.3290511506121
+Polarisierung als Prädiktor,Gesamt,Prozentpunkte,30,28,25,5,0,0.9442106437208762,3.29966886948944
+Polarisierung als Prädiktor,AUT,Prozentpunkte,12,10,10,3,0,0.7793802526621201,3.29966886948944
+Polarisierung als Ergebnis,DEU,Skalenpunkte,6,6,6,1,0,0.21337558770987952,0.40658036034823586
+Polarisierung als Prädiktor,DEU,Prozentpunkte,9,9,8,2,0,1.84092291626152,3.0902034340205606
+Polarisierung als Ergebnis,GRC,Skalenpunkte,6,6,6,0,0,0.169003065934056,0.3422418356612502
+Polarisierung als Prädiktor,GRC,Prozentpunkte,9,9,7,0,0,0.81992941134353,1.8125220095537098

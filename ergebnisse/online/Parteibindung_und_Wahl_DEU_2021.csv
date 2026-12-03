@@ -1,0 +1,34 @@
+study,class,profile,variable,category,assignment_method,weighted_count,n_unweighted,n_contributing
+DEU_2021,1,anti-populistische Pragmatiker,close_to_any_party,Keiner Partei nahe,posterior,289.28344147381955,,1618
+DEU_2021,1,anti-populistische Pragmatiker,close_to_any_party,Mindestens einer Partei nahe,posterior,350.94637549068705,,1123
+DEU_2021,2,exklusionistisch neigende Populisten,close_to_any_party,Keiner Partei nahe,posterior,583.6940954684177,,1618
+DEU_2021,2,exklusionistisch neigende Populisten,close_to_any_party,Mindestens einer Partei nahe,posterior,167.14017315539422,,1123
+DEU_2021,3,pragmatisch geneigte Grauzone,close_to_any_party,Keiner Partei nahe,posterior,811.4226671932186,,1618
+DEU_2021,3,pragmatisch geneigte Grauzone,close_to_any_party,Mindestens einer Partei nahe,posterior,533.2027973554019,,1123
+DEU_2021,1,anti-populistische Pragmatiker,close_party_strength,Nicht sehr nahe,hard,57.057166037840965,68,
+DEU_2021,1,anti-populistische Pragmatiker,close_party_strength,Sehr nahe,hard,173.1916801649922,208,
+DEU_2021,1,anti-populistische Pragmatiker,close_party_strength,Ziemlich nahe,hard,332.7986124401182,396,
+DEU_2021,2,exklusionistisch neigende Populisten,close_party_strength,Nicht sehr nahe,hard,16.450613228424558,19,
+DEU_2021,2,exklusionistisch neigende Populisten,close_party_strength,Sehr nahe,hard,191.61096938691657,184,
+DEU_2021,2,exklusionistisch neigende Populisten,close_party_strength,Ziemlich nahe,hard,191.07894092457693,162,
+DEU_2021,3,pragmatisch geneigte Grauzone,close_party_strength,Nicht sehr nahe,hard,55.72915311627723,56,
+DEU_2021,3,pragmatisch geneigte Grauzone,close_party_strength,Sehr nahe,hard,420.4848146854766,407,
+DEU_2021,3,pragmatisch geneigte Grauzone,close_party_strength,Ziemlich nahe,hard,635.6315425226319,624,
+DEU_2021,1,anti-populistische Pragmatiker,turnout_main,99,posterior,3.354429110464514,,13
+DEU_2021,1,anti-populistische Pragmatiker,turnout_main,Gewählt,posterior,628.7210067971901,,2619
+DEU_2021,1,anti-populistische Pragmatiker,turnout_main,Nicht gewählt,posterior,11.247094145686985,,110
+DEU_2021,1,anti-populistische Pragmatiker,turnout_main,Refused,posterior,0.7997233816180258,,6
+DEU_2021,2,exklusionistisch neigende Populisten,turnout_main,99,posterior,2.6906590239324832,,13
+DEU_2021,2,exklusionistisch neigende Populisten,turnout_main,Gewählt,posterior,672.2329085544517,,2619
+DEU_2021,2,exklusionistisch neigende Populisten,turnout_main,Nicht gewählt,posterior,75.32786363421164,,110
+DEU_2021,2,exklusionistisch neigende Populisten,turnout_main,Refused,posterior,1.7287645158122749,,6
+DEU_2021,3,pragmatisch geneigte Grauzone,turnout_main,99,posterior,9.273797442113588,,13
+DEU_2021,3,pragmatisch geneigte Grauzone,turnout_main,Gewählt,posterior,1280.462139752659,,2619
+DEU_2021,3,pragmatisch geneigte Grauzone,turnout_main,Nicht gewählt,posterior,55.221019006708744,,110
+DEU_2021,3,pragmatisch geneigte Grauzone,turnout_main,Refused,posterior,6.940594635155862,,6
+DEU_2021,1,anti-populistische Pragmatiker,vote_same_party,Gleiche Partei gewählt,posterior,323.47360281742374,,1204
+DEU_2021,1,anti-populistische Pragmatiker,vote_same_party,Partei gewechselt,posterior,226.39994960987622,,889
+DEU_2021,2,exklusionistisch neigende Populisten,vote_same_party,Gleiche Partei gewählt,posterior,233.16324672770176,,1204
+DEU_2021,2,exklusionistisch neigende Populisten,vote_same_party,Partei gewechselt,posterior,204.53626952217442,,889
+DEU_2021,3,pragmatisch geneigte Grauzone,vote_same_party,Gleiche Partei gewählt,posterior,545.4497186182956,,1204
+DEU_2021,3,pragmatisch geneigte Grauzone,vote_same_party,Partei gewechselt,posterior,419.7187579739569,,889

@@ -1,0 +1,749 @@
+```{r}
+#| label: setup-tables-analysis-i
+#| include: false
+
+library(readr)
+library(dplyr)
+library(knitr)
+library(kableExtra)
+library(stringr)
+library(here)
+library(flextable)
+
+is_word_output <- function() {
+  identical(knitr::pandoc_to(), "docx")
+}
+
+word_table <- function(data,
+                       widths,
+                       left_columns = 1,
+                       font_size = 8,
+                       note = NULL) {
+  out <- flextable::flextable(as.data.frame(data)) |>
+    flextable::theme_booktabs() |>
+    flextable::font(fontname = "Garamond", part = "all") |>
+    flextable::fontsize(size = font_size, part = "body") |>
+    flextable::fontsize(size = font_size, part = "header") |>
+    flextable::bold(part = "header", bold = TRUE) |>
+    flextable::align(align = "right", part = "body") |>
+    flextable::align(j = left_columns, align = "left", part = "body") |>
+    flextable::align(align = "center", part = "header") |>
+    flextable::valign(valign = "center", part = "all") |>
+    flextable::padding(
+      padding.top = 2,
+      padding.bottom = 2,
+      padding.left = 2,
+      padding.right = 2,
+      part = "all"
+    ) |>
+    flextable::width(j = seq_along(widths), width = widths) |>
+    flextable::set_table_properties(
+      layout = "fixed",
+      width = 1,
+      opts_word = list(split = FALSE)
+    )
+
+  if (!is.null(note)) {
+    note <- paste(note, collapse = " ")
+  }
+
+  if (!is.null(note) && nzchar(note)) {
+    out <- out |>
+      flextable::add_footer_lines(values = paste0("Hinweis: ", note)) |>
+      flextable::font(fontname = "Garamond", part = "footer") |>
+      flextable::fontsize(size = 7, part = "footer") |>
+      flextable::align(align = "left", part = "footer")
+  }
+
+  out
+}
+
+word_table_output <- function(table) {
+  knitr::asis_output(
+    flextable:::knit_to_wml(
+      table,
+      bookdown = FALSE,
+      quarto = TRUE
+    )
+  )
+}
+
+reli_vali_csv_dir <- here(
+  "outputs",
+  "reli_vali_DE_v3_CFA_tables_wide",
+  "csv"
+)
+
+h12_tables_dir <- here(
+  "outputs",
+  "reli_vali_DE_v3_CFA_tables_wide",
+  "02_B_robustness_h1",
+  "h1_2_empirical_relevance",
+  "tables"
+)
+
+render_efa_table <- function(file,
+                             item_col = c("item_short", "item_label"),
+                             item_width = "9.5cm",
+                             code_width = "1.0cm",
+                             factor_width = "1.05cm",
+                             tabcolsep = "4pt",
+                             font_size = 8,
+                             include_summary = TRUE,
+                             include_note = TRUE,
+                             primary_threshold = 0.30,
+                             cross_threshold = 0.40,
+                             show_item_short = TRUE,
+                             construct_width = NULL) {
+
+  item_col <- match.arg(item_col)
+
+  tab <- readr::read_csv(
+    file.path(reli_vali_csv_dir, file),
+    col_types = readr::cols(.default = readr::col_character()),
+    show_col_types = FALSE
+  ) %>%
+    dplyr::mutate(
+      row_type = as.character(row_type),
+      item_label = stringr::str_replace_all(item_label, "rekodiert", "recodiert"),
+      is_summary = row_type == "eigenvalue" |
+        stringr::str_detect(row_type, "^_variance"),
+      dplyr::across(
+        dplyr::any_of(c("EXCL", "POPU", "PRG")),
+        ~ readr::parse_number(.x)
+      )
+    )
+
+  loading_rows <- tab %>%
+    dplyr::filter(row_type == "loading") %>%
+    dplyr::mutate(
+      construct_display = dplyr::case_when(
+        construct == "Exklusionistische Demokratie" ~
+          "Exklusionistische Perspektive auf Demokratie",
+        construct == "Populistische Demokratie" ~
+          "Populistische Perspektive auf Demokratie",
+        construct == "Pragmatische Demokratie" ~
+          "Pragmatische Perspektive auf Demokratie",
+        TRUE ~ construct
+      )
+    )
+
+  construct_order <- unique(loading_rows$construct)
+
+  grouped_rows <- purrr::map_dfr(
+    construct_order,
+    function(k) {
+
+      item_rows <- loading_rows %>%
+        dplyr::filter(construct == k)
+
+      header_row <- item_rows[1, ] %>%
+        dplyr::mutate(
+          row_type = "group",
+          item_short = "",
+          item_label = paste0(
+            "\\rule{0pt}{2.6ex}\\textbf{",
+            dplyr::first(construct_display),
+            "}"
+          ),
+          primary_factor = NA_character_,
+          EXCL = NA_real_,
+          POPU = NA_real_,
+          PRG = NA_real_
+        )
+
+      dplyr::bind_rows(
+        header_row,
+        item_rows
+      )
+    }
+  )
+
+  summary_rows <- tab %>%
+    dplyr::filter(include_summary & is_summary) %>%
+    dplyr::mutate(
+      construct_display = "",
+      item_short = "",
+      item_label = dplyr::case_when(
+        row_type == "eigenvalue" ~ "\\rule{0pt}{2.6ex}Eigenwert",
+        is_summary ~ "Erklärte Varianz (\\%)",
+        TRUE ~ item_label
+      ),
+      construct = "",
+      primary_factor = NA_character_
+    )
+
+  tab_show <- dplyr::bind_rows(grouped_rows, summary_rows)
+
+  if (is_word_output()) {
+    word_rows <- tab_show %>%
+      dplyr::transmute(
+        Item = item_short,
+        Itemformulierung = dplyr::case_when(
+          row_type == "group" ~ construct_display,
+          row_type == "loading" ~ .data[[item_col]],
+          row_type == "eigenvalue" ~ "Eigenwert",
+          is_summary ~ "Erklärte Varianz (%)",
+          TRUE ~ item_label
+        ),
+        EXCL = dplyr::if_else(is.na(EXCL), "", sprintf("%.3f", EXCL)),
+        POPU = dplyr::if_else(is.na(POPU), "", sprintf("%.3f", POPU)),
+        PRG = dplyr::if_else(is.na(PRG), "", sprintf("%.3f", PRG))
+      )
+
+    out_word <- word_table(
+      word_rows,
+      widths = c(0.48, 3.64, 0.66, 0.66, 0.66),
+      left_columns = c(1, 2),
+      font_size = max(font_size, 7.5),
+      note = efa_note <- paste(
+        "Rotation: oblique Target-Rotation.",
+        "Die Faktoren dürfen korrelieren; zugleich wird die Lösung an der theoretisch erwarteten Itemstruktur orientiert.",
+        "Faktorladungen geben Stärke und Richtung des Zusammenhangs zwischen Item und Faktor an.",
+        paste0("Fett = Primärladung mit |λ| ≥ ", sprintf("%.2f", primary_threshold), "."),
+        paste0("Kursiv = Kreuzladung mit |λ| ≥ ", sprintf("%.2f", cross_threshold), ".")
+      )
+    )
+
+    group_rows <- which(tab_show$row_type == "group")
+    if (length(group_rows) > 0) {
+      out_word <- flextable::bold(out_word, i = group_rows, part = "body")
+    }
+
+    for (factor_name in c("EXCL", "POPU", "PRG")) {
+      factor_column <- match(factor_name, names(word_rows))
+      primary_rows <- which(
+        tab_show$row_type == "loading" &
+          tab_show$primary_factor == factor_name &
+          abs(tab_show[[factor_name]]) >= primary_threshold
+      )
+      cross_rows <- which(
+        tab_show$row_type == "loading" &
+          tab_show$primary_factor != factor_name &
+          abs(tab_show[[factor_name]]) >= cross_threshold
+      )
+      if (length(primary_rows) > 0) {
+        out_word <- flextable::bold(
+          out_word,
+          i = primary_rows,
+          j = factor_column,
+          part = "body"
+        )
+      }
+      if (length(cross_rows) > 0) {
+        out_word <- flextable::italic(
+          out_word,
+          i = cross_rows,
+          j = factor_column,
+          part = "body"
+        )
+      }
+    }
+
+    return(word_table_output(out_word))
+  }
+
+  format_loading_cell <- function(x, factor_name, primary_factor, row_type) {
+    mapply(
+      FUN = function(xx, pf, rt) {
+
+        if (is.na(xx)) return("")
+
+        value <- sprintf("%.3f", xx)
+
+        is_loading <- rt == "loading"
+
+        is_primary <- is_loading &&
+          !is.na(pf) &&
+          pf == factor_name &&
+          abs(xx) >= primary_threshold
+
+        is_cross <- is_loading &&
+          !is.na(pf) &&
+          pf != factor_name &&
+          abs(xx) >= cross_threshold
+
+        kableExtra::cell_spec(
+          value,
+          format = "latex",
+          bold = is_primary,
+          italic = is_cross,
+          escape = FALSE
+        )
+      },
+      x,
+      primary_factor,
+      row_type,
+      USE.NAMES = FALSE
+    )
+  }
+
+  tab_show <- tab_show %>%
+    dplyr::mutate(
+      EXCL = format_loading_cell(EXCL, "EXCL", primary_factor, row_type),
+      POPU = format_loading_cell(POPU, "POPU", primary_factor, row_type),
+      PRG  = format_loading_cell(PRG,  "PRG",  primary_factor, row_type)
+    )
+
+  if (show_item_short) {
+
+    tab_show <- tab_show %>%
+      dplyr::transmute(
+        Item = item_short,
+        Itemformulierung = dplyr::case_when(
+          row_type == "loading" ~ .data[[item_col]],
+          TRUE ~ item_label
+        ),
+        EXCL = EXCL,
+        POPU = POPU,
+        PRG  = PRG
+      )
+
+    factor_align <- paste0(
+      ">{\\raggedleft\\arraybackslash}p{",
+      factor_width,
+      "}"
+    )
+
+    align_vec <- c(
+      paste0("p{", code_width, "}"),
+      paste0("p{", item_width, "}"),
+      factor_align, factor_align, factor_align
+    )
+
+    col_names <- c("Item", "Itemformulierung", "EXCL", "POPU", "PRG")
+
+  } else {
+
+    tab_show <- tab_show %>%
+      dplyr::transmute(
+        Item = dplyr::case_when(
+          row_type == "loading" ~ .data[[item_col]],
+          TRUE ~ item_label
+        ),
+        EXCL = EXCL,
+        POPU = POPU,
+        PRG  = PRG
+      )
+
+    align_vec <- c(
+      paste0("p{", item_width, "}"),
+      "r", "r", "r"
+    )
+
+    col_names <- c("Item", "EXCL", "POPU", "PRG")
+  }
+
+    efa_note <- paste(
+    "Rotation: oblique Target-Rotation.",
+    "Die Faktoren dürfen korrelieren; zugleich wird die Lösung an der theoretisch erwarteten Itemstruktur orientiert.",
+    "Faktorladungen geben Stärke und Richtung des Zusammenhangs zwischen Item und Faktor an.",
+    paste0("Fett = Primärladung mit |λ| ≥ ", sprintf("%.2f", primary_threshold), "."),
+    paste0("Kursiv = Kreuzladung mit |λ| ≥ ", sprintf("%.2f", cross_threshold), ".")
+  )
+
+  out <- tab_show %>%
+    druck_kbl(
+      format = "latex",
+      booktabs = TRUE,
+      longtable = FALSE,
+      align = align_vec,
+      col.names = col_names,
+      escape = FALSE,
+      linesep = ""
+    ) %>%
+    kableExtra::kable_styling(
+      font_size = font_size,
+      full_width = FALSE,
+      position = "center"
+    )
+
+  if (include_note) {
+    out <- out %>%
+      kableExtra::footnote(
+        general = efa_note,
+        general_title = "Hinweis: ",
+        footnote_as_chunk = TRUE,
+        threeparttable = TRUE,
+        fixed_small_size = TRUE,
+        escape = TRUE
+      )
+  }
+
+  out_latex <- paste0(
+    "\\begingroup\n",
+    "\\setlength{\\tabcolsep}{", tabcolsep, "}\n",
+    as.character(out),
+    "\n\\endgroup"
+  )
+
+  knitr::asis_output(out_latex)
+}
+
+render_h12_raw_scaled_distribution_table <- function(
+    study_label_keep,
+    raw_file = "h1_2_raw_indices_long.csv",
+    scaled_file = "h1_2_scaled_midpoint_scores_long.csv",
+    midpoint_file = "h1_2_raw_index_summary.csv",
+    font_size = 7.5,
+    tabcolsep = "4pt") {
+
+  number_fmt <- function(x, digits = 2) {
+    x <- dplyr::if_else(
+      abs(as.numeric(x)) < 0.5 * 10^(-digits),
+      0,
+      as.numeric(x)
+    )
+    out <- sprintf(paste0("%.", digits, "f"), as.numeric(x))
+    stringr::str_replace_all(out, stringr::fixed("."), ",")
+  }
+
+  percent_fmt <- function(x) {
+    paste0(number_fmt(100 * x, 1), " %")
+  }
+
+  summarise_distribution <- function(dat, value_col, metric, metric_order) {
+    dat %>%
+      dplyr::group_by(
+        study,
+        study_label,
+        construct_key,
+        construct
+      ) %>%
+      dplyr::summarise(
+        n = sum(!is.na(.data[[value_col]])),
+        mean = mean(.data[[value_col]], na.rm = TRUE),
+        sd = stats::sd(.data[[value_col]], na.rm = TRUE),
+        median = stats::median(.data[[value_col]], na.rm = TRUE),
+        q10 = stats::quantile(.data[[value_col]], 0.10, na.rm = TRUE),
+        q25 = stats::quantile(.data[[value_col]], 0.25, na.rm = TRUE),
+        q75 = stats::quantile(.data[[value_col]], 0.75, na.rm = TRUE),
+        q90 = stats::quantile(.data[[value_col]], 0.90, na.rm = TRUE),
+        share_above_zero = dplyr::if_else(
+          metric_order == 2L,
+          mean(.data[[value_col]] > 0, na.rm = TRUE),
+          NA_real_
+        ),
+        .groups = "drop"
+      ) %>%
+      dplyr::mutate(
+        metric = metric,
+        metric_order = metric_order
+      )
+  }
+
+  raw_tab <- readr::read_csv(
+    file.path(h12_tables_dir, raw_file),
+    show_col_types = FALSE
+  ) %>%
+    dplyr::filter(study_label == study_label_keep) %>%
+    summarise_distribution("raw_index", "Rohindex", 1L)
+
+  scaled_tab <- readr::read_csv(
+    file.path(h12_tables_dir, scaled_file),
+    show_col_types = FALSE
+  ) %>%
+    dplyr::filter(study_label == study_label_keep) %>%
+    summarise_distribution("scaled_midpoint", "Transformiert", 2L)
+
+  construct_order <- c("EXCL", "POPU", "PRG")
+
+  tab <- dplyr::bind_rows(raw_tab, scaled_tab) %>%
+    dplyr::mutate(
+      construct_order = match(construct_key, construct_order)
+    ) %>%
+    dplyr::arrange(construct_order, metric_order) %>%
+    dplyr::group_by(construct_key) %>%
+    dplyr::mutate(
+      construct_display = dplyr::if_else(
+        dplyr::row_number() == 1L,
+        construct,
+        ""
+      )
+    ) %>%
+    dplyr::ungroup() %>%
+    dplyr::transmute(
+      Konstrukt = stringr::str_replace(construct_display, "Anti-elitistische", "Anti-elitäre"),
+      Metrik = metric,
+      N = as.integer(n),
+      `M (SD)` = paste0(number_fmt(mean), " (", number_fmt(sd), ")"),
+      `Median [Q1; Q3]` = paste0(
+        number_fmt(median),
+        " [", number_fmt(q25), "; ", number_fmt(q75), "]"
+      ),
+      `P10--P90` = paste0(number_fmt(q10), "--", number_fmt(q90)),
+      `Anteil > 0` = dplyr::if_else(
+        metric_order == 2L,
+        percent_fmt(share_above_zero),
+        "–"
+      )
+    )
+
+  raw_midpoints <- readr::read_csv(
+    file.path(h12_tables_dir, midpoint_file),
+    show_col_types = FALSE
+  ) %>%
+    dplyr::filter(study_label == study_label_keep) %>%
+    dplyr::mutate(
+      construct_order = match(construct_key, construct_order)
+    ) %>%
+    dplyr::arrange(construct_order) %>%
+    dplyr::transmute(
+      midpoint_text = paste0(stringr::str_replace(construct, "Anti-elitistische", "Anti-elitäre"), " = ", number_fmt(raw_midpoint))
+    ) %>%
+    dplyr::pull(midpoint_text)
+
+  note <- paste(
+    "Rohindex: Mittelwert der jeweils zugeordneten Items auf ihren ursprünglichen Antwortskalen;",
+    paste0(
+      "theoretische Mittelpunkte: ",
+      paste(raw_midpoints, collapse = "; "),
+      "."
+    ),
+    "Transformiert: Mittelwert der zuvor itemweise auf den Wertebereich von -1 bis +1 übertragenen Werte; 0 bezeichnet die theoretische Mitte.",
+    "Q1/Q3: 25./75. Perzentil; P10/P90: 10./90. Perzentil.",
+    "Der Anteil über 0 bezieht sich nur auf die transformierten Werte."
+  )
+
+  if (is_word_output()) {
+    return(
+      word_table_output(
+        word_table(
+          tab,
+          widths = c(1.55, 0.72, 0.45, 1.00, 1.25, 0.63, 0.50),
+          left_columns = c(1, 2),
+          font_size = max(font_size, 7.5),
+          note = note
+        )
+      )
+    )
+  }
+
+  right_col <- function(width) {
+    paste0(
+      ">{\\raggedleft\\arraybackslash}p{",
+      width,
+      "}"
+    )
+  }
+
+  out <- tab %>%
+    druck_kbl(
+      format = "latex",
+      booktabs = TRUE,
+      longtable = FALSE,
+      align = c(
+        "p{4.15cm}",
+        "p{1.7cm}",
+        right_col("0.6cm"),
+        right_col("1.45cm"),
+        right_col("2.1cm"),
+        right_col("1.35cm"),
+        right_col("1.39cm")
+      ),
+      escape = TRUE,
+      linesep = c("", "\\addlinespace[0.35em]")
+    ) %>%
+    kableExtra::kable_styling(
+      font_size = font_size,
+      full_width = FALSE,
+      position = "center"
+    ) %>%
+    kableExtra::footnote(
+      general = note,
+      general_title = "Hinweis: ",
+      footnote_as_chunk = TRUE,
+      threeparttable = TRUE,
+      fixed_small_size = TRUE,
+      escape = TRUE
+    )
+
+  out_latex <- paste0(
+    "\\begingroup\n",
+    "\\setlength{\\tabcolsep}{", tabcolsep, "}\n",
+    as.character(out),
+    "\n\\endgroup"
+  )
+
+  knitr::asis_output(out_latex)
+}
+```
+
+```{r}
+#| label: tbl-itemzuordnung-demokratieperspektiven
+#| tbl-cap: "Zuordnung der Items zu den drei Demokratieperspektiven"
+#| results: asis
+
+item_assignment <- tibble::tribble(
+  ~`Exklusionistische Perspektive`,
+  ~`Populistische Perspektive`,
+  ~`Pragmatische Perspektive`,
+
+  "\\textbf{EXCL1} Mehrheit soll sich gegenüber Minderheiten durchsetzen (recodiert)",
+  "\\textbf{POPU1} Das Volk, nicht Politiker, soll Politik bestimmen (recodiert)",
+  "\\textbf{PRG1} Ablehnung von: Kompromiss bedeutet Verrat an eigenen Prinzipien",
+
+  "\\textbf{EXCL2} Minderheiten sollen sich nationalen Gepflogenheiten anpassen (recodiert)",
+  "\\textbf{POPU2} Politiker kümmern sich nicht um die Menschen (recodiert)",
+  "\\textbf{PRG2} Es macht einen großen Unterschied, wer politische Macht ausübt",
+
+  "\\textbf{EXCL3} Befolgung nationaler Gepflogenheiten ist wichtig (recodiert)",
+  "\\textbf{POPU3} Politiker dienen nur Reichen und Mächtigen (recodiert)",
+  "\\textbf{PRG3} Wählen macht einen Unterschied",
+
+  "\\textbf{EXCL4} Einwanderer schaden der nationalen Kultur (recodiert)",
+  "\\textbf{POPU4} Politische Korruption ist weit verbreitet (recodiert)",
+  "\\textbf{PRG4} Die meisten Politiker sind vertrauenswürdig (recodiert)",
+
+  "\\textbf{EXCL5} Im Land geboren zu sein ist wichtig (recodiert)",
+  "\\textbf{POPU5} Politiker sind das Hauptproblem (recodiert)",
+  ""
+)
+
+if (is_word_output()) {
+  item_assignment_word <- item_assignment %>%
+    dplyr::mutate(
+      dplyr::across(
+        dplyr::everything(),
+        ~ stringr::str_replace_all(.x, "\\\\textbf\\{([^}]+)\\}", "\\1")
+      )
+    )
+
+  word_table_output(
+    word_table(
+      item_assignment_word,
+      widths = c(2.03, 2.03, 2.04),
+      left_columns = 1:3,
+      font_size = 8.2,
+      note = "Quelle: CSES5 (2023); eigene Übersetzung der Items."
+    )
+  )
+} else {
+  out <- item_assignment %>%
+    druck_kbl(
+      format = "latex",
+      booktabs = TRUE,
+      longtable = FALSE,
+      align = c("p{4.74cm}", "p{4.74cm}", "p{4.74cm}"),
+      escape = FALSE
+    ) %>%
+    kableExtra::kable_styling(
+      font_size = 9,
+      full_width = FALSE,
+      position = "center",
+      latex_options = "HOLD_position"
+    ) %>%
+    kableExtra::footnote(
+      general = "Quelle: CSES5 (2023); eigene Übersetzung der Items.",
+      general_title = "",
+      footnote_as_chunk = TRUE,
+      threeparttable = TRUE,
+      fixed_small_size = TRUE,
+      escape = TRUE
+    )
+
+  out_latex <- paste0(
+    "\\begingroup\n",
+    "\\setlength{\\tabcolsep}{4pt}\n",
+    as.character(out),
+    "\n\\endgroup"
+  )
+
+  knitr::asis_output(out_latex)
+}
+```
+
+```{r}
+#| label: tbl-efaot-aut
+#| tbl-cap: "Explorative Faktorenanalyse mit obliquer Target-Rotation in Österreich (2017)"
+#| results: asis
+
+render_efa_table(
+  "efa_target_labels_AUT_2017.csv",
+  item_col = "item_label",
+  item_width = "9.5cm",
+  code_width = "1.0cm",
+  factor_width = "1.05cm",
+  tabcolsep = "4pt",
+  font_size = 7.5,
+  primary_threshold = 0.30,
+  cross_threshold = 0.40,
+  show_item_short = TRUE
+)
+```
+
+```{r}
+#| label: tbl-rohwerte-aut
+#| tbl-cap: "Verteilung der Rohindizes und skalenmittig transformierten Konstruktwerte in Österreich (2017)"
+#| tbl-pos: "!htbp"
+#| results: asis
+
+render_h12_raw_scaled_distribution_table(
+  study_label_keep = "Österreich 2017",
+  font_size = 7.5,
+  tabcolsep = "4pt"
+)
+```
+
+```{r}
+#| label: tbl-efaot-grc
+#| tbl-cap: "Explorative Faktorenanalyse mit obliquer Target-Rotation in Griechenland (2019)"
+#| results: asis
+
+render_efa_table(
+  "efa_target_labels_GRC_2019.csv",
+  item_col = "item_label",
+  item_width = "9.5cm",
+  code_width = "1.0cm",
+  factor_width = "1.05cm",
+  tabcolsep = "4pt",
+  font_size = 7.5,
+  primary_threshold = 0.30,
+  cross_threshold = 0.40,
+  show_item_short = TRUE
+)
+```
+
+```{r}
+#| label: tbl-rohwerte-grc
+#| tbl-pos: "!htbp"
+#| tbl-cap: "Verteilung der Rohindizes und skalenmittig transformierten Konstruktwerte in Griechenland (2019)"
+#| results: asis
+
+render_h12_raw_scaled_distribution_table(
+  study_label_keep = "Griechenland 2019",
+  font_size = 7.5,
+  tabcolsep = "4pt"
+)
+```
+
+```{r}
+#| label: tbl-efaot-deu
+#| tbl-cap: "Explorative Faktorenanalyse mit obliquer Target-Rotation in Deutschland (2021)"
+#| results: asis
+
+render_efa_table(
+  "efa_target_labels_DEU_2021.csv",
+  item_col = "item_label",
+  item_width = "9.5cm",
+  code_width = "1.0cm",
+  factor_width = "1.05cm",
+  tabcolsep = "4pt",
+  font_size = 7.5,
+  primary_threshold = 0.30,
+  cross_threshold = 0.40,
+  show_item_short = TRUE
+)
+```
+
+```{r}
+#| label: tbl-rohwerte-deu
+#| tbl-cap: "Verteilung der Rohindizes und skalenmittig transformierten Konstruktwerte in Deutschland (2021)"
+#| results: asis
+
+render_h12_raw_scaled_distribution_table(
+  study_label_keep = "Deutschland 2021",
+  font_size = 7.5,
+  tabcolsep = "4pt"
+)
+```

@@ -1,0 +1,14 @@
+pfad	sha256	datenstand	quelle
+data/raw/vdem_full.rds	a0b6c195d965a5411a3da496661e8c498928964707b27e64c89394081a1a8669	V-Dem im R-Paket vdemdata 16.0, Commit f4dd26922e658442524dfd954bf14f7ebe622d5d	https://github.com/vdeminstitute/vdemdata/tree/f4dd26922e658442524dfd954bf14f7ebe622d5d
+data/processed/econ_processed.rds	4f62a51aaf8e1765a34820c8e29d7acf8d9b4517f5b9231a035b2e799659c29e	World Development Indicators, archivierte Aufbereitung vom 12. Mai 2026, drei Länder, 2000–2025	https://databank.worldbank.org/source/world-development-indicators
+data/raw/ParlGov/view_election.csv	a421fb7060f57f8203af6ccd0dce8d79dfee953db8702837f4c5390ef6b23fb6	ParlGov, Version vom 12. August 2024, Wahlen	https://doi.org/10.7910/DVN/2VZ5ZC
+data/raw/ParlGov/view_cabinet.csv	e3103e66cc276efe3c931e43591c00db283e103b7f053930a1c65d34f214dd7f	ParlGov, Version vom 12. August 2024, Kabinette	https://doi.org/10.7910/DVN/2VZ5ZC
+data/raw/CMP/MPDataset_MPDS2025a.csv	a5fee02d8059c958b71de5b4411a519b6d0504b23254401646d5f7089fc5a6e9	Manifesto Project, Version 2025a	https://doi.org/10.25522/manifesto.mpds.2025a
+data/raw/CHES/1999-2024_CHES_dataset_meansV2.csv	254384ab9f542bbaa62ec7e0dc36f2d0cc0471629c2c9587d0ecaed34914a033	Chapel Hill Expert Survey, Trenddatei 1999–2024, Parteimittelwerte V2	https://www.chesdata.eu/ches-europe/
+data/raw/party_populism/populist_v4/data/The_PopuList_4.0.csv	fc010edb88b48340373c217779f06f5657be1374b709948ce46609aa3b4e8daa	The PopuList 4.0, Parteienklassifikation	https://popu-list.org/
+data/raw/party_populism/populist_v4/data/P.csv	81f46022826ded8eeca29b33f4e36fe752224e2c2a8643f2aa2f6f0815b01602	The PopuList 4.0, länderweise Wahl- und Bevölkerungsdaten	https://github.com/popu-list/popu-list.github.io/blob/main/Data/P.csv
+data/raw/party_populism/populist_v4/data/G_long.csv	3974a705e2875455fc137437efe4d4744527627c856223248563bcf1f94224c8	The PopuList 4.0, europäische Zeitreihe	https://github.com/popu-list/popu-list.github.io/blob/main/Data/G_long.csv
+data/raw/party_populism/poppa_2023_dataverse_v3/data/poppa1_v2.rds	00c411d975aaf3d6694361776b93fdcbb098a6f029d50aff692ef0ac56f00eb5	POPPA, Dataverse Version 3, Daten der ersten Welle, V2	https://doi.org/10.7910/DVN/RMQREQ
+data/raw/party_populism/poppa_2023_dataverse_v3/data/poppa2_v2.rds	ab1225f5c566c7d43443616a1b936a3013b1ba09abda863bd2ea858553b3a987	POPPA, Dataverse Version 3, Daten der zweiten Welle, V2	https://doi.org/10.7910/DVN/RMQREQ
+data/raw/party_populism/poppa_2023_dataverse_v3/data/poppa_integrated_v2.rds	8d3ff1d807f99493808647a9ae6b14b98b5ebc7489ab97c3a45f2c07d535bb1c	POPPA, Dataverse Version 3, integrierte Daten, V2	https://doi.org/10.7910/DVN/RMQREQ
+data/raw/party_populism/partyfacts/partyfacts-mapping.csv	d975e9840dc1313534f07761916cb00de9f25130dd124b9744734e880d501663	Party Facts, archivierte Zuordnung externer Parteien	https://partyfacts.herokuapp.com/download/

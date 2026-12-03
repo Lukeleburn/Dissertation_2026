@@ -1,0 +1,28 @@
+{
+  "Oeffentliche_Lookup_SHA256": "6a3a47122db5f7506f7859a759bbf34b811bdd9b2d5563685ab6e788b8646cfc",
+  "CSES_Rohdatei_SHA256": "04e327f1f0031747d0922383059fdfeb86deadcda40ca2609b18ba2b40b08ada",
+  "Gepruefte_Schritte": [
+    "01.01",
+    "01.02",
+    "01.05",
+    "lpa-rekonstruieren",
+    "lpa-archiv",
+    "rq3-01",
+    "rq3-14",
+    "rq3-15",
+    "rq3-16",
+    "rq3-17",
+    "rq3-abgleich"
+  ],
+  "Herkunft_Hauptmodelle": "Für die modalen Folgeproben wurden die bereits geschätzten Hauptfits und ihre Vergleichstabellen aus dem vollständigen lokalen Archivlauf vom 3. Dezember 2026 eingelesen. Die Regressionsdaten, ursprünglichen Posteriors und modalen Zuordnungen wurden in der öffentlichen Laufkopie neu erzeugt.",
+  "Modale_Modelle_erneut_geschaetzt": 45,
+  "Vergleich_mit_Archivlauf_Dateien_bytegleich": {
+    "alle_schaetzungen.csv": true,
+    "zuordnung_lpa.csv": true,
+    "soz_einstellungen/vergleich.csv": true,
+    "parteien/vergleich.csv": true,
+    "polarisierung/vergleich.csv": true
+  },
+  "Ergebniszeilen_mit_identischer_Fallzahl": 835,
+  "Exakte_Zahlen_einschliesslich_Hauptmodell_und_modaler_Vergleich": 5010
+}

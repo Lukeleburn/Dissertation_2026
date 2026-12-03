@@ -1,0 +1,20 @@
+Datei	Zeilen	Spalten	Vergleich
+data/processed/cses5/df_all_clean_20251111.rds	54623	300	R-Objekte identisch
+data/processed/cses5/DISS_DATA_CSES_20251111.rds	13804	300	R-Objekte identisch
+data/processed/cses5/DISS_DATA_CSES_20251111_v2.rds	25802	300	R-Objekte identisch
+data/processed/cses5/CSES5_v3_input_20262301.rds	25802	300	R-Objekte identisch
+data/processed/cses5/derived/CSES5_20262301_prepared.rds	25802	360	R-Objekte identisch
+data/processed/cses5/derived/likes_person_party_20262301.rds	137854	13	R-Objekte identisch
+data/processed/cses5/derived/likes_long_20262301.rds	137854	6	R-Objekte identisch
+data/processed/cses5/derived/mean_like_by_party_20262301.rds	75	3	R-Objekte identisch
+data/processed/cses5/derived/CSES5_20262301_operationalised_scaled_midpoint.rds	25802	375	R-Objekte identisch
+outputs/models/tidylpa_scaled_midpoint/df_lpa_analysis_scaled_midpoint.rds	4903	419	R-Objekte identisch
+referenz/lpa/lpa_final_AUT_2017.rds	1047	4	Vollständiger tidyLPA-Fit identisch
+referenz/lpa/twostep_measurement_bundle_AUT_2017.rds	1047	4	Alle Inhalte identisch nach Vereinheitlichung der Herkunftspfade
+outputs/tables/tidylpa_scaled_midpoint/final/lpa_assignment_AUT_2017.csv	1047	4	Zuordnungsdatei bytegleich
+referenz/lpa/lpa_final_DEU_2021.rds	2748	3	Vollständiger tidyLPA-Fit identisch
+referenz/lpa/twostep_measurement_bundle_DEU_2021.rds	2748	3	Alle Inhalte identisch nach Vereinheitlichung der Herkunftspfade
+outputs/tables/tidylpa_scaled_midpoint/final/lpa_assignment_DEU_2021.csv	2748	3	Zuordnungsdatei bytegleich
+referenz/lpa/lpa_final_GRC_2019.rds	1108	3	Vollständiger tidyLPA-Fit identisch
+referenz/lpa/twostep_measurement_bundle_GRC_2019.rds	1108	3	Alle Inhalte identisch nach Vereinheitlichung der Herkunftspfade
+outputs/tables/tidylpa_scaled_midpoint/final/lpa_assignment_GRC_2019.csv	1108	3	Zuordnungsdatei bytegleich

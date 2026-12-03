@@ -1,0 +1,170 @@
+```{r}
+#| label: setup-parlgov-election-tables
+#| include: false
+
+library(readr)
+library(dplyr)
+library(knitr)
+library(kableExtra)
+library(here)
+
+parlgov_dir <- here("outputs", "parlgov")
+
+render_parlgov_election_table <- function(country,
+                                          font_size = 8,
+                                          table_note = "Quelle: Döring et al. (2022). Wahlergebnisse nach 2023 wurden eigenständig nachgetragen.") {
+
+  file <- file.path(
+    parlgov_dir,
+    country,
+    paste0("PARLGOV_", country, "_elections.csv")
+  )
+
+  tab <- readr::read_csv(file, show_col_types = FALSE)
+
+  # LAOS fehlt in der vorgefilterten Ausgabetabelle. Die historischen
+  # Ergebnisse werden deshalb unmittelbar aus den ParlGov-Rohdaten ergänzt.
+  # Fehlende Einträge bleiben leer und werden nicht als null Prozent gewertet.
+  if (country == "GRC" && !"LAOS" %in% names(tab)) {
+    laos <- readr::read_csv(
+      here("data", "raw", "ParlGov", "view_election.csv"),
+      show_col_types = FALSE
+    ) %>%
+      dplyr::filter(
+        country_name_short == "GRC",
+        election_type == "parliament",
+        party_name_short == "LAOS"
+      ) %>%
+      dplyr::transmute(
+        Wahltermin = format(as.Date(election_date), "%d.%m.%Y"),
+        LAOS = vote_share
+      )
+    tab <- tab %>%
+      dplyr::left_join(laos, by = "Wahltermin", relationship = "many-to-one") %>%
+      dplyr::relocate(LAOS, .after = SYRIZA)
+  }
+
+  tab <- tab %>%
+    dplyr::mutate(
+      dplyr::across(
+        -c(Jahr, Wahltermin),
+        ~ dplyr::if_else(
+          is.na(.x), "",
+          formatC(as.numeric(.x), format = "f", digits = 2, decimal.mark = ",")
+        )
+      )
+    )
+
+  align_vec <- c("r", "l", rep("r", ncol(tab) - 2))
+
+  if (identical(knitr::pandoc_to(), "docx")) {
+    # Native Word-Tabelle; die PDF-Ausgabe unten bleibt unverändert.
+    word_table <- flextable::flextable(dplyr::mutate(tab, Jahr = as.character(Jahr))) |>
+      flextable::set_header_labels(
+        values = stats::setNames(gsub(" ", "\n", names(tab), fixed = TRUE), names(tab))
+      ) |>
+      flextable::theme_booktabs() |>
+      flextable::font(fontname = "Garamond", part = "all") |>
+      flextable::fontsize(size = 9, part = "all") |>
+      flextable::bold(part = "header", bold = TRUE) |>
+      flextable::align(align = "right", part = "body") |>
+      flextable::align(j = "Wahltermin", align = "left", part = "body") |>
+      flextable::align(align = "center", part = "header") |>
+      flextable::valign(valign = "center", part = "all") |>
+      flextable::padding(
+        padding.top = 2, padding.bottom = 2,
+        padding.left = 1.5, padding.right = 1.5,
+        part = "all"
+      )
+
+    # Spaltenbreiten nach dem Platzbedarf von Zahlen und umbrochenen Namen.
+    column_widths <- flextable::dim_pretty(
+      word_table, part = c("header", "body")
+    )$widths
+    column_widths <- 6.1 * column_widths / sum(column_widths)
+
+    word_table <- word_table |>
+      flextable::width(j = seq_len(ncol(tab)), width = column_widths) |>
+      flextable::add_footer_lines(values = table_note) |>
+      flextable::font(fontname = "Garamond", part = "footer") |>
+      flextable::fontsize(size = 9, part = "footer") |>
+      flextable::align(align = "left", part = "footer") |>
+      flextable::padding(
+        padding.top = 4, padding.bottom = 2,
+        padding.left = 1.5, padding.right = 1.5,
+        part = "footer"
+      ) |>
+      flextable::set_table_properties(
+        layout = "fixed", width = 1,
+        opts_word = list(split = FALSE)
+      ) |>
+      flextable::paginate(init = TRUE, hdr_ftr = TRUE) |>
+      flextable::keep_with_next(i = 1, value = FALSE, part = "footer")
+
+    return(knitr::asis_output(
+      flextable:::knit_to_wml(word_table, bookdown = FALSE, quarto = TRUE)
+    ))
+  }
+
+  out <- tab %>%
+    druck_kbl(
+      format = "latex",
+      booktabs = TRUE,
+      longtable = FALSE,
+      align = align_vec,
+      col.names = kableExtra::linebreak(gsub(" ", "\n", names(tab)), align = "r"),
+      escape = FALSE
+    ) %>%
+    kableExtra::kable_styling(
+      font_size = font_size,
+      full_width = FALSE,
+      latex_options = NULL
+    ) %>%
+    kableExtra::footnote(
+      general = table_note,
+      general_title = "",
+      footnote_as_chunk = TRUE,
+      threeparttable = TRUE,
+      escape = TRUE
+    )
+
+  # Schmale Zwischenräume und umbrochene Überschriften halten auch die
+  # Griechenland-Tabelle innerhalb des Satzspiegels, ohne die Schrift zu verkleinern.
+  out <- sub(
+    "\\begingroup",
+    "\\begingroup\\setlength{\\tabcolsep}{3pt}",
+    as.character(out), fixed = TRUE
+  )
+  # Die kurzen Wahltabellen bleiben vollständig auf einer Seite. Als Floats
+  # können sie Platz am Seitenkopf/-fuß nutzen, während der Text weiterfließt.
+  out <- sub("\\begin{table}", "\\begin{table}[!htb]", out, fixed = TRUE)
+  knitr::asis_output(out)
+}
+```
+
+```{r}
+#| label: tbl-votes-aut
+#| tbl-cap: "Stimmenanteile bei Nationalratswahlen in Österreich im Zeitverlauf"
+#| results: asis
+
+render_parlgov_election_table("AUT", font_size = 8)
+```
+
+```{r}
+#| label: tbl-votes-grc
+#| tbl-cap: "Stimmenanteile bei Wahlen zum griechischen Parlament im Zeitverlauf"
+#| results: asis
+
+render_parlgov_election_table(
+  "GRC", font_size = 8,
+  table_note = "Quelle: Döring et al. (2022). Die PASOK-Spalte umfasst auch die Ergebnisse des von PASOK getragenen Bündnisses KINAL (Bewegung für den Wandel, 2019) sowie von PASOK-KINAL (2023)."
+)
+```
+
+```{r}
+#| label: tbl-votes-deu
+#| tbl-cap: "Stimmenanteile bei Bundestagswahlen in Deutschland im Zeitverlauf"
+#| results: asis
+
+render_parlgov_election_table("DEU", font_size = 8)
+```

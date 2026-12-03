@@ -1,0 +1,68 @@
+```{r}
+#| label: tbl-cses-erhebungsmerkmale
+#| tbl-cap: "Übersicht zentraler Merkmale der Datenerhebung in den Fällen. Quelle: @cses52023a"
+#| echo: false
+#| results: asis
+
+ch05_survey_modes <- data.frame(
+  Fall = c("Österreich 2017", "Griechenland 2019", "Deutschland 2021"),
+  Befragte = c("1.203", "1.324", "3.152"),
+  Erhebungsmodus = c(
+    "telefonische Befragung über Mobilfunk und Festnetz",
+    "Onlinebefragung nach telefonischer Rekrutierung",
+    "selbstadministrierte Online- und postalische Befragung"
+  ),
+  Feldzeit = c(
+    "19. Oktober bis 30. November 2017",
+    "12. Dezember 2019 bis 7. März 2020",
+    "27. September bis 21. November 2021"
+  ),
+  check.names = FALSE
+)
+
+if (identical(knitr::pandoc_to(), "docx")) {
+  ch05_survey_table <- flextable::flextable(ch05_survey_modes) |>
+    flextable::theme_booktabs() |>
+    flextable::font(fontname = "Garamond", part = "all") |>
+    flextable::fontsize(size = 9, part = "all") |>
+    flextable::bold(part = "header", bold = TRUE) |>
+    flextable::align(align = "left", part = "body") |>
+    flextable::align(j = 2, align = "right", part = "body") |>
+    flextable::align(align = "center", part = "header") |>
+    flextable::valign(valign = "center", part = "all") |>
+    flextable::padding(
+      padding.top = 2, padding.bottom = 2,
+      padding.left = 2, padding.right = 2,
+      part = "all"
+    ) |>
+    flextable::width(j = 1:4, width = c(1.05, 0.60, 2.30, 2.15)) |>
+    flextable::set_table_properties(
+      layout = "fixed", width = 1,
+      opts_word = list(split = FALSE)
+    ) |>
+    flextable::paginate(init = TRUE, hdr_ftr = TRUE) |>
+    flextable::keep_with_next(i = 3, value = FALSE, part = "body")
+
+  knitr::asis_output(
+    flextable:::knit_to_wml(ch05_survey_table, bookdown = FALSE, quarto = TRUE)
+  )
+} else if (knitr::is_latex_output()) {
+  ch05_survey_table <- druck_kbl(
+    ch05_survey_modes,
+    format = "latex", booktabs = TRUE, longtable = FALSE,
+    align = c("p{2.4cm}", "r", "p{5.3cm}", "p{4.4cm}"),
+    escape = TRUE
+  ) |>
+    kableExtra::kable_styling(
+      font_size = 9, full_width = FALSE, position = "center",
+      latex_options = "hold_position"
+    )
+
+  knitr::asis_output(paste0(
+    "\\begingroup\n\\setlength{\\tabcolsep}{4pt}\n",
+    as.character(ch05_survey_table), "\n\\endgroup"
+  ))
+} else {
+  druck_kable(ch05_survey_modes, format = "pipe", align = c("l", "r", "l", "l"))
+}
+```

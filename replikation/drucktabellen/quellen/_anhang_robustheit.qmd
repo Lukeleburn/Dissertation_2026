@@ -1,0 +1,416 @@
+```{r}
+#| label: setup-efa-tables
+#| include: false
+
+library(readr)
+library(dplyr)
+library(knitr)
+library(kableExtra)
+library(stringr)
+library(purrr)
+library(here)
+library(flextable)
+
+source(here::here("drucktabellen", "quellen", "rq1_tabellen.R"), local = TRUE)
+source(here::here("drucktabellen", "quellen", "rq2_tabellen.R"), local = TRUE)
+
+is_word_output <- function() {
+  identical(knitr::pandoc_to(), "docx")
+}
+
+word_table <- function(data,
+                       widths,
+                       left_columns = 1,
+                       font_size = 8,
+                       note = NULL) {
+  out <- flextable::flextable(as.data.frame(data)) |>
+    flextable::theme_booktabs() |>
+    flextable::font(fontname = "Garamond", part = "all") |>
+    flextable::fontsize(size = font_size, part = "body") |>
+    flextable::fontsize(size = font_size, part = "header") |>
+    flextable::bold(part = "header", bold = TRUE) |>
+    flextable::align(align = "right", part = "body") |>
+    flextable::align(j = left_columns, align = "left", part = "body") |>
+    flextable::align(align = "center", part = "header") |>
+    flextable::valign(valign = "center", part = "all") |>
+    flextable::padding(
+      padding.top = 2,
+      padding.bottom = 2,
+      padding.left = 2,
+      padding.right = 2,
+      part = "all"
+    ) |>
+    flextable::width(j = seq_along(widths), width = widths) |>
+    flextable::set_table_properties(
+      layout = "fixed",
+      width = 1,
+      opts_word = list(split = FALSE)
+    )
+
+  if (!is.null(note)) {
+    note <- paste(note, collapse = " ")
+  }
+
+  if (!is.null(note) && nzchar(note)) {
+    out <- out |>
+      flextable::add_footer_lines(values = paste0("Hinweis: ", note)) |>
+      flextable::font(fontname = "Garamond", part = "footer") |>
+      flextable::fontsize(size = 7, part = "footer") |>
+      flextable::align(align = "left", part = "footer")
+  }
+
+  out
+}
+
+word_table_output <- function(table) {
+  knitr::asis_output(
+    flextable:::knit_to_wml(
+      table,
+      bookdown = FALSE,
+      quarto = TRUE
+    )
+  )
+}
+
+efa_csv_dir <- here(
+  "outputs",
+  "reli_vali_DE_v3_CFA_tables_wide",
+  "csv"
+)
+
+reli_vali_csv_dir <- efa_csv_dir
+
+cfa_3f2f_tables_dir <- here(
+  "outputs",
+  "reli_vali_DE_v3_CFA_tables_wide",
+  "02_B_robustness_h1",
+  "cfa_baseline_3f_vs_2f_appendix",
+  "tables"
+)
+
+popalt_table_dirs <- c(
+  here(
+    "outputs",
+    "reli_vali_DE_v3_CFA_tables_wide",
+    "02_D_populismus_alternative_operationalisierungen",
+    "tables"
+  ),
+  here(
+    "outputs",
+    "reli_vali_DE_v3_CFA_tables_wide",
+    "02_D_populismus_alternative_operationalisierungen"
+  )
+)
+
+find_popalt_table <- function(file) {
+  paths <- file.path(popalt_table_dirs, file)
+  hit <- paths[file.exists(paths)][1]
+
+  if (is.na(hit)) {
+    stop(
+      "Die Datei wurde nicht gefunden: ", file,
+      "\nGesucht wurde in:\n",
+      paste(popalt_table_dirs, collapse = "\n")
+    )
+  }
+
+  hit
+}
+
+make_latex_table_full_width <- function(
+    table_output,
+    target_width = "\\linewidth") {
+  table_latex <- as.character(table_output)
+
+  if (stringr::str_detect(
+    table_latex,
+    stringr::fixed("\\begin{tabular}[t]{")
+  )) {
+    table_latex <- stringr::str_replace(
+      table_latex,
+      stringr::fixed("\\begin{tabular}[t]{"),
+      "\\begin{tabular*}{\\linewidth}{@{\\extracolsep{\\fill}}"
+    )
+  } else {
+    table_latex <- stringr::str_replace(
+      table_latex,
+      stringr::fixed("\\begin{tabular}{"),
+      "\\begin{tabular*}{\\linewidth}{@{\\extracolsep{\\fill}}"
+    )
+  }
+
+  table_latex <- stringr::str_replace(
+    table_latex,
+    stringr::fixed("\\end{tabular}"),
+    "\\end{tabular*}"
+  )
+
+  paste0(
+    "\\begin{adjustbox}{max width=",
+    target_width,
+    "}\n",
+    table_latex,
+    "\n\\end{adjustbox}"
+  )
+}
+
+render_cfa_fit_table <- function(study_label_keep,
+                                 file = "tableA_cfa_fit_indices.csv",
+                                 font_size = 9,
+                                 model_width = "5.1cm",
+                                 rmsea_width = "4.0cm") {
+
+  tab <- readr::read_csv(
+    file.path(reli_vali_csv_dir, file),
+    show_col_types = FALSE
+  ) %>%
+    dplyr::filter(Studie == study_label_keep) %>%
+    dplyr::select(-Studie)
+
+  cfa_note <- paste(
+    "Schätzung: MLR (Maximum-Likelihood-Schätzung).",
+    "CFI/TLI: ≥ .95 = gut, ≥ .90 = akzeptabel.",
+    "RMSEA: unter .06 = gut, unter .08 = akzeptabel.",
+    "SRMR: unter .08 = gut.",
+    "Das modifizierte Modell enthält theoretisch begründete korrelierte Residuen.",
+    "Österreich 2017: POPU = anti-elitistisch (4 Items), PRG = minimal-pragmatisch (2 Items).",
+    "Deutschland 2021 und Griechenland 2019: vollständige Itemsets."
+  )
+
+  if (is_word_output()) {
+    return(
+      word_table_output(
+        word_table(
+          tab,
+          widths = c(2.10, 0.52, 0.52, 0.52, 0.52, 1.40, 0.52),
+          left_columns = 1,
+          font_size = 7.5,
+          note = cfa_note
+        )
+      )
+    )
+  }
+
+  out <- tab %>%
+    druck_kbl(
+      format = "latex",
+      booktabs = TRUE,
+      longtable = FALSE,
+      align = c(
+        paste0("p{", model_width, "}"),
+        "r",
+        "r",
+        "r",
+        "r",
+        paste0("p{", rmsea_width, "}"),
+        "r"
+      ),
+      escape = TRUE
+    ) %>%
+    kableExtra::kable_styling(
+      font_size = font_size,
+      full_width = FALSE,
+      position = "center",
+      latex_options = "HOLD_position"
+    ) %>%
+    kableExtra::footnote(
+      general = cfa_note,
+      general_title = "Hinweis: ",
+      footnote_as_chunk = TRUE,
+      threeparttable = TRUE,
+      fixed_small_size = TRUE,
+      escape = TRUE
+    )
+
+  knitr::asis_output(as.character(out))
+}
+
+render_popalt_cfa_fit_table <- function(file = "03_cfa_fit_alternative_populism.csv",
+                                        font_size = 6) {
+
+  path <- find_popalt_table(file)
+
+  study_order <- c(
+    "Deutschland 2021",
+    "Griechenland 2019",
+    "Österreich 2017"
+  )
+
+  tab <- readr::read_csv(
+    path,
+    show_col_types = FALSE
+  ) %>%
+    dplyr::select(
+      study_label,
+      label,
+      n,
+      n_items,
+      cfi,
+      tli,
+      rmsea,
+      srmr,
+      aic,
+      bic
+    ) %>%
+    dplyr::mutate(
+      study_label = factor(study_label, levels = study_order),
+      label_short = label %>%
+        stringr::str_replace("^Ein-Faktor-Modell: ", "") %>%
+        stringr::str_replace("POPU1–POPU5 plus Anti-Kompromiss", "POPU1–POPU5 + Anti-Kompromiss")
+    ) %>%
+    dplyr::arrange(study_label, label_short) %>%
+    dplyr::group_by(study_label) %>%
+    dplyr::mutate(
+      Studie = dplyr::if_else(
+        dplyr::row_number() == 1,
+        as.character(study_label),
+        ""
+      )
+    ) %>%
+    dplyr::ungroup() %>%
+    dplyr::mutate(
+      n = as.integer(n),
+      n_items = as.integer(n_items),
+      cfi = sprintf("%.3f", cfi),
+      tli = sprintf("%.3f", tli),
+      rmsea = sprintf("%.3f", rmsea),
+      srmr = sprintf("%.3f", srmr),
+      aic = sprintf("%.1f", aic),
+      bic = sprintf("%.1f", bic)
+    ) %>%
+    dplyr::transmute(
+      Studie,
+      Modell = label_short,
+      N = n,
+      Items = n_items,
+      CFI = cfi,
+      TLI = tli,
+      RMSEA = rmsea,
+      SRMR = srmr,
+      AIC = aic,
+      BIC = bic
+    )
+
+  out <- tab %>%
+    druck_kbl(
+      format = "latex",
+      booktabs = TRUE,
+      longtable = FALSE,
+      align = c(
+        "p{2.4cm}",
+        "p{4.8cm}",
+        "r", "r", "r", "r", "r", "r", "r", "r"
+      ),
+      escape = TRUE
+    ) %>%
+    kableExtra::kable_styling(
+      font_size = font_size,
+      full_width = FALSE,
+      position = "center"
+    )
+
+  knitr::asis_output(as.character(out))
+}
+
+
+```
+
+```{r}
+#| label: tbl-rq1-rotationen
+#| tbl-cap: "Faktorladungen nach Land und Rotationsverfahren"
+#| results: asis
+
+render_rq1_rotations()
+```
+
+```{r}
+#| label: tbl-rq1-cfa
+#| tbl-cap: "Modellpassung der Drei- und Zwei-Faktoren-Modelle nach Land"
+#| results: asis
+
+render_rq1_cfa()
+```
+
+```{r}
+#| label: tbl-rq1-reliabilitaet
+#| tbl-cap: "Interne Konsistenz der drei Demokratieperspektiven nach Land"
+#| results: asis
+
+render_rq1_reliability()
+```
+
+```{r}
+#| label: tbl-rq1-item-reassignment
+#| tbl-cap: "Target-Ladungen des Kompromissitems und des Vertrauensitems bei alternativer Zuordnung zur populistischen Perspektive"
+#| results: asis
+
+render_rq1_itemzuordnung()
+```
+
+```{r}
+#| label: tbl-pop-operat-reli
+#| tbl-cap: "Reliabilität alternativer Operationalisierungen der populistischen Dimension mit CSES5-Items"
+#| results: asis
+
+render_rq1_popvarianten()
+```
+
+```{r}
+#| label: tbl-rq2-profilanteile
+#| tbl-cap: "Ungewichtete und demografisch gewichtete Profilanteile nach Land"
+#| results: asis
+
+render_rq2_profilanteile()
+```
+
+```{r}
+#| label: tbl-rq2-profilwerte
+#| tbl-cap: "Mittelwerte und Standardabweichungen der Demokratiedimensionen nach Land, Profil und Gewichtung"
+#| results: asis
+
+render_rq2_profilwerte()
+```
+
+```{r}
+#| label: tbl-rq1-erweiterter-itempool
+#| tbl-cap: "Vorgeschlagene Items zu den drei Demokratieperspektiven mit theoretischer Facette, erwarteter Richtung und Herkunft"
+#| tbl-colwidths: [14, 25, 39, 22]
+#| echo: false
+#| results: asis
+
+erweiterter_itempool <- tibble::tribble(
+  ~Code, ~Facette, ~Aussage, ~Herkunft,
+  "POPU1 (+)", "Volkszentrismus und unmittelbare Volkssouveränität", "Über die wichtigsten politischen Fragen sollte das Volk entscheiden und nicht die Politiker.", "Ü · [@cses52016, Q4f]",
+  "POPU2 (+)", "Volkszentrismus und unmittelbare Volkssouveränität", "In unserer Demokratie sollte das Volk entscheiden, ohne dass etwa Gerichte sie daran hindern können.", "A · [@zaslove2024, 1149]",
+  "POPU3 (+)", "Volkszentrismus und unmittelbare Volkssouveränität", "Trotz unterschiedlicher Interessen lässt sich bei den meisten wichtigen Fragen erkennen, was die Bevölkerung insgesamt will.", "Eigen",
+  "POPU4 (−)", "Volkszentrismus und unmittelbare Volkssouveränität", "In einer vielfältigen Gesellschaft gibt es selten einen einzigen Volkswillen.", "Eigen",
+  "POPU5 (−)", "Volkszentrismus und unmittelbare Volkssouveränität", "Politischer Streit entsteht häufig aus echten Interessengegensätzen und nicht nur daraus, dass Eliten den Volkswillen missachten.", "Eigen",
+  "POPU6 (+)", "Plebs und populistische Epistemologie", "Wenn ich vom Volk spreche, meine ich vor allem die einfachen Leute, die in der Politik wenig Einfluss haben.", "A · [@foley2026, 9], Tab. 5",
+  "POPU7 (+)", "Plebs und populistische Epistemologie", "Die Meinung gewöhnlicher Menschen ist mehr wert als die von Fachleuten und Politikern.", "Ü · [@elchardus2016, 121], Tab. 1",
+  "POPU8 (+)", "Eliten- und Responsivitätskritik", "Die meisten Politiker kümmern sich nicht um die Bevölkerung.", "Ü · [@cses52016, Q4b]",
+  "POPU9 (+)", "Eliten- und Responsivitätskritik", "Die meisten Politiker kümmern sich nur um die Interessen der Reichen und Mächtigen.", "Ü · [@cses52016, Q4g]",
+  "POPU10 (−)", "Eliten- und Responsivitätskritik", "Regierungsvertreter versuchen, mit ihrer Macht das Leben der Menschen zu verbessern.", "Ü · [@castanhosilva2020, Online-Anhang, 3], Ant2",
+  "PRAG1 (+)", "Institutionelle Konfliktbearbeitung", "Politische Parteien sind für das Funktionieren unserer Demokratie unverzichtbar.", "Ü · [@zaslove2024, 1143], Tab. 3",
+  "PRAG2 (+)", "Institutionelle Konfliktbearbeitung", "Abgeordnete sollten Entscheidungen der Regierung auch dann überprüfen können, wenn dies das Verfahren verlängert.", "A · [@claassen2025, 1180], LegCnstr2",
+  "PRAG3 (−)", "Institutionelle Konfliktbearbeitung", "Das politische Ergebnis ist wichtiger als das demokratische Verfahren.", "Eigen",
+  "PRAG4 (−)", "Institutionelle Konfliktbearbeitung", "Ob politische Entscheidungen durch ein Parlament, durch Experten oder durch eine einzelne Führungsperson getroffen werden, ist weniger wichtig als ihre Wirksamkeit.", "Eigen",
+  "PRAG5 (+)", "Kompromiss", "Parteien sollten auf ihrer wichtigsten Forderungen verzichten, wenn nur so ein Kompromiss im Parlament möglich ist.", "Eigen",
+  "PRAG6 (+)", "Kompromiss", "In einer Demokratie ist es wichtig, bei unterschiedlichen Standpunkten einen Kompromiss zu suchen.", "Ü · [@cses52023b, Q04a_PT]",
+  "PRAG7 (+)", "Wahl und Machtwechsel", "Es macht für die Politik einen Unterschied, wer regiert.", "A · [@cses52016, Q14a]",
+  "PRAG8 (+)", "Wahl und Machtwechsel", "Regierungsparteien sollten bei Wahlen Stimmen verlieren, wenn sie schlecht regiert haben.", "A · [@ferrin2016], [ESS6, E12](https://stessrelpubprodwe.blob.core.windows.net/data/round6/fieldwork/source/ESS6_source_main_questionnaire.pdf#page=29)",
+  "PRAG9 (+)", "Vertrauen in demokratische Verfahren", "Ich vertraue darauf, dass sich politische Konflikte mit demokratischen Verfahren friedlich austragen lassen.", "Eigen",
+  "PRAG10 (+)", "Vertrauen in demokratische Verfahren", "Demokratische Institutionen können funktionieren, auch wenn einzelne Politiker mein Vertrauen enttäuschen.", "Eigen",
+  "EXKL1 (+)", "Majoritarismus", "Der Wille der Mehrheit sollte sich immer durchsetzen, auch gegen die Rechte von Minderheiten.", "Ü · [@cses52016, Q5b]",
+  "EXKL2 (+)", "Majoritarismus", "Für Volksabstimmungen sollte es Regeln geben, die die Beteiligung bestimmter Personen einschränken", "Ü · [@foley2026, 9], Tab. 5",
+  "EXKL3 (+)", "Majoritarismus", "Die Demokratie wird nicht verbessert indem die Stimmen aller Menschen unabhängig von ihrer Herkunft berücksichtigt werden", "Ü · [@foley2026, 9], Tab. 5",
+  "EXKL4 (+)", "Kulturelle Anpassung und Zugehörigkeit", "Minderheiten sollten sich an die Bräuche und Traditionen in [Land] anpassen.", "Ü · [@cses52016, Q5a]",
+  "EXKL5 (−)", "Kulturelle Anpassung und Zugehörigkeit", "Wer einer kulturellen Minderheit angehört, kann die eigenen Traditionen bewahren und zugleich voll zur politischen Gemeinschaft gehören.", "Eigen",
+  "EXKL6 (−)", "Kulturelle Anpassung und Zugehörigkeit", "Nationale Traditionen können sich verändern, ohne dass dadurch die demokratische Gemeinschaft zerfällt.", "Eigen",
+  "EXKL7 (+)", "Ethnisch-kulturelle Begrenzung des Demos", "Um wirklich zu [Land] zu gehören, ist es wichtig, dort geboren zu sein.", "A · [@cses52016, Q6a]",
+  "EXKL8 (+)", "Ethnisch-kulturelle Begrenzung des Demos", "Es ist wichtig die politischen Institutionen und Gesetzte in [Land] zu respektieren, um wirklich [Nationalität, z.B. »deutsch«] zu sein", "A · [@cses52023b, Q06g_PT]",
+  "EXKL9 (+)", "Ethnisch-kulturelle Begrenzung des Demos", "Wer eingewandert ist, gehört auch nach der Einbürgerung nicht zum Volk.", "A · [@foley2026, 9], Tab. 5",
+  "EXKL10 (−)", "Ethnisch-kulturelle Begrenzung des Demos", "Neu eingebürgerte Bürger sollten politisch genauso viel mitbestimmen können wie Bürger, deren Familien seit Generationen hier leben.", "Eigen"
+)
+
+druck_kable(erweiterter_itempool, format = "pipe", align = rep("l", 4))
+```

@@ -1,0 +1,767 @@
+country_short,election_id,election_date,result_id,parlgov_id,alliance_id,reported_vote_share,parlgov_party_short,parlgov_party_name,parlgov_party_english,description,comment,data_source
+AUT,1019,2017-10-15,9729,50,NA,26,FPO,Freiheitliche Partei Österreichs,Freedom Party of Austria,,,bmi
+AUT,1019,2017-10-15,9727,973,NA,26.9,SPO,Sozialdemokratische Partei Österreichs,Social Democratic Party of Austria,,,bmi
+AUT,1019,2017-10-15,9728,1013,NA,31.5,OVP,Österreichische Volkspartei,Austrian People's Party,,,bmi
+AUT,1019,2017-10-15,9732,1429,NA,3.8,Gruene,Die Grünen – Die Grüne Alternative,The Greens -- The Green Alternative,,,bmi
+AUT,1019,2017-10-15,9730,2255,NA,5.3,NEOS,NEOS – Das Neue Österreich,NEOS -- The New Austria,,,bmi
+AUT,1019,2017-10-15,9731,2651,NA,4.4,PILZ,JETZT – Liste Pilz,JETZT -- Pilz List,,,bmi
+AUT,1019,2017-10-15,9733,2652,NA,1,GILT,Liste Roland Düringer – Meine Stimme GILT,My Vote Counts!,,,bmi
+AUT,1080,2019-09-29,10449,50,NA,16.2,FPO,Freiheitliche Partei Österreichs,Freedom Party of Austria,,,bmi
+AUT,1080,2019-09-29,10448,973,NA,21.2,SPO,Sozialdemokratische Partei Österreichs,Social Democratic Party of Austria,,,bmi
+AUT,1080,2019-09-29,10447,1013,NA,37.5,OVP,Österreichische Volkspartei,Austrian People's Party,Sebastian Kurz List – The New People's Party (Liste Sebastian Kurz – Die neue Volkspartei),,bmi
+AUT,1080,2019-09-29,10452,1429,NA,13.9,Gruene,Die Grünen – Die Grüne Alternative,The Greens -- The Green Alternative,,,bmi
+AUT,1080,2019-09-29,10450,2255,NA,8.1,NEOS,NEOS – Das Neue Österreich,NEOS -- The New Austria,,,bmi
+AUT,1080,2019-09-29,10451,2651,NA,1.9,PILZ,JETZT – Liste Pilz,JETZT -- Pilz List,,,bmi
+BEL,816,2014-05-25,7850,161,NA,3.3,Ecolo,Écologistes Confédérés pour l'organisation de luttes originales,Confederated ecologists for the organisation of original struggles,,,ibz
+BEL,816,2014-05-25,7857,256,NA,3.72,PA-PTB,Partij van de Arbeid – Parti du Travail de Belgique,Workers' Party of Belgium,,"Added results of PVDA+ (118333, 1.75, 0) and PTB-GO!, PTB+PVDA+,  PTB+ (132943, 1,97,  2) ",ibz
+BEL,816,2014-05-25,7856,438,NA,1.52,Pp,Parti populaire,People's Party,,,ibz
+BEL,816,2014-05-25,7853,501,NA,20.26,N-VA,Nieuw-Vlaamse Alliantie,New Flemish Alliance,,,ibz
+BEL,816,2014-05-25,7855,723,NA,11.61,CVP|CD&V,Christelijke Volkspartij | Christen-Democratisch en Vlaams,Flemish Christian Peoples Party | Christian Democrats & Flemish,,,ibz
+BEL,816,2014-05-25,7846,915,NA,9.64,MR,Mouvement Réformateur,Reformist Movement,,,ibz
+BEL,816,2014-05-25,7859,969,NA,1.8,FDF,Front Démocratique des Francophones | DéFI,Francophone Democratic Front,,,ibz
+BEL,816,2014-05-25,7848,993,NA,3.67,VB,Vlaams Blok | Vlaams Belang,Flemish Block | Flemish Interest,,,ibz
+BEL,816,2014-05-25,7852,1029,NA,8.83,SP,Socialistische Partij,Socialist Party,,,ibz
+BEL,816,2014-05-25,7849,1110,NA,9.78,PVV|VLD,Partij voor Vrijheid en Vooruitgang | Vlaamse Liberalen en Democraten,Party of Liberty and Progress | Flemish Liberals and Democrats,,,ibz
+BEL,816,2014-05-25,7854,1192,NA,4.98,PSC-CDH,Parti Social Chrétien – Centre Democrate Humaniste,Francophone Christian Social Party -- Humanist Democratic Centre,,,ibz
+BEL,816,2014-05-25,7851,1378,NA,11.67,PS,Parti Socialiste,Socialist Party [Francophone],,,ibz
+BEL,816,2014-05-25,7847,1594,NA,5.32,AGL-Gr,Agalev – Groen,Agalev -- Green,,,ibz
+BEL,816,2014-05-25,7858,2368,NA,0.86,DLB,Debout Les Belges!,"Belgians, Rise Up!",,,ibz
+BEL,1048,2019-05-26,10069,161,NA,6.14,Ecolo,Écologistes Confédérés pour l'organisation de luttes originales,Confederated ecologists for the organisation of original struggles,,,ibz
+BEL,1048,2019-05-26,10078,256,NA,8.62,PA-PTB,Partij van de Arbeid – Parti du Travail de Belgique,Workers' Party of Belgium,,,ibz
+BEL,1048,2019-05-26,10073,438,NA,1.11,Pp,Parti populaire,People's Party,,,ibz
+BEL,1048,2019-05-26,10074,501,NA,16.03,N-VA,Nieuw-Vlaamse Alliantie,New Flemish Alliance,,,ibz
+BEL,1048,2019-05-26,10076,723,NA,8.89,CVP|CD&V,Christelijke Volkspartij | Christen-Democratisch en Vlaams,Flemish Christian Peoples Party | Christian Democrats & Flemish,,,ibz
+BEL,1048,2019-05-26,10072,915,NA,7.56,MR,Mouvement Réformateur,Reformist Movement,,,ibz
+BEL,1048,2019-05-26,10077,969,NA,2.22,FDF,Front Démocratique des Francophones | DéFI,Francophone Democratic Front,,,ibz
+BEL,1048,2019-05-26,10075,993,NA,11.95,VB,Vlaams Blok | Vlaams Belang,Flemish Block | Flemish Interest,,,ibz
+BEL,1048,2019-05-26,10080,1029,NA,6.71,SP,Socialistische Partij,Socialist Party,,,ibz
+BEL,1048,2019-05-26,10070,1110,NA,8.54,PVV|VLD,Partij voor Vrijheid en Vooruitgang | Vlaamse Liberalen en Democraten,Party of Liberty and Progress | Flemish Liberals and Democrats,,,ibz
+BEL,1048,2019-05-26,10071,1192,NA,3.7,PSC-CDH,Parti Social Chrétien – Centre Democrate Humaniste,Francophone Christian Social Party -- Humanist Democratic Centre,,,ibz
+BEL,1048,2019-05-26,10081,1378,NA,9.46,PS,Parti Socialiste,Socialist Party [Francophone],,,ibz
+BEL,1048,2019-05-26,10079,1594,NA,6.1,AGL-Gr,Agalev – Groen,Agalev -- Green,,,ibz
+BGR,1011,2017-03-26,9636,57,NA,2.54,DSB|DB,Demokrati za Silna Balgariya | Demokratichna Balgariya,Democrats for a Strong Bulgaria | Democratic Bulgaria,New Republic,"""New Republic was established before the latest parliamentary elections by Kanev and other DSB-friendly figures and members of the Public Board of the Right-wing Reformist Bloc coalition where DSB was a partner before leaving it over policy differences."" (BTA 10 June 2017)",cik
+BGR,1011,2017-03-26,9639,353,9635,NA,ZNS,Zemedelski Naroden Suyuz,Agrarian People's Union,,,
+BGR,1011,2017-03-26,9638,423,9635,NA,SDS,Suyuz na Demokratichnite Sili,Union of Democratic Forces,,,
+BGR,1011,2017-03-26,9629,529,9625,NA,ZS-AS,"Zemedelski Suyuz ""Aleksandar Stamboliyski""","Agrarian Union ""Aleksandar Stamboliyski""",,,
+BGR,1011,2017-03-26,9631,535,9630,NA,Ataka,Ataka,Attack,,,
+BGR,1011,2017-03-26,9626,982,9625,NA,BSP,Balgarska Sotsialisticheska Partiya,Bulgarian Socialist Party,,,
+BGR,1011,2017-03-26,9625,1160,NA,27.93,KzB|DL,Koalitsiya za Balgariya | Demokratichna Levitsa,Coalition for Bulgaria | Democratic Left,Electoral alliance: BSP for Bulgaria,,"cik, eg"
+BGR,1011,2017-03-26,9633,1286,NA,9.24,DPS,Dvizhenie za Prava i Svobodi,Movement for Rights and Freedoms,,,"cik, eg"
+BGR,1011,2017-03-26,9624,1541,NA,33.54,GERB,Grazhdani za Evropeysko Razvitie na Balgariya,Citizens for European Development of Bulgaria,,,"cik, eg"
+BGR,1011,2017-03-26,9628,1548,9625,NA,PKE,"Politicheski Klub ""Ekoglasnost""","Political Club ""Ecoglasnost""",,,
+BGR,1011,2017-03-26,9627,1570,9625,NA,KPB,Komunisticheska Partiya na Balgariya,Communist Party of Bulgaria,,,
+BGR,1011,2017-03-26,9630,2211,NA,9.31,NFSB,Natsionalen Front za Spasenie na Balgariya,National Front for the Salvation of Bulgaria,Electoral alliance: United Patriots,,"cik, eg"
+BGR,1011,2017-03-26,9632,2212,9630,NA,VMRO,VMRO – Balgarsko Natsionalno Dvizhenie,IMRO -- Bulgarian National Movement,,,
+BGR,1011,2017-03-26,9637,2213,9635,NA,BNG,"Dvizhenie ""Balgariya na grazhdanite""",Bulgaria for Citizens Movement,,,
+BGR,1011,2017-03-26,9674,2214,9635,NA,GN,Glas Naroden,People's Voice,,,
+BGR,1011,2017-03-26,9635,2363,NA,3.14,RB,Reformatorski Blok,Reformist Bloc,,,cik
+BGR,1011,2017-03-26,9642,2364,NA,1.59,ABV,Alternativa za balgarsko vazrazhdane,Alternative for Bulgarian Revival,,,cik
+BGR,1011,2017-03-26,9643,2379,9642,NA,D21,Dvizhenie 21,Movement 21,,,
+BGR,1011,2017-03-26,9634,2637,NA,4.26,Volya,Volya,Will,,,cik
+BGR,1011,2017-03-26,9640,2638,NA,2.96,DaB,Da Bulgaria!,"Yes, Bulgaria!",,Electoral name: CP Movement to Bulgaria,cik
+BGR,1011,2017-03-26,9641,2639,NA,2.94,DOST,"Demokrati za Otgovornost, Svoboda i Tolerantnost","Democrats for Responsibility, Solidarity and Tolerance",,,cik
+BGR,1011,2017-03-26,9644,2640,NA,1.11,R,Vazrazhdane,Revival,,,cik
+BGR,1114,2022-10-02,10984,57,10983,NA,DSB|DB,Demokrati za Silna Balgariya | Demokratichna Balgariya,Democrats for a Strong Bulgaria | Democratic Bulgaria,,,cik
+BGR,1114,2022-10-02,10985,982,NA,9.3,BSP,Balgarska Sotsialisticheska Partiya,Bulgarian Socialist Party,"Electoral Alliance BSP for Bulgaria, including Trakiya Political Club",,cik
+BGR,1114,2022-10-02,10978,1286,NA,13.75,DPS,Dvizhenie za Prava i Svobodi,Movement for Rights and Freedoms,,,cik
+BGR,1114,2022-10-02,10982,1541,NA,25.33,GERB,Grazhdani za Evropeysko Razvitie na Balgariya,Citizens for European Development of Bulgaria,,,cik
+BGR,1114,2022-10-02,10990,1548,10985,NA,PKE,"Politicheski Klub ""Ekoglasnost""","Political Club ""Ecoglasnost""",,,
+BGR,1114,2022-10-02,10983,2638,NA,7.45,DaB,Da Bulgaria!,"Yes, Bulgaria!",Electoral Alliance Democratic Bulgaria (Demokratichna Burlgariq - Obedinenie) including the Green Movement ,,cik
+BGR,1114,2022-10-02,10980,2640,NA,10.18,R,Vazrazhdane,Revival,,,cik
+BGR,1114,2022-10-02,10981,2836,NA,3.83,ITN,Ima takav narod,There Is Such a People,,,cik
+BGR,1114,2022-10-02,10992,2838,NA,1.01,IS,Izpravi se!,Stand up!,,,cik
+BGR,1114,2022-10-02,10979,2847,NA,20.2,PP,Prodalzhavame promyanata,We Continue the Change,,,cik
+BGR,1114,2022-10-02,10986,2869,10979,NA,VB,Volt Bulgaria,Volt Bulgaria,,,
+BGR,1114,2022-10-02,10988,2870,10979,NA,SEK,Sredna evropeĭska klasa,Middle European Class,,,
+BGR,1114,2022-10-02,10991,2871,NA,4.63,BV,Balgarski vazhod,Bulgarian Rise,,,cik
+CHE,995,2015-10-18,9426,26,NA,16.4,FDP-PRD,Freisinnig-Demokratische Partei der Schweiz – Parti Radical-Democratique Suisse,Radical Democratic Party,,,bafs
+CHE,995,2015-10-18,9425,35,NA,18.84,SP-PS,Sozialdemokratische Partei der Schweiz – Parti Socialiste Suisse,Social Democratic Party of Switzerland,,,bafs
+CHE,995,2015-10-18,9428,141,NA,7.06,Grue,Grüne – Écologiste,Greens,,,bafs
+CHE,995,2015-10-18,9429,308,NA,4.63,GPL-PVL,Grünliberale Partei der Schweiz – Parti Vert-Libéral,Green Liberal Party,,,bafs
+CHE,995,2015-10-18,9427,531,NA,11.65,KK/CVP,Katholische Konservative / Christlichdemokratische Volkspartei – Conservateurs catholiques  /  Parti démocrate-chrétien,Catholic Conservative / Christian Democratic People's Party,,,bafs
+CHE,995,2015-10-18,9431,602,NA,2.1,EVP-PEP,Evangelische Volkspartei der Schweiz – Parti Populaire Evangelique Suisse,Protestant Peoples Party,,,bafs
+CHE,995,2015-10-18,9424,750,NA,29.39,SVP-UDC,Schweizerische Volkspartei – Union Démocratique du Centre,Swiss People's Party,,,bafs
+CHE,995,2015-10-18,9433,1167,NA,0.86,PdA,Partei der Arbeit der Schweiz,Swiss Party of Labour,,,bafs
+CHE,995,2015-10-18,9430,1213,NA,4.1,BDP,Bürgerlich–Demokratische Partei (BDP) Graubünden,Conservative Democratic Party of Switzerland,,,bafs
+CHE,995,2015-10-18,9437,1318,NA,1.19,EDU-UDF,Eidgenössisch-Demokratische Union – Union Démocratique Fédérale,Federal Democratic Union of Switzerland,,,bafs
+CHE,995,2015-10-18,9432,1500,NA,1,LdT,Lega dei Ticinesi,Ticino League,,,bafs
+CHE,995,2015-10-18,9434,2579,NA,NA,etc,others,others,,,bafs
+CHE,995,2015-10-18,9435,2599,NA,0.32,MCR,Mouvement Citoyens Genevois,Geneva Citizens' Movement,,,bafs
+CHE,1083,2019-10-20,10477,26,NA,15.11,FDP-PRD,Freisinnig-Demokratische Partei der Schweiz – Parti Radical-Democratique Suisse,Radical Democratic Party,,,bafs
+CHE,1083,2019-10-20,10479,35,NA,16.84,SP-PS,Sozialdemokratische Partei der Schweiz – Parti Socialiste Suisse,Social Democratic Party of Switzerland,,,bafs
+CHE,1083,2019-10-20,10486,141,NA,13.2,Grue,Grüne – Écologiste,Greens,,,bafs
+CHE,1083,2019-10-20,10490,308,NA,7.8,GPL-PVL,Grünliberale Partei der Schweiz – Parti Vert-Libéral,Green Liberal Party,,,bafs
+CHE,1083,2019-10-20,10478,531,NA,11.38,KK/CVP,Katholische Konservative / Christlichdemokratische Volkspartei – Conservateurs catholiques  /  Parti démocrate-chrétien,Catholic Conservative / Christian Democratic People's Party,,,bafs
+CHE,1083,2019-10-20,10485,569,NA,0.32,FGr-ASF,Feministische und grün-alternative Gruppierungen – Alternative socialiste verte et groupements féministes,Feminists and Green-Alternative Groups,,,bafs
+CHE,1083,2019-10-20,10481,602,NA,2.08,EVP-PEP,Evangelische Volkspartei der Schweiz – Parti Populaire Evangelique Suisse,Protestant Peoples Party,,,bafs
+CHE,1083,2019-10-20,10480,750,NA,25.59,SVP-UDC,Schweizerische Volkspartei – Union Démocratique du Centre,Swiss People's Party,,,bafs
+CHE,1083,2019-10-20,10483,1167,NA,1.05,PdA,Partei der Arbeit der Schweiz,Swiss Party of Labour,,,bafs
+CHE,1083,2019-10-20,10491,1213,NA,2.44,BDP,Bürgerlich–Demokratische Partei (BDP) Graubünden,Conservative Democratic Party of Switzerland,,,bafs
+CHE,1083,2019-10-20,10484,1226,10483,NA,S,solidaritéS,Solidarity,,,bafs
+CHE,1083,2019-10-20,10488,1318,NA,1,EDU-UDF,Eidgenössisch-Demokratische Union – Union Démocratique Fédérale,Federal Democratic Union of Switzerland,,,bafs
+CHE,1083,2019-10-20,10489,1500,NA,0.75,LdT,Lega dei Ticinesi,Ticino League,,,bafs
+CYP,1004,2016-05-22,9542,572,NA,25.67,AKEL,Anorthotikó Kómma Ergazómenou Laoú,Progressive Party of Working People,,,cy-gov
+CYP,1004,2016-05-22,9543,851,NA,14.49,DIKO,Dimokratikó Kómma,Democratic Party,,,cy-gov
+CYP,1004,2016-05-22,9544,945,NA,6.18,EDEK,Kinima Sosialdimokraton EDEK,Movement for Social Democracy EDEK,,,cy-gov
+CYP,1004,2016-05-22,9541,1575,NA,30.69,DISY,Dimokratikós Sinayermós,Democratic Rally,,,cy-gov
+CYP,1004,2016-05-22,9547,1621,NA,4.81,KOP,Kinima Oikologoi Perivallontistoi,Ecological and Environmental Movement,,,cy-gov
+CYP,1004,2016-05-22,9548,1768,NA,3.71,ELAM,Ethniko Laiko Metopo,National Popular Front,,,cy-gov
+CYP,1004,2016-05-22,9545,2341,NA,6.01,SYM,Symmaxia,Citizens Alliance,,,cy-gov
+CYP,1004,2016-05-22,9546,2626,NA,5.24,KINHMA,Kinima Allileggiis,Solidarity Movement,,,cy-gov
+CYP,1004,2016-05-22,9549,2627,NA,1.16,KGTZTK,Kinima gia ta zoa tis Kíprou,Animal Party Cyprus,,,cy-gov
+CYP,1095,2021-05-30,10704,572,NA,22.34,AKEL,Anorthotikó Kómma Ergazómenou Laoú,Progressive Party of Working People,,,cy-gov
+CYP,1095,2021-05-30,10706,851,NA,11.29,DIKO,Dimokratikó Kómma,Democratic Party,,,cy-gov
+CYP,1095,2021-05-30,10708,945,NA,6.72,EDEK,Kinima Sosialdimokraton EDEK,Movement for Social Democracy EDEK,,,cy-gov
+CYP,1095,2021-05-30,10705,1575,NA,27.77,DISY,Dimokratikós Sinayermós,Democratic Rally,,,cy-gov
+CYP,1095,2021-05-30,10709,1621,NA,4.41,KOP,Kinima Oikologoi Perivallontistoi,Ecological and Environmental Movement,,,cy-gov
+CYP,1095,2021-05-30,10707,1768,NA,6.78,ELAM,Ethniko Laiko Metopo,National Popular Front,,,cy-gov
+CYP,1095,2021-05-30,10711,2626,NA,2.31,KINHMA,Kinima Allileggiis,Solidarity Movement,,,cy-gov
+CYP,1095,2021-05-30,10710,2627,NA,1,KGTZTK,Kinima gia ta zoa tis Kíprou,Animal Party Cyprus,,,cy-gov
+CYP,1095,2021-05-30,10712,2741,NA,6.1,DP,Dimokratiki Parataxi,Democratic Alignment,,,cy-gov
+CYP,1095,2021-05-30,10713,2815,NA,3.27,EP,Energi Polites,Active Citizens,,,cy-gov
+CYP,1095,2021-05-30,10714,2817,NA,2.82,Anex,Independents Movement,Independents Movement,,,cy-gov
+CYP,1095,2021-05-30,10715,2818,NA,1.56,AK, Ammókhostos yia tin Kípro,Famagusta for Cyprus,,,
+CYP,1095,2021-05-30,10716,2819,NA,1.35,AM,Afypnisis 2020,Awakening 2020,,,cy-gov
+CYP,1095,2021-05-30,10717,2820,NA,1.28,PL, Pní Laoú,People's Breath,,,
+CZE,1020,2017-10-21,9741,2,NA,5.31,TOP09,Tradice Odpovědnost Prosperita 09,Tradition Responsibility Prosperity 09,,,volby
+CZE,1020,2017-10-21,9738,196,NA,1.46,SZ,Strana zelených,Green Party,,,volby
+CZE,1020,2017-10-21,9739,363,NA,1.56,SSO,Strana svobodných občanů,Party of Free Citizens,,,volby
+CZE,1020,2017-10-21,9735,789,NA,7.27,CSSD,Česká strana sociálně demokratická,Czech Social Democratic Party,,,volby
+CZE,1020,2017-10-21,9734,829,NA,11.32,ODS,Občanská demokratická strana,Civic Democratic Party,,,volby
+CZE,1020,2017-10-21,9737,1173,NA,7.76,KSCM,Komunistická strana Cech a Moravy,Communist Party of Bohemia and Moravia,,,volby
+CZE,1020,2017-10-21,9743,1245,NA,5.8,KDU-CSL,Křesťanská a demokratická unie – Československá strana lidová,Christian Democratic Union -- People's Party,,,volby
+CZE,1020,2017-10-21,9736,2024,NA,5.18,STAN,Starostové a nezávislí,Mayors and Independents,,,volby
+CZE,1020,2017-10-21,9740,2261,NA,10.79,Pi,Ceska piratska strana,Czech Pirate Party,,,volby
+CZE,1020,2017-10-21,9742,2263,NA,29.64,ANO,Akce nespokojených občanů 2011,Action of Dissatisfied Citizens 2011,,,volby
+CZE,1020,2017-10-21,9744,2654,NA,10.64,SPD,Svoboda a přímá demokracie ,Freedom and Direct Democracy ,,,volby
+CZE,1099,2021-10-09,10762,2,10761,NA,TOP09,Tradice Odpovědnost Prosperita 09,Tradition Responsibility Prosperity 09,,,psp
+CZE,1099,2021-10-09,10771,196,NA,0.99,SZ,Strana zelených,Green Party,,,volby
+CZE,1099,2021-10-09,10758,789,NA,4.66,CSSD,Česká strana sociálně demokratická,Czech Social Democratic Party,,,volby
+CZE,1099,2021-10-09,10761,829,NA,27.79,ODS,Občanská demokratická strana,Civic Democratic Party,Electoral alliance: Together (Spolu),,"psp, volby"
+CZE,1099,2021-10-09,10759,1173,NA,3.61,KSCM,Komunistická strana Cech a Moravy,Communist Party of Bohemia and Moravia,,,volby
+CZE,1099,2021-10-09,10763,1245,10761,NA,KDU-CSL,Křesťanská a demokratická unie – Československá strana lidová,Christian Democratic Union -- People's Party,,,psp
+CZE,1099,2021-10-09,10767,2024,NA,15.62,STAN,Starostové a nezávislí,Mayors and Independents,,,"psp, volby"
+CZE,1099,2021-10-09,10766,2261,10767,NA,Pi,Ceska piratska strana,Czech Pirate Party,,,volby
+CZE,1099,2021-10-09,10757,2263,NA,27.13,ANO,Akce nespokojených občanů 2011,Action of Dissatisfied Citizens 2011,,,volby
+CZE,1099,2021-10-09,10760,2654,NA,9.56,SPD,Svoboda a přímá demokracie ,Freedom and Direct Democracy ,,,volby
+CZE,1099,2021-10-09,10768,2831,NA,4.68,P,Přísaha,Oath,,,volby
+CZE,1099,2021-10-09,10770,2832,NA,2.76,Tri,Trikolóra,Tricolour Citizens' Movement,,,volby
+CZE,1099,2021-10-09,10769,2854,NA,1.33,VB,Volný blok,Free Bloc,,,volby
+DEU,1016,2017-09-24,9709,41,NA,1,FW,Freie Wähler,Free Voters,,,bwl
+DEU,1016,2017-09-24,9707,543,NA,10.7,FDP,Freie Demokratische Partei,Free Democratic Party,,,bwl
+DEU,1016,2017-09-24,9701,558,NA,20.5,SPD,Sozialdemokratische Partei Deutschlands,Social Democratic Party of Germany,,,bwl
+DEU,1016,2017-09-24,9706,772,NA,8.9,B90/Gru,Bündnis 90 / Die Grünen,Alliance 90 / Greens,,,bwl
+DEU,1016,2017-09-24,9705,791,NA,9.2,PDS|Li,PDS | Die Linke,PDS | The Left,,,bwl
+DEU,1016,2017-09-24,9703,808,9702,26.8,CDU,Christlich Demokratische Union,Christian Democratic Union,,,bwl
+DEU,1016,2017-09-24,9704,1180,9702,6.2,CSU,Christlich Soziale Union,Christian Social Union,,,bwl
+DEU,1016,2017-09-24,9702,1727,NA,NA,CDU+CSU,Christlich Demokratische Union / Christlich Soziale Union,Christian Democratic Union / Christian Social Union,,,bwl
+DEU,1016,2017-09-24,9708,2253,NA,12.6,AfD,Alternative für Deutschland,Alternative for Germany,,,bwl
+DEU,1016,2017-09-24,9710,2649,NA,1,PARTEI,Die PARTEI,The PARTY,,,bwl
+DEU,1096,2021-09-26,10723,41,NA,2.43,FW,Freie Wähler,Free Voters,,,bwl
+DEU,1096,2021-09-26,10730,301,NA,1.45,Tier,Tierschutzpartei,Animal Protection Party,,,bwl
+DEU,1096,2021-09-26,10720,543,NA,11.46,FDP,Freie Demokratische Partei,Free Democratic Party,,,bwl
+DEU,1096,2021-09-26,10718,558,NA,25.74,SPD,Sozialdemokratische Partei Deutschlands,Social Democratic Party of Germany,,,bwl
+DEU,1096,2021-09-26,10722,772,NA,14.75,B90/Gru,Bündnis 90 / Die Grünen,Alliance 90 / Greens,,,bwl
+DEU,1096,2021-09-26,10721,791,NA,4.89,PDS|Li,PDS | Die Linke,PDS | The Left,,,bwl
+DEU,1096,2021-09-26,10726,808,10725,18.9,CDU,Christlich Demokratische Union,Christian Democratic Union,,,bwl
+DEU,1096,2021-09-26,10727,1180,10725,5.17,CSU,Christlich Soziale Union,Christian Social Union,,,bwl
+DEU,1096,2021-09-26,10725,1727,NA,NA,CDU+CSU,Christlich Demokratische Union / Christlich Soziale Union,Christian Democratic Union / Christian Social Union,,,bwl
+DEU,1096,2021-09-26,10719,2253,NA,10.34,AfD,Alternative für Deutschland,Alternative for Germany,,,bwl
+DEU,1096,2021-09-26,10724,2649,NA,0.99,PARTEI,Die PARTEI,The PARTY,,,bwl
+DEU,1096,2021-09-26,10729,2821,NA,1.36,dieBasis,Basisdemokratische Partei Deutschland,Grassroots Democratic Party of Germany,,,bwl
+DEU,1096,2021-09-26,10728,2850,NA,0.12,SSW,Südschleswigscher Wählerverband,South Schleswig Voter League,,,bwl
+DNK,976,2015-06-18,9235,74,9273,NA,Si,Siumut,Forward (Greenland),,,knr
+DNK,976,2015-06-18,9226,211,NA,4.6,RV,Det Radikale Venstre,Danish Social Liberal Party,,,valgside
+DNK,976,2015-06-18,9232,306,NA,7.8,En-O,Enhedslisten – De Rød-Grønne,Red-Green Alliance,,,valgside
+DNK,976,2015-06-18,9229,376,NA,7.5,NLA,Ny-Liberal Alliance,New-Liberal Alliance,,,valgside
+DNK,976,2015-06-18,9227,590,NA,3.4,KF,Konservative,Conservatives,,,valgside
+DNK,976,2015-06-18,9242,1331,NA,0.8,KrF,Kristeligt Folkeparti,Christian People's Party,,,valgside
+DNK,976,2015-06-18,9230,1418,NA,21.1,DF,Dansk Folkeparti,Danish People's Party,,,valgside
+DNK,976,2015-06-18,9231,1605,NA,19.5,V,Venstre,Liberal Party,,,valgside
+DNK,976,2015-06-18,9225,1629,NA,26.3,Sd,Socialdemokraterne,Social Democrats,,,valgside
+DNK,976,2015-06-18,9273,1634,NA,NA,GrFa,Grønland og Færøerne,Greenland and Faroe Islands,,,
+DNK,976,2015-06-18,9228,1644,NA,4.2,SF,Socialistisk Folkeparti,Socialist Peoples Party,,,valgside
+DNK,976,2015-06-18,9234,1891,9273,NA,IA,Inuit Ataqatigiit,Community of the People,,,knr
+DNK,976,2015-06-18,9237,1894,9273,NA,Jf,Javnaðarflokkurin,Social Democratic Party (Faroe Islands),,,kvf
+DNK,976,2015-06-18,9233,2567,NA,4.8,A,Alternativet,The Alternative,,,valgside
+DNK,976,2015-06-18,9236,2568,9273,NA,T,Tjóðveldi,Republic (Faroe Islands),,,kvf
+DNK,1116,2022-11-01,11056,74,11054,NA,Si,Siumut,Forward (Greenland),,,folketing
+DNK,1116,2022-11-01,11031,211,NA,3.8,RV,Det Radikale Venstre,Danish Social Liberal Party,,,valgside
+DNK,1116,2022-11-01,11038,306,NA,5.1,En-O,Enhedslisten – De Rød-Grønne,Red-Green Alliance,,,valgside
+DNK,1116,2022-11-01,11040,376,NA,7.9,NLA,Ny-Liberal Alliance,New-Liberal Alliance,,,valgside
+DNK,1116,2022-11-01,11032,590,NA,5.5,KF,Konservative,Conservatives,,,valgside
+DNK,1116,2022-11-01,11036,1418,NA,2.6,DF,Dansk Folkeparti,Danish People's Party,,,valgside
+DNK,1116,2022-11-01,11037,1605,NA,13.3,V,Venstre,Liberal Party,,,valgside
+DNK,1116,2022-11-01,11030,1629,NA,27.5,Sd,Socialdemokraterne,Social Democrats,,,valgside
+DNK,1116,2022-11-01,11054,1634,NA,NA,GrFa,Grønland og Færøerne,Greenland and Faroe Islands,,,
+DNK,1116,2022-11-01,11034,1644,NA,8.3,SF,Socialistisk Folkeparti,Socialist Peoples Party,,,valgside
+DNK,1116,2022-11-01,11055,1891,11054,NA,IA,Inuit Ataqatigiit,Community of the People,,,folketing
+DNK,1116,2022-11-01,11057,1892,11054,NA,Sbf,Sambandsflokkurin,Union Party (Faroe Islands),,,folketing
+DNK,1116,2022-11-01,11058,1894,11054,NA,Jf,Javnaðarflokkurin,Social Democratic Party (Faroe Islands),,,folketing
+DNK,1116,2022-11-01,11041,2058,NA,0.9,no-seat,no seat,no seat,Independent Greens – Denmark's New Left-Wing Party (Frie Grønne – Danmarks nye venstrefløjsparti),,valgside
+DNK,1116,2022-11-01,11039,2567,NA,3.3,A,Alternativet,The Alternative,,,valgside
+DNK,1116,2022-11-01,11033,2781,NA,3.7,NB,Nye Borgerlige,The New Right,,,valgside
+DNK,1116,2022-11-01,11035,2887,NA,9.3,M,Moderaterne,Moderates,,,valgside
+DNK,1116,2022-11-01,11042,2888,NA,8.1,AE,Danmarksdemokraterne,Denmark Democrats,,,valgside
+ESP,1005,2016-06-26,9563,118,10371,NA,PCE|IU,Partido Communista | Izquierda Unida,Communist Party | United Left,,,mi
+ESP,1005,2016-06-26,9561,234,NA,0.33,CC,Coalición Canaria,Canary Coalition,,,mi
+ESP,1005,2016-06-26,9550,645,NA,33.03,AP-P,Alianza-Partido Popular,People's Alliance-Party,,,mi
+ESP,1005,2016-06-26,9556,757,NA,2.63,ERC,Esquerra Republicana de Catalunya,Republican Left of Catalonia,,,mi
+ESP,1005,2016-06-26,9551,902,NA,22.66,PSOE,Partido Socialista Obrero Español,Spanish Socialist Workers Party,,,mi
+ESP,1005,2016-06-26,9559,1361,NA,1.2,PNV,Partido Nacionalista Vasco – Euzko Alderdi Jeltzalea,Basque Nationalist Party,,,mi
+ESP,1005,2016-06-26,9553,2375,NA,13.05,Cs,Ciudadanos – Partido de la Ciudadanía,Citizens -- Party of the Citizenry,,,mi
+ESP,1005,2016-06-26,9552,2376,10371,13.37,P,Podemos,We Can,Electoral alliance with Izquierda Unida (United Left) and Equo (Equo).,,mi
+ESP,1005,2016-06-26,9562,2381,NA,1.19,PACMA,Partido Animalista Contra el Maltrato Animal,Animalist Party Against Mistreatment to Animals,,,mi
+ESP,1005,2016-06-26,9560,2603,NA,0.77,EHB,Euskal Herria Bildu,Basque Country Unite,,,mi
+ESP,1005,2016-06-26,9558,2604,10371,1.44,EM|GCE,En Marea | Grupo Común da Esquerda,En Masse | Common Group of the Left,"Electoral alliance with Podemos Galicia (We Can Galicia), Anova (Anova-Nationalist Brotherhood), Esquerda Unida-Izquierda Unida (United Left of Galicia), Marea Galega (Citizen Meeting for a Galician Tide), Marea Atlántica (Atlantic Tide), Compostela Aberta (Open Compostela), Ferrol en Común (Ferrol in Common) and Ourense in Common. ",,mi
+ESP,1005,2016-06-26,9557,2605,NA,2.01,CDC|JxCat,Convergència Democràtica | Junts per Catalunya,Democratic Convergence | Together for Catalonia,,,mi
+ESP,1005,2016-06-26,9554,2606,10371,3.55,ECP,En Comú Podem,In Common We Can,"Electoral alliance with Podem Catalunya (We Can Catalonia), Barcelona en Comú (Barcelona in Common), Iniciativa per Catalunya Verds (Initiative for Catalonia Greens), Esquerra Unida i Alternativa (United and Alternative Left) and Pirata.cat (Pirate Party of Catalonia).",,mi
+ESP,1005,2016-06-26,9555,2607,10371,2.74,C|AV,Compromís | A la valenciana,Compromise | A la valenciana,"Electoral alliance with Esquerra Unida del País Valencià (United Left of the Valencian Country) and Compromís (Commitment Coalition) (Electoral alliance with Bloc (Valencian Nationalist Bloc), Iniciativa (Initiative of the Valencian People), Verds (Greens-Equo of the Valencian Country) and People of Compromís (Gent). ",,mi
+ESP,1005,2016-06-26,10371,2724,NA,NA,UP,Unidas Podemos,United We Can,,,mi
+ESP,1005,2016-06-26,10632,2804,10371,NA,Equo,Equo,Equo,,,
+ESP,1085,2019-11-10,10638,118,10510,NA,PCE|IU,Partido Communista | Izquierda Unida,Communist Party | United Left,,,
+ESP,1085,2019-11-10,10508,234,NA,0.51,CC,Coalición Canaria,Canary Coalition,,,boe
+ESP,1085,2019-11-10,10509,520,NA,0.5,BNG,Bloque Nacionalista Galego,Galician Nationalist Bloc,,,boe
+ESP,1085,2019-11-10,10501,645,NA,20.81,AP-P,Alianza-Partido Popular,People's Alliance-Party,,,boe
+ESP,1085,2019-11-10,10514,757,NA,3.61,ERC,Esquerra Republicana de Catalunya,Republican Left of Catalonia,Electoral alliance with Sobiranistes (Sovereigntists).,,boe
+ESP,1085,2019-11-10,10500,902,NA,28,PSOE,Partido Socialista Obrero Español,Spanish Socialist Workers Party,,,boe
+ESP,1085,2019-11-10,10505,1361,NA,1.56,PNV,Partido Nacionalista Vasco – Euzko Alderdi Jeltzalea,Basque Nationalist Party,,,boe
+ESP,1085,2019-11-10,10519,2294,NA,0.37,one-seat,one seat,one seat,"Partido Regionalista de Cantabria (Regionalist Party of Cantabria) 68,830 votes (0.28%); ¡Teruel Existe! (Teruel Exists) 19,761 votes (0.08%)",,boe
+ESP,1085,2019-11-10,10503,2375,NA,6.8,Cs,Ciudadanos – Partido de la Ciudadanía,Citizens -- Party of the Citizenry,,,boe
+ESP,1085,2019-11-10,10511,2376,10510,9.82,P,Podemos,We Can,Electoral alliance with Izquierda Unida (United Left).,,boe
+ESP,1085,2019-11-10,10502,2380,NA,15.08,Vox,Vox,Voice,,,boe
+ESP,1085,2019-11-10,10518,2381,NA,0.94,PACMA,Partido Animalista Contra el Maltrato Animal,Animalist Party Against Mistreatment to Animals,,,boe
+ESP,1085,2019-11-10,10506,2603,NA,1.14,EHB,Euskal Herria Bildu,Basque Country Unite,,,boe
+ESP,1085,2019-11-10,10513,2604,10510,0.78,EM|GCE,En Marea | Grupo Común da Esquerda,En Masse | Common Group of the Left,"Electoral alliance with Podemos (We Can), Esquerda Unida (United Left Galicia) and ANOVA – Irmandade Nacionalista (Anova – Nationalist Brotherhood).",,boe
+ESP,1085,2019-11-10,10504,2605,NA,2.19,CDC|JxCat,Convergència Democràtica | Junts per Catalunya,Democratic Convergence | Together for Catalonia,,,boe
+ESP,1085,2019-11-10,10512,2606,10510,2.26,ECP,En Comú Podem,In Common We Can,"Electoral alliance with Podem Catalunya (We Can Catalonia), Barcelona en Comú (Barcelona in Common), Iniciativa per Catalunya Verds (Initiative for Catalonia Greens) and Esquerra Unida i Alternativa (United and Alternative Left).",,
+ESP,1085,2019-11-10,10517,2607,10516,0.73,C|AV,Compromís | A la valenciana,Compromise | A la valenciana,"Electoral alliance with Bloc Nacionalista Valencià (Valencian Nationalist Bloc), Iniciativa del Poble Valencià (Valencian People's Initiative), Verds Equo del País Valencià (Greens Equo of the Valencian Country) and Más País (More Country).",,boe
+ESP,1085,2019-11-10,10507,2723,NA,0.41,NA+,Navarra Suma,Sum Navarre,,,boe
+ESP,1085,2019-11-10,10510,2724,NA,NA,UP,Unidas Podemos,United We Can,,,boe
+ESP,1085,2019-11-10,10515,2792,NA,1.02,CUP,Candidatura d'Unitat Popular,Popular Unity Candidacy,,,boe
+ESP,1085,2019-11-10,10516,2804,NA,1.46,Equo,Equo,Equo,Electoral alliance with Equo (Equo).,Electoral alliance: More Country (Más País),boe
+EST,853,2015-03-01,8402,113,NA,27.69,ERe,Eesti Reformierakond,Estonian Reform Party,,,vvk
+EST,853,2015-03-01,8408,219,NA,0.9,EER,Erakond Eestimaa Rohelised,Estonian Greens,,,vvk
+EST,853,2015-03-01,8407,417,NA,8.15,ERa/EKR,Eestimaa Rahvalliit / Eesti Konservatiivne Rahvaerakond,People's Union of Estonia / Conservative People's Party,,,vvk
+EST,853,2015-03-01,8403,1137,NA,24.81,EK,Eesti Keskerakond,Estonian Centre Party,,,vvk
+EST,853,2015-03-01,8404,1448,NA,15.19,SDE|M,Sotsiaaldemokraatlik Erakond | Mõõdukad,Social Democratic Party | Moderates,,,vvk
+EST,853,2015-03-01,8405,1597,NA,13.71,IRL,Erakond Isamaa ja Res Publica Liit,Pro Patria and Res Publica Union,,,vvk
+EST,853,2015-03-01,8406,2409,NA,8.69,EV,Eesti Vabaerakond,Free Party,,,vvk
+EST,1044,2019-03-03,10022,113,NA,28.9,ERe,Eesti Reformierakond,Estonian Reform Party,,,vvk
+EST,1044,2019-03-03,10028,219,NA,1.8,EER,Erakond Eestimaa Rohelised,Estonian Greens,,,vvk
+EST,1044,2019-03-03,10024,417,NA,17.8,ERa/EKR,Eestimaa Rahvalliit / Eesti Konservatiivne Rahvaerakond,People's Union of Estonia / Conservative People's Party,,,vvk
+EST,1044,2019-03-03,10023,1137,NA,23.1,EK,Eesti Keskerakond,Estonian Centre Party,,,vvk
+EST,1044,2019-03-03,10026,1448,NA,9.8,SDE|M,Sotsiaaldemokraatlik Erakond | Mõõdukad,Social Democratic Party | Moderates,,,vvk
+EST,1044,2019-03-03,10025,1597,NA,11.4,IRL,Erakond Isamaa ja Res Publica Liit,Pro Patria and Res Publica Union,,,vvk
+EST,1044,2019-03-03,10030,2409,NA,1.2,EV,Eesti Vabaerakond,Free Party,,,vvk
+EST,1044,2019-03-03,10027,2720,NA,4.4,E200,Erakond Eesti 200,Estonia 200,,,vvk
+EST,1044,2019-03-03,10029,2721,NA,1.2,ELE,Elurikkuse Erakond,Richness of Life,,,vvk
+FIN,855,2015-04-19,8421,66,NA,0.56,AS,Åländsk Samling,Aland Coalition,,,vaalit
+FIN,855,2015-04-19,8415,94,NA,21.1,KESK,Keskusta,Centre Party,,,vaalit
+FIN,855,2015-04-19,8414,200,NA,17.65,SP|P,Suomen Puolue | Perussuomalaiset,Finnish Party | True Finns,,,vaalit
+FIN,855,2015-04-19,8413,395,NA,16.51,SSDP,Suomen Sosialidemokraattinen Puolue – Finlands Socialdemokratiska Parti,Social Democratic Party of Finland,,,vaalit
+FIN,855,2015-04-19,8418,585,NA,4.88,RKP-SFP,Ruotsalainen Kansanpuolue – Svenska Folkepartiet i Finland,Swedish People's Party,,,vaalit
+FIN,855,2015-04-19,8417,1062,NA,8.53,VIHR,Vihreä Liitto – Gröna Förbundet,Green League,,,vaalit
+FIN,855,2015-04-19,8412,1118,NA,18.2,KOK,Kansallinen Kokoomus – Samlingspartiet,National Coalition Party,,,vaalit
+FIN,855,2015-04-19,8416,1292,NA,7.13,DL|VAS,Demokraattinen Liitto – Demokratiska Förbundet | Vasemmistoliitto – Vänsterförbundet ,Democratic Union | Left Alliance,,,vaalit
+FIN,855,2015-04-19,8419,1463,NA,3.54,KD,Kristillisdemokraatit – Kristdemokraterna,Christian Democrats,,,vaalit
+FIN,855,2015-04-19,8420,2412,NA,0.85,Pi,Piraattipuolue,Pirate Party Finland,,,vaalit
+FIN,1045,2019-04-14,10603,66,NA,0.38,AS,Åländsk Samling,Aland Coalition,,,vaalit
+FIN,1045,2019-04-14,10031,94,NA,13.8,KESK,Keskusta,Centre Party,,,vaalit
+FIN,1045,2019-04-14,10032,200,NA,17.5,SP|P,Suomen Puolue | Perussuomalaiset,Finnish Party | True Finns,,,vaalit
+FIN,1045,2019-04-14,10034,395,NA,17.7,SSDP,Suomen Sosialidemokraattinen Puolue – Finlands Socialdemokratiska Parti,Social Democratic Party of Finland,,,vaalit
+FIN,1045,2019-04-14,10037,585,NA,4.5,RKP-SFP,Ruotsalainen Kansanpuolue – Svenska Folkepartiet i Finland,Swedish People's Party,,,vaalit
+FIN,1045,2019-04-14,10035,1062,NA,11.5,VIHR,Vihreä Liitto – Gröna Förbundet,Green League,,,vaalit
+FIN,1045,2019-04-14,10033,1118,NA,17,KOK,Kansallinen Kokoomus – Samlingspartiet,National Coalition Party,,,vaalit
+FIN,1045,2019-04-14,10036,1292,NA,8.2,DL|VAS,Demokraattinen Liitto – Demokratiska Förbundet | Vasemmistoliitto – Vänsterförbundet ,Democratic Union | Left Alliance,,,vaalit
+FIN,1045,2019-04-14,10038,1463,NA,3.9,KD,Kristillisdemokraatit – Kristdemokraterna,Christian Democrats,,,vaalit
+FIN,1045,2019-04-14,10605,2645,NA,0.97,UV|SIN,Uusi vaihtoehto | Sininen tulevaisuus,New Alternative | Blue Reform,,,vaalit
+FIN,1045,2019-04-14,10604,2801,NA,2.25,LN,Liike Nyt,Movement Now,,,
+FRA,1014,2017-06-18,9682,177,9679,1.6,d-gauche,divers gauche,other left,,,ref
+FRA,1014,2017-06-18,9684,270,NA,13.2,FN,Rassemblement National ,National Rally,,,ref
+FRA,1014,2017-06-18,9683,285,9676,2.76,d-droite,divers droite,other right,,,ref
+FRA,1014,2017-06-18,9677,509,9675,4.12,UDF|MD,Union pour la démocratie française | Mouvement démocrate,Union for French Democracy | Democratic Movement,,,ref
+FRA,1014,2017-06-18,9676,658,NA,15.77,UMP|LR,Union pour un mouvement populaire | Les Républicains,Union for a Popular Movement | The Republicans,,,ref
+FRA,1014,2017-06-18,9680,686,NA,2.72,PCF,Parti communiste française,French Communist Party,,,ref
+FRA,1014,2017-06-18,9685,873,NA,4.3,V,Les Verts,Greens,,,ref
+FRA,1014,2017-06-18,9690,947,NA,NA,none,sans étiquette,no party affiliation,regional parties (Régionaliste),"Vote share: 0.90
+Votes: 204049",ref
+FRA,1014,2017-06-18,9689,1328,NA,NA,etc,divers,others,,"Vote share: 2.21
+Votes: 500309",ref
+FRA,1014,2017-06-18,9681,1492,9679,0.47,PRG,Parti radical de gauche,Radical Party of the Left,,,ref
+FRA,1014,2017-06-18,9679,1539,NA,7.44,PS,Parti socialiste,Socialist Party,,,ref
+FRA,1014,2017-06-18,9688,2079,NA,0.3,ex-dro,extrême droite,other far-right,,,ref
+FRA,1014,2017-06-18,9691,2083,NA,0.77,ex-gau,extrême gauche,other far-left,,,ref
+FRA,1014,2017-06-18,9678,2273,9676,3.03,UDI,Union des démocrates et indépendants,Union of Democrats and Independents,,,ref
+FRA,1014,2017-06-18,9686,2399,NA,1.17,DLR|DLF,Debout la république | Debout la France,Republic Arise | France Arise,,,ref
+FRA,1014,2017-06-18,9675,2643,NA,28.21,REM|R,La République En Marche! | Renaissance,The Republic Onwards! | Renaissance,,,ref
+FRA,1014,2017-06-18,9687,2644,NA,11.03,FI,La France Insoumise,Unbowed France,,,ref
+FRA,1014,2017-06-18,10695,2813,9675,NA,PE,Parti écologiste,Ecologist Party,,,
+FRA,1110,2022-06-19,10915,177,NA,3.14,d-gauche,divers gauche,other left,,,ref
+FRA,1110,2022-06-19,10917,270,NA,18.68,FN,Rassemblement National ,National Rally,,,ref
+FRA,1110,2022-06-19,10916,285,NA,2.33,d-droite,divers droite,other right,,,ref
+FRA,1110,2022-06-19,10949,401,10918,NA,PR,Parti radical-socialiste ,Radical Socialist Party,,,
+FRA,1110,2022-06-19,10919,509,10918,NA,UDF|MD,Union pour la démocratie française | Mouvement démocrate,Union for French Democracy | Democratic Movement,,,
+FRA,1110,2022-06-19,10920,658,NA,10.42,UMP|LR,Union pour un mouvement populaire | Les Républicains,Union for a Popular Movement | The Republicans,,,ref
+FRA,1110,2022-06-19,10925,686,10922,NA,PCF,Parti communiste française,French Communist Party,,,
+FRA,1110,2022-06-19,10923,873,10922,NA,V,Les Verts,Greens,,,
+FRA,1110,2022-06-19,10926,947,NA,1.28,none,sans étiquette,no party affiliation,Regional Parties (Régionaliste),,ref
+FRA,1110,2022-06-19,10928,1328,NA,0.85,etc,divers,others,,,ref
+FRA,1110,2022-06-19,10924,1539,10922,NA,PS,Parti socialiste,Socialist Party,,,
+FRA,1110,2022-06-19,10950,2083,NA,1.17,ex-gau,extrême gauche,other far-left,,,ref
+FRA,1110,2022-06-19,10927,2273,NA,0.87,UDI,Union des démocrates et indépendants,Union of Democrats and Independents,,,ref
+FRA,1110,2022-06-19,10918,2643,NA,25.75,REM|R,La République En Marche! | Renaissance,The Republic Onwards! | Renaissance,Electoral alliance: Ensemble (Ensemble Citoyens),,ref
+FRA,1110,2022-06-19,10922,2644,NA,25.66,FI,La France Insoumise,Unbowed France,Electoral alliance: New Ecological and Social People's Union (Nouvelle Union populaire écologique et sociale NUPES),,ref
+FRA,1110,2022-06-19,10951,2813,NA,2.67,PE,Parti écologiste,Ecologist Party,,,ref
+FRA,1110,2022-06-19,10948,2857,10918,NA,H,Horizons,Horizons,,,
+FRA,1110,2022-06-19,10946,2858,NA,1.25,d-centre,divers centre,other centre,,,ref
+FRA,1110,2022-06-19,10947,2859,NA,0.9,one-seat,one seat,one seat,Souvereignist Right (Droite Souverainiste),,ref
+FRA,1110,2022-06-19,10952,2860,NA,4.24,R!,Reconquête,Reconquest,,,ref
+FRA,1110,2022-06-19,10954,2862,10918,NA,Agir,"Agir, la droite constructive","Act, the constructive right",,,
+GBR,1013,2017-06-08,9665,311,NA,0.5,Plaid,Plaid Cymru,Plaid Cymru,,,bbc
+GBR,1013,2017-06-08,9663,319,NA,0.9,DUP,Democratic Unionist Party,Democratic Unionist Party,,,bbc
+GBR,1013,2017-06-08,9666,467,NA,1.63,GP,Green Party,Green Party,,,bbc
+GBR,1013,2017-06-08,9662,659,NA,7.37,Lib,Liberals,Liberals,,,bbc
+GBR,1013,2017-06-08,9664,689,NA,0.7,SF,Sinn Féin,Sinn Fein,,,bbc
+GBR,1013,2017-06-08,9659,773,NA,42.45,Con,Conservatives,Conservatives,,"Includes the seat (1) and votes (34,299) of the speaker John Bercow.",bbc
+GBR,1013,2017-06-08,9667,1272,NA,1.8,UKIP,United Kingdom Independence Party,United Kingdom Independence Party,,,bbc
+GBR,1013,2017-06-08,9661,1284,NA,3,SNP,Scottish National Party – Pàrtaidh Nàiseanta na h-Alba,Scottish National Party,,,bbc
+GBR,1013,2017-06-08,9660,1556,NA,39.99,Lab,Labour Party,Labour,,,bbc
+GBR,1013,2017-06-08,9668,2296,NA,0.58,one-seat,one seat,one seat,Sylvia Hermon (Independent Unionist),,bbc
+GBR,1086,2019-12-12,10526,311,NA,0.48,Plaid,Plaid Cymru,Plaid Cymru,,,bbc
+GBR,1086,2019-12-12,10524,319,NA,0.76,DUP,Democratic Unionist Party,Democratic Unionist Party,,,bbc
+GBR,1086,2019-12-12,10528,467,NA,2.7,GP,Green Party,Green Party,,,bbc
+GBR,1086,2019-12-12,10523,659,NA,11.55,Lib,Liberals,Liberals,,,bbc
+GBR,1086,2019-12-12,10525,689,NA,0.57,SF,Sinn Féin,Sinn Fein,,,bbc
+GBR,1086,2019-12-12,10520,773,NA,43.63,Con,Conservatives,Conservatives,,,bbc
+GBR,1086,2019-12-12,10527,1023,NA,0.37,SDLP,Social Democratic and Labour Party,Social Democratic and Labour Party,,,bbc
+GBR,1086,2019-12-12,10522,1284,NA,3.88,SNP,Scottish National Party – Pàrtaidh Nàiseanta na h-Alba,Scottish National Party,,,bbc
+GBR,1086,2019-12-12,10521,1556,NA,32.16,Lab,Labour Party,Labour,,,bbc
+GBR,1086,2019-12-12,10530,2729,NA,2.01,BP,Brexit Party,Brexit Party,,,bbc
+GBR,1086,2019-12-12,10529,2731,NA,0.42,APoNI,Alliance Party of Northern Ireland,Alliance Party of Northern Ireland,,,bbc
+GRC,992,2015-09-20,9398,47,NA,28.1,ND,Néa Đimokratía,New Democracy,,,mig
+GRC,992,2015-09-20,9402,614,NA,5.55,KKE,Kommounistikó Kómma Elládas,Communist Party of Greece,,,mig
+GRC,992,2015-09-20,9400,1338,NA,6.28,PASOK,Panellinio Sosialistikó Kínima,Panhellenic Socialist Movement,,,mig
+GRC,992,2015-09-20,9397,1592,NA,35.46,SYRIZA,Synaspismós Rizospastikís Aristerás,Coalition of the Radical Left,,,mig
+GRC,992,2015-09-20,9404,2091,NA,3.69,ANEL,Anexartitoi Ellines,Independent Greeks,,,mig
+GRC,992,2015-09-20,9399,2092,NA,6.99,LS-CA,Laikos Syndesmos – Chrysi Avg,Peoples Association -- Golden Dawn,,,mig
+GRC,992,2015-09-20,9401,2093,9400,NA,DIMAR,Dimokratiki Aristera,Democratic Left,,,mig
+GRC,992,2015-09-20,9405,2165,NA,3.43,EK,Enosi Kentroon,Union of Centrists,,,mig
+GRC,992,2015-09-20,9403,2346,NA,4.09,TP,To Potami,The River,,,mig
+GRC,992,2015-09-20,9406,2596,NA,2.86,LE|PE,Laïkí Enótita | Plefsi Eleftherias,Popular Unity | Course of Freedom,,,mig
+GRC,1078,2019-07-07,10391,47,NA,39.85,ND,Néa Đimokratía,New Democracy,,,mig
+GRC,1078,2019-07-07,10395,614,NA,5.3,KKE,Kommounistikó Kómma Elládas,Communist Party of Greece,,,mig
+GRC,1078,2019-07-07,10393,1338,NA,8.1,PASOK,Panellinio Sosialistikó Kínima,Panhellenic Socialist Movement, Electoral alliance: Movement for Change (Kinima Allagis) with Panhellenic Socialist Movement (Panellinio Sosialistikó Kínima) and Movement of Democratic Socialists (Kinima Dimokraton Sosialiston),,mig
+GRC,1078,2019-07-07,10392,1592,NA,31.53,SYRIZA,Synaspismós Rizospastikís Aristerás,Coalition of the Radical Left,,,mig
+GRC,1078,2019-07-07,10398,2092,NA,2.93,LS-CA,Laikos Syndesmos – Chrysi Avg,Peoples Association -- Golden Dawn,,,mig
+GRC,1078,2019-07-07,10400,2165,NA,1.24,EK,Enosi Kentroon,Union of Centrists,,,mig
+GRC,1078,2019-07-07,10394,2407,10393,NA,KIDISO,Kinima Dimokraton Sosialiston,Movement of Democratic Socialists,,,mig
+GRC,1078,2019-07-07,10399,2596,NA,1.46,LE|PE,Laïkí Enótita | Plefsi Eleftherias,Popular Unity | Course of Freedom,,,mig
+GRC,1078,2019-07-07,10397,2742,NA,3.44,MeRA25,Métopo Evropaikís Realistikís Anypakoís,European Realistic Disobedience Front,,,mig
+GRC,1078,2019-07-07,10396,2780,NA,3.7,EL,Elliniki Lisi,Greek Solution,,,mig
+GRC,1078,2019-07-07,11204,2902,10400,NA,Sp,Spartiátes,Spartans,,,
+HRV,1007,2016-09-11,9579,276,NA,35.17,HDZ,Hrvatska demokratska zajednica,Croatian Democratic Union,Electoral alliance with Croatian Christian Democratic Party (Hrvatska demokršćanska stranka) ,,
+HRV,1007,2016-09-11,9580,1102,9579,NA,HSLS,Hrvatska socijalno liberalna stranka,Croatian Social Liberal Party,,,
+HRV,1007,2016-09-11,9582,1384,9581,NA,HNS-LD,Hrvatska narodna stranka – Liberalni demokrati,Croatian People's Party -- Liberal Democrats,,,
+HRV,1007,2016-09-11,9584,1465,9581,NA,HSS,Hrvatska seljačka stranka,Croatian Peasant Party,,,
+HRV,1007,2016-09-11,9581,1493,NA,32.18,SPH,Socijaldemokratska partija Hrvatske,Social Democratic Party of Croatia,Electoral alliance: People's Coalition (Narodna koalicija),,
+HRV,1007,2016-09-11,9589,1627,NA,2.18,IDS,Istarski demokratski sabor,Istrian Democratic Assembly,Electoral alliance: Even Stronger Istria Coalition with List for Rijeka (Lista za Rijeku) ,,
+HRV,1007,2016-09-11,10424,2133,9592,NA,SDSS,Samostalna demokratska srpska stranka, Independent Democratic Serb Party,,,
+HRV,1007,2016-09-11,9583,2134,9581,NA,HSU,Hrvatska stranka umirovljenika,Croatian Party of Pensioners,,,
+HRV,1007,2016-09-11,9591,2135,NA,1.19,HDSSB,Hrvatski demokratski savez Slavonije i Baranje,Croatian Democratic Alliance of Slavonia and Baranja,,,
+HRV,1007,2016-09-11,9592,2192,NA,1.92,ethnic,ethnic,ethnic,,,
+HRV,1007,2016-09-11,9590,2196,9589,NA,PGS,Primorsko goranski savez,Alliance of Primorje-Gorski,,,
+HRV,1007,2016-09-11,9588,2198,9587,NA,HDSS,Hrvatska demokratska seljačka stranka,Croatian Democratic Peasant Party,,,
+HRV,1007,2016-09-11,9593,2295,NA,0.26,one-seat,one seat,one seat,,,
+HRV,1007,2016-09-11,9587,2612,NA,5.92,ZiZi,Živi zid,Human Shield ,"Electoral alliance: The Only Option Coalition with Change Croatia, Youth Action and Alphabet of democracy",,
+HRV,1007,2016-09-11,9594,2614,9586,NA,NS,Narodna stranka – Reformisti,People's Party -- Reformists ,,,
+HRV,1007,2016-09-11,9585,2615,NA,9.43,Most,Most nezavisnih lista,Bridge of Independent Lists,,,
+HRV,1007,2016-09-11,9586,2628,NA,3.84,MB,Milan Bandić 365 – Stranka rada i solidarnosti,Milan Bandic 365 -- The Party of Labour and Solidarity,"Electoral alliance: For Prime Minister Coalition with Novi val, HSS SR and BUZ",,
+HRV,1094,2020-07-05,10668,276,NA,37.26,HDZ,Hrvatska demokratska zajednica,Croatian Democratic Union,Electoral alliance with Croatian Demochristian Democratic Party (Hrvatska demokršćanska stranka; HDS),,ibz
+HRV,1094,2020-07-05,10669,1102,10668,NA,HSLS,Hrvatska socijalno liberalna stranka,Croatian Social Liberal Party,,,ibz
+HRV,1094,2020-07-05,10683,1384,NA,1.3,HNS-LD,Hrvatska narodna stranka – Liberalni demokrati,Croatian People's Party -- Liberal Democrats,,,ibz
+HRV,1094,2020-07-05,10672,1465,10671,NA,HSS,Hrvatska seljačka stranka,Croatian Peasant Party,,,osce
+HRV,1094,2020-07-05,10671,1493,NA,23.88,SPH,Socijaldemokratska partija Hrvatske,Social Democratic Party of Croatia,Electoral alliance: Restart Coalition (Restart koalicija) with Civic Liberal Alliance (Građansko-liberalni savez;  Glas) and Damir Bajs Independent List (Damir Bajs Nezavisna Lista; DBNL),,osce
+HRV,1094,2020-07-05,10673,1627,10671,NA,IDS,Istarski demokratski sabor,Istrian Democratic Assembly,,,ibz
+HRV,1094,2020-07-05,10686,2133,10685,0.78,SDSS,Samostalna demokratska srpska stranka, Independent Democratic Serb Party,,,osce
+HRV,1094,2020-07-05,10674,2134,10671,NA,HSU,Hrvatska stranka umirovljenika,Croatian Party of Pensioners,,,ibz
+HRV,1094,2020-07-05,10670,2135,10668,NA,HDSSB,Hrvatski demokratski savez Slavonije i Baranje,Croatian Democratic Alliance of Slavonia and Baranja,,,ibz
+HRV,1094,2020-07-05,10677,2185,10676,NA,Hrast,Hrvatski rast,Croatian Growth,,,ibz
+HRV,1094,2020-07-05,10685,2192,NA,1.76,ethnic,ethnic,ethnic,,,osce
+HRV,1094,2020-07-05,10675,2196,10671,NA,PGS,Primorsko goranski savez,Alliance of Primorje-Gorski,,,ibz
+HRV,1094,2020-07-05,10682,2612,NA,2.26,ZiZi,Živi zid,Human Shield ,,,ibz
+HRV,1094,2020-07-05,10684,2614,NA,1.01,NS,Narodna stranka – Reformisti,People's Party -- Reformists ,,,ibz
+HRV,1094,2020-07-05,10678,2615,NA,7.39,Most,Most nezavisnih lista,Bridge of Independent Lists,,,ibz
+HRV,1094,2020-07-05,10681,2772,NA,3.98,P,Pametno,Intelligently,,,ibz
+HRV,1094,2020-07-05,10676,2809,NA,10.89,DP,Domovinski pokret,Homeland Movement,"Electoral alliance with Croatian Conservative Party (Hrvatska konzervativna stranka; HKS), Bloc for Croatia (Blok za Hrvatsku; BzH) and Green List (Zelena lista; ZL)",,ibz
+HRV,1094,2020-07-05,10680,2810,NA,6.99,M!,Možemo! – politička platforma,We Can! -- Political Platform,Electoral alliance: Green–Left Coalition (Zeleno–lijeva koalicija) with New Left (Nova ljevica; NL) and Workers' Front (Radnička fronta; RF),,ibz
+HUN,814,2014-04-06,7810,403,NA,5.34,LMP,Lehet Más a Politika,Politics Can Be Different,,,ovb
+HUN,814,2014-04-06,7808,434,7806,NA,KDNP,Kereszténydemokrata Néppárt,Christian Democratic People's Party,,,"ovb, pol-hu"
+HUN,814,2014-04-06,7806,437,NA,44.87,Fi+KDNP,Fidesz – Magyar Polgári Szövetség / Kereszténydemokrata Néppárt,Fidesz -- Hungarian Civic Party / Christian Democratic People's Party,,,ovb
+HUN,814,2014-04-06,7809,600,NA,20.22,Jobbik,Jobbik Magyarországért Mozgalom,Jobbik Movement for a Better Hungary,,,ovb
+HUN,814,2014-04-06,7807,921,7806,NA,Fi-MPSz,Fidesz – Magyar Polgári Szövetség,Fidesz -- Hungarian Civic Union,,,"ovb, pol-hu"
+HUN,814,2014-04-06,7815,952,7812,NA,one-seat,one seat,one seat,Hungarian Liberal Party (Magyar Liberális Párt),,ovb
+HUN,814,2014-04-06,7811,1202,NA,0.56,MMP,Magyar Munkáspárt,Hungarian Workers' Party,,,ovb
+HUN,814,2014-04-06,7812,1591,NA,25.57,MSZP,Magyar Szocialista Párt,Hungarian Socialist Party,Electoral alliance Osszefogas (Unity),,"ovb, pol-hu"
+HUN,814,2014-04-06,7813,1970,7812,NA,DK,Demokratikus Koalíció,Democratic Coalition,,,"ovb, pol-hu"
+HUN,814,2014-04-06,7814,2318,7812,NA,Egyutt,Együtt – A Korszakváltók Pártja,Together -- Party for a New Era,,,ovb
+HUN,814,2014-04-06,7995,2349,7812,NA,PM,Párbeszéd Magyarországért,Dialogue for Hungary,,,ovb
+HUN,1107,2022-04-03,10894,403,10895,NA,LMP,Lehet Más a Politika,Politics Can Be Different,,,"ovb, parlament-hu"
+HUN,1107,2022-04-03,10890,434,10885,NA,KDNP,Kereszténydemokrata Néppárt,Christian Democratic People's Party,,,parlament-hu
+HUN,1107,2022-04-03,10885,437,NA,54.13,Fi+KDNP,Fidesz – Magyar Polgári Szövetség / Kereszténydemokrata Néppárt,Fidesz -- Hungarian Civic Party / Christian Democratic People's Party,,,ovb
+HUN,1107,2022-04-03,10892,600,10895,NA,Jobbik,Jobbik Magyarországért Mozgalom,Jobbik Movement for a Better Hungary,,,"ovb, parlament-hu"
+HUN,1107,2022-04-03,10889,921,10885,NA,Fi-MPSz,Fidesz – Magyar Polgári Szövetség,Fidesz -- Hungarian Civic Union,,,"ovb, parlament-hu"
+HUN,1107,2022-04-03,10891,1591,10895,NA,MSZP,Magyar Szocialista Párt,Hungarian Socialist Party,,,"ovb, parlament-hu"
+HUN,1107,2022-04-03,10914,1617,NA,NA,none,független,no party affiliation,,,parlament-hu
+HUN,1107,2022-04-03,10895,1970,NA,35.74,DK,Demokratikus Koalíció,Democratic Coalition,Electoral alliance Egységben Magyarországért (United for Hungary),"{""seats_alliance"": 57}","ovb, parlament-hu"
+HUN,1107,2022-04-03,10901,2349,10895,NA,PM,Párbeszéd Magyarországért,Dialogue for Hungary,,,"ovb, parlament-hu"
+HUN,1107,2022-04-03,10893,2659,10895,NA,MM,Momentum Mozgalom,Momentum Movement,,,"ovb, parlament-hu"
+HUN,1107,2022-04-03,10886,2660,NA,3.27,MKKP,Magyar Kétfarkú Kutya Párt,Hungarian Two-tailed Dog Party,,,ovb
+HUN,1107,2022-04-03,10888,2745,NA,5.88,MHM,Mi Hazánk Mozgalom,Our Homeland Movement,,,"ovb, parlament-hu"
+HUN,1107,2022-04-03,10887,2855,NA,1.04,MEMO,Megoldás Mozgalom ,Solution Movement ,,,ovb
+HUN,1107,2022-04-03,10900,2908,NA,NA,MNOO,Magyarországi Németek Országos Önkormányzata,National Self-Government of Germans in Hungary,,,ovb
+IRL,1002,2016-02-26,9516,30,NA,11.14,none,no party affiliation,no party affiliation,,,eie
+IRL,1002,2016-02-26,9508,280,NA,24.35,FF,Fianna Fáil,Fianna Fail,,,eie
+IRL,1002,2016-02-26,9510,318,NA,6.61,Lab,Labour Party,Labour Party,,,eie
+IRL,1002,2016-02-26,9529,1014,NA,3.95,SP,Socialist Party,Socialist Party,Electoral alliance: Anti-Austerity Alliance–People Before Profit,Socialist Party is the main party of the Anti-Austerity Alliance. Recorded as main alliance party because it is the older of the two alliance members included in ParlGov.,eie
+IRL,1002,2016-02-26,9507,1393,NA,25.52,FG,Fine Gael,Fine Gael (Family of the Irish),"Seats include speaker of parliament (Ceann Comhairle), re-elected automatically.",,"eie, tc"
+IRL,1002,2016-02-26,9513,1573,NA,2.72,Green,Green Party  – Comhaontas Glas,Green Party,,,eie
+IRL,1002,2016-02-26,9511,1804,9529,NA,PBPA,People Before Profit Alliance,People Before Profit Alliance,,,eie
+IRL,1002,2016-02-26,9509,2217,NA,13.85,SF,Sinn Féin,Sinn Fein,,,eie
+IRL,1002,2016-02-26,9515,2298,NA,0.35,one-seat,one seat,one seat,Workers and Unemployed Action Group,,eie
+IRL,1002,2016-02-26,9512,2619,NA,3.01,DS,Daonlathaigh Shóisialta,Social Democrats ,,,eie
+IRL,1002,2016-02-26,9514,2620,NA,2.18,RI,Renua Ireland,Renua Ireland,,,eie
+IRL,1002,2016-02-26,9518,2621,NA,1.47,IC,Independents 4 Change,Independents 4 Change,,,eie
+IRL,1002,2016-02-26,9517,2622,NA,4.21,IA,Independent Alliance,Independent Alliance,,,eie
+IRL,1088,2020-02-08,10547,30,NA,12.2,none,no party affiliation,no party affiliation,,,elec-irl
+IRL,1088,2020-02-08,10545,280,NA,22.18,FF,Fianna Fáil,Fianna Fail,"Seats include speaker of parliament (Ceann Comhairle), re-elected automatically.",,elec-irl
+IRL,1088,2020-02-08,10549,318,NA,4.38,Lab,Labour Party,Labour Party,,,elec-irl
+IRL,1088,2020-02-08,10546,1393,NA,20.86,FG,Fine Gael,Fine Gael (Family of the Irish),,,elec-irl
+IRL,1088,2020-02-08,10548,1573,NA,7.13,Green,Green Party  – Comhaontas Glas,Green Party,,,elec-irl
+IRL,1088,2020-02-08,10553,1804,10552,NA,PBPA,People Before Profit Alliance,People Before Profit Alliance,,,
+IRL,1088,2020-02-08,10879,2216,NA,0.25,no-seat,no seat,no seat,Irish Freedom Party (IFP),,elec-irl
+IRL,1088,2020-02-08,10544,2217,NA,24.53,SF,Sinn Féin,Sinn Fein,,,elec-irl
+IRL,1088,2020-02-08,10550,2619,NA,2.9,DS,Daonlathaigh Shóisialta,Social Democrats ,,,elec-irl
+IRL,1088,2020-02-08,10555,2621,NA,0.39,IC,Independents 4 Change,Independents 4 Change,,,elec-irl
+IRL,1088,2020-02-08,10552,2776,NA,2.63,D-PRB,Dlúthphartíocht – Pobal Roimh Bhrabús,Solidarity -- People Before Profit,,,elec-irl
+IRL,1088,2020-02-08,10554,2795,NA,1.9,A,Aontú,Aontu,,,elec-irl
+ISL,1105,2021-09-25,10834,210,NA,12.6,Graen,Vinstrihreyfingin – grænt framboð,Left-Green Movement,,,mbl
+ISL,1105,2021-09-25,10829,1006,NA,9.9,Sam,Samfylkingin,Social Democratic Alliance,,,mbl
+ISL,1105,2021-09-25,10833,1342,NA,24.4,Sj,Sjálfstæðisflokkurinn,Independence Party,,,mbl
+ISL,1105,2021-09-25,10835,1455,NA,17.3,F,Framsóknarflokkurinn,Progressive Party,,,mbl
+ISL,1105,2021-09-25,10831,2205,NA,8.6,Pi,Pírata,Pirate Party,,,mbl
+ISL,1105,2021-09-25,10830,2632,NA,8.8,FlF,Flokkur fólksins,People's Party,,,mbl
+ISL,1105,2021-09-25,10836,2633,NA,8.3,V,Viðreisn,Revival,,,mbl
+ISL,1105,2021-09-25,10832,2655,NA,5.4,M,Miðflokkurinn,Centre Party,,,mbl
+ISL,1105,2021-09-25,10877,2852,NA,4.1,SFI,Sósíalistaflokkur Íslands,Icelandic Socialist Party,,,
+ITA,1024,2018-03-04,9780,67,NA,NA,CeD,Centro-destra,Centre Right,,,mdi
+ITA,1024,2018-03-04,9784,226,9780,1.34,UC,Unione / Centro,Union / Centre,,,mdi
+ITA,1024,2018-03-04,9786,382,9785,18.76,PD,Partito Democratico,Democratic Party,,,mdi
+ITA,1024,2018-03-04,9791,465,NA,3.39,S,Sinistra,Left,Electoral alliance Free and Equal (Liberi e Uguali),,mdi
+ITA,1024,2018-03-04,9782,596,9780,14,FI-PdL,Forza Italia – Il Popolo della Libertà,Go Italy -- The People of Freedom,,,mdi
+ITA,1024,2018-03-04,9790,693,9785,0.54,IdV,Italia dei Valori,Italy of Values,Electoral alliance Civica Popolare Lorenzin,,mdi
+ITA,1024,2018-03-04,9806,927,NA,0.33,AIE,Associativo Italiani all'Estero,Associative Italians Abroad,"Seats were determined in a separate election for the Italians abroad. 
+The Party did not stand for election in Italy.",,mdi
+ITA,1024,2018-03-04,9787,1030,9785,0.41,SVP,Südtiroler Volkspartei,South Tyrol Peoples Party,Electoral alliance with Partito Autonomista Trentino Tirolese (PATT),,mdi
+ITA,1024,2018-03-04,9785,1048,NA,NA,CeS,Centro-sinistra,Centre Left,,,mdi
+ITA,1024,2018-03-04,10629,1296,9785,NA,R,Radicali,Radicals,,,
+ITA,1024,2018-03-04,9792,1321,NA,1.13,PRC,Partito della Rifondazione Comunista,Communist Refoundation Party, Electoral alliance Power to the People (Potere Al Popolo),,mdi
+ITA,1024,2018-03-04,9781,1436,9780,17.39,LN,Lega Nord,North League,,,mdi
+ITA,1024,2018-03-04,9814,1661,9792,NA,PdCI,Partito dei Comunisti Italiani,Party of the Italian Communists,,,
+ITA,1024,2018-03-04,9788,2153,9785,NA,CD,Centro Democratico, Democratic Centre,,Alliance: +Europa (+E),mdi
+ITA,1024,2018-03-04,9783,2154,9780,4.35,FdI,Fratelli d'Italia,Brothers of Italy,,,mdi
+ITA,1024,2018-03-04,9779,2155,NA,33.33,M5S,Movimento 5 Stelle,Five Star Movement,,,mdi
+ITA,1024,2018-03-04,10020,2268,9785,NA,NCD,Nuovo Centrodestra | Alternativa Popolare,New Centre-Right | Popular Alternative,,,
+ITA,1024,2018-03-04,9789,2302,9785,0.58,one-seat,one seat,one seat,Italy Europe Together (Italia Europa Insieme),,mdi
+ITA,1024,2018-03-04,9807,2671,NA,0.21,USEI,Unione Sudamericana Emigrati Italiani,South American Union Italian Emigrants,"Seats were determined in a separate election for the Italians abroad.
+The Party did not stand for election in Italy.",,mdi
+ITA,1024,2018-03-04,9818,2737,9785,2.76,+EU,+Europa,More Europe,,Alliance: +Europa (+E),
+ITA,1113,2022-09-25,11084,226,NA,0.91,UC,Unione / Centro,Union / Centre,"Noi Moderati (Noi Con L'italia, Coraggio Italia, Udc, Italia Al Centro)-Maie according to composition in parliament (see camera.it).",,"camera, mdi"
+ITA,1113,2022-09-25,10974,382,NA,19.07,PD,Partito Democratico,Democratic Party,"Electoral Alliance Centre-left Coalition (coalizione di centro-sinistra), including the party Civic Engagement Luigi di Maio (impegno civico luigi di maio)",,"camera, mdi"
+ITA,1113,2022-09-25,10973,596,10972,8.11,FI-PdL,Forza Italia – Il Popolo della Libertà,Go Italy -- The People of Freedom,,,"camera, mdi"
+ITA,1113,2022-09-25,11085,825,NA,NA,etc,diversi,others,,,
+ITA,1113,2022-09-25,11000,1030,NA,0.42,SVP,Südtiroler Volkspartei,South Tyrol Peoples Party,,,mdi
+ITA,1113,2022-09-25,10994,1278,10974,3.63,P|SDI,Partito | Socialisti Democratici Italiani,Italian Democratic Socialists | Party,,,"camera, mdi"
+ITA,1113,2022-09-25,11059,1321,NA,1.43,PRC,Partito della Rifondazione Comunista,Communist Refoundation Party,,,mdi
+ITA,1113,2022-09-25,10993,1436,10972,8.77,LN,Lega Nord,North League,,,"camera, mdi"
+ITA,1113,2022-09-25,10972,2154,NA,26,FdI,Fratelli d'Italia,Brothers of Italy,"Electoral Alliance: Centre-right coalition (centro destra), including the alliance Us Moderates (Noi moderati)",,"camera, mdi"
+ITA,1113,2022-09-25,10977,2155,NA,15.43,M5S,Movimento 5 Stelle,Five Star Movement,,,"camera, mdi"
+ITA,1113,2022-09-25,10998,2302,NA,0.76,one-seat,one seat,one seat,"South calls North (Sud chiama Nord, ScN)",,mdi
+ITA,1113,2022-09-25,10975,2737,10974,2.83,+EU,+Europa,More Europe,,,"camera, mdi"
+ITA,1113,2022-09-25,10995,2794,NA,7.79,IV,Italia Viva,Italy Alive,,,"camera, mdi"
+ITA,1113,2022-09-25,10996,2873,NA,1.9,Italexit,Italext per l'Italia,Italexit for Italy,,,mdi
+ITA,1113,2022-09-25,10997,2874,NA,1.24,ISP,Italia Sovrana e Popolare ,Sovereign and Popular Italy,,,mdi
+LTU,1009,2016-10-09,9612,21,NA,2.03,LZP,Lietuvos žalioji partija,Lithuanian Green Party,,,vrk
+LTU,1009,2016-10-09,9607,28,NA,5.72,LLRA,Lietuvos lenkų rinkimų akcija,Election Action of Lithuania's Poles,,,vrk
+LTU,1009,2016-10-09,9614,58,NA,NA,none,no party affiliation,no party affiliation,,,vrk
+LTU,1009,2016-10-09,9604,191,NA,22.45,LVLS,Lietuvos valstiečių sąjunga,Lithuanian Peasant Union,,,vrk
+LTU,1009,2016-10-09,9606,482,NA,9.45,LRLS,Lietuvos Respublikos liberalų sąjūdis,Liberals Movement of the Republic of Lithuania,,,vrk
+LTU,1009,2016-10-09,9609,581,NA,4.88,DP,Darbo partija,Labour Party,,,vrk
+LTU,1009,2016-10-09,9613,652,NA,1.8,one-seat,one seat,one seat,"Political Party ""List of Lithuania""",,vrk
+LTU,1009,2016-10-09,9603,1045,NA,22.63,TS-LK,Tėvynės sąjunga,Homeland Union,,,
+LTU,1009,2016-10-09,9605,1277,NA,15.04,LSDP,Lietuvos socialdemokratų partija,Lithuanian Social Democratic Party,,,vrk
+LTU,1009,2016-10-09,9608,1421,NA,5.55,TT-LDP,Tvarka ir teisingumas – Liberalų demokratų partija,Order and Justice -- Liberal Democratic Party,,,vrk
+LTU,1009,2016-10-09,9610,2634,NA,2.23,LLS,Lietuvos laisvės sąjunga (liberalai),Lithuanian Freedom Union (Liberals),,,vrk
+LTU,1009,2016-10-09,9611,2635,NA,6.32,LCP,Lietuvos Centro Partija,Lithuanian Centre Party,Electoral alliance with Lietuvos Pensininkų Partija (Lithuanian Pensioners Party),,vrk
+LTU,1009,2016-10-09,9615,2636,NA,1.05,no-seat,no seat,no seat,,,vrk
+LTU,1091,2020-10-11,10653,21,NA,1.7,LZP,Lietuvos žalioji partija,Lithuanian Green Party,,,vrk
+LTU,1091,2020-10-11,10648,28,NA,4.97,LLRA,Lietuvos lenkų rinkimų akcija,Election Action of Lithuania's Poles,,,vrk
+LTU,1091,2020-10-11,10655,58,NA,NA,none,no party affiliation,no party affiliation,,,parline
+LTU,1091,2020-10-11,10643,191,NA,18.07,LVLS,Lietuvos valstiečių sąjunga,Lithuanian Peasant Union,,,vrk
+LTU,1091,2020-10-11,10647,482,NA,7.04,LRLS,Lietuvos Respublikos liberalų sąjūdis,Liberals Movement of the Republic of Lithuania,,,
+LTU,1091,2020-10-11,10644,581,NA,9.77,DP,Darbo partija,Labour Party,,,vrk
+LTU,1091,2020-10-11,10642,1045,NA,25.77,TS-LK,Tėvynės sąjunga,Homeland Union,,,vrk
+LTU,1091,2020-10-11,10645,1277,NA,9.58,LSDP,Lietuvos socialdemokratų partija,Lithuanian Social Democratic Party,,,vrk
+LTU,1091,2020-10-11,10654,2121,NA,1.18,DK,Drąsos kelias,The Way of Courage,,,vrk
+LTU,1091,2020-10-11,10652,2634,NA,2.06,LLS,Lietuvos laisvės sąjunga (liberalai),Lithuanian Freedom Union (Liberals),,,vrk
+LTU,1091,2020-10-11,10650,2635,NA,2.36,LCP,Lietuvos Centro Partija,Lithuanian Centre Party,,,vrk
+LTU,1091,2020-10-11,10651,2762,NA,2.21,SV/NS,Susigrąžinkime valstybę! | Nacionalinis Susivienijimas,Recover the State! | National Alliance,,,vrk
+LTU,1091,2020-10-11,10649,2763,NA,3.28,LSDDP,Lietuvos socialdemokratų darbo partija,Social Democratic Labour Party of Lithuania,,,vrk
+LTU,1091,2020-10-11,10646,2805,NA,9.45,LP,Laisvės partija,Freedom Party,,,vrk
+LUX,1043,2018-10-14,10016,151,NA,1.07,KPL,Kommunistesch Partei Lëtzebuerg,Communist Party of Luxembourg,,,epl
+LUX,1043,2018-10-14,10013,310,NA,14.1,Greng,Déi Gréng,The Greens,,,epl
+LUX,1043,2018-10-14,10019,457,NA,4.72,DL,Déi Lénk,The Left,,,epl
+LUX,1043,2018-10-14,10014,701,NA,15.72,LSAP,Lëtzebuerger Sozialistesch Aarbechterpartei,Luxembourg Socialist Workers' Party,,,epl
+LUX,1043,2018-10-14,10017,967,NA,16.4,DP,Demokratesch Partei,Democratic Party,,,epl
+LUX,1043,2018-10-14,10015,1234,NA,27.08,CSV,Chrëschtlech Sozial Vollekspartei,Christian Social People's Party,,,epl
+LUX,1043,2018-10-14,10018,1582,NA,8.02,AR|ADR,Aktiounskomitee Rente | Alternativ Demokratesch Reformpartei,Action Committee Pensions | Alternative Democratic Reform Party,,,epl
+LUX,1043,2018-10-14,10012,2256,NA,6.2,Pi,Piratepartei Lëtzebuerg,Pirate Party Luxembourg,,,epl
+LVA,1115,2022-10-01,11002,466,NA,12.44,ZZS,Zaļo un Zemnieku savienība,Green and Farmers' Union,,,cvk
+LVA,1115,2022-10-01,11004,521,NA,9.29,NA/TB/LNNK,Nacionālā apvienība / Tēvzemei un Brīvībai / LNNK,National Alliance / For Fatherland and Freedom / LNNK,,,cvk
+LVA,1115,2022-10-01,11007,1001,NA,11.01,LZP,Latvijas Zaļā partija,Latvian Green Party,Electoral alliance: United List (Apvienotais Saraksts),,cvk
+LVA,1115,2022-10-01,11010,1100,NA,4.81,S,Saskaņas,Harmony,,,cvk
+LVA,1115,2022-10-01,11009,1520,NA,3.63,PCTVL,Par cilvēka tiesībām vienotā Latvijā,For Human Rights in a United Latvia,,,cvk
+LVA,1115,2022-10-01,11001,1666,NA,18.97,V,Vienotība,Unity,,,cvk
+LVA,1115,2022-10-01,11008,2366,11007,NA,LRa,Latvijas Reģionu apvienība,Latvian Association of Regions,,Seats according to wikipedia.,cvk
+LVA,1115,2022-10-01,11013,2392,11012,NA,LA, Latvijas attīstībai,For Latvia's Development,,,cvk
+LVA,1115,2022-10-01,11006,2716,NA,6.16,P,Progresīvie,The Progressive,,,cvk
+LVA,1115,2022-10-01,11017,2717,NA,3.09,JKP,Jaunā konservatīvā partija,New Conservative Party,,,cvk
+LVA,1115,2022-10-01,11016,2808,11012,NA,KP,Kustība Par!,Movement For!,,,cvk
+LVA,1115,2022-10-01,11003,2875,NA,6.8,S!,Stabilitātei!,For Stability!,,,cvk
+LVA,1115,2022-10-01,11005,2876,NA,6.24,LPV,Latvija pirmajā vietā,Latvia First,,,cvk
+LVA,1115,2022-10-01,11011,2877,NA,1.76,R,Republika,Republic,,,cvk
+LVA,1115,2022-10-01,11012,2878,NA,4.97,AP!,Attīstībai/Par!,Development/For!,,,cvk
+LVA,1115,2022-10-01,11018,2880,NA,3.67,KuK,Katram un katrai,For Each and Every One,,,cvk
+LVA,1115,2022-10-01,11019,2881,NA,1,TKL,Tautas kalpi Latvijai,People's Servants for Latvia,,,cvk
+LVA,1115,2022-10-01,11020,2882,NA,3.24,SV,Suverēnā vara,Sovereign Power,,,cvk
+LVA,1115,2022-10-01,11021,2883,NA,1.13,PP,Tautas varas spēks,Power of the People,,,cvk
+LVA,1115,2022-10-01,11083,2891,11007,NA,LP,Liepājas Partija,Liepaja Party ,,,cvk
+MLT,1010,2017-06-03,9623,360,NA,0.83,AD,Alternattiva Demokratika,Democratic Alternative,,,ecm
+MLT,1010,2017-06-03,9621,984,NA,43.68,PN,Partit Nazzjonalista,Nationalist Party,Electoral alliance: National Force (Forza Nazzjonali),,ecm
+MLT,1010,2017-06-03,9622,1003,NA,55.04,PL,Partit Laburista,Malta Labour Party,,,ecm
+MLT,1010,2017-06-03,11227,2759,9621,NA,PD,Partit Demokratiku,Democratic Party,,,
+MLT,1124,2022-03-26,11226,360,NA,1.61,AD,Alternattiva Demokratika,Democratic Alternative,,,ecm
+MLT,1124,2022-03-26,11225,984,NA,41.74,PN,Partit Nazzjonalista,Nationalist Party,,,ecm
+MLT,1124,2022-03-26,11224,1003,NA,55.11,PL,Partit Laburista,Malta Labour Party,,,ecm
+NLD,1012,2017-03-15,9647,235,NA,12.4,CDA,Christen Democratisch Appèl,Christian Democratic Appeal,,,kiesraad
+NLD,1012,2017-03-15,9648,345,NA,12.2,D66,Democraten 66,Democrats 66,,,kiesraad
+NLD,1012,2017-03-15,9650,357,NA,9.1,SP,Socialistiese Partij,Socialist Party,,,kiesraad
+NLD,1012,2017-03-15,9651,742,NA,5.7,PvdA,Partij van de Arbeid,Labour Party,,,kiesraad
+NLD,1012,2017-03-15,9649,756,NA,9.1,GL,GroenLinks,GreenLeft,,,kiesraad
+NLD,1012,2017-03-15,9653,990,NA,3.2,PvdD,Partij voor de Dieren,Party for the Animals,,,kiesraad
+NLD,1012,2017-03-15,9652,1206,NA,3.4,CU,ChristenUnie,ChristianUnion,,,kiesraad
+NLD,1012,2017-03-15,9655,1251,NA,2.1,SGP,Staatkundig Gereformeerde Partij,Political Reformed Party,,,kiesraad
+NLD,1012,2017-03-15,9645,1409,NA,21.3,VVD,Volkspartij voor Vrijheid en Democratie,People's Party for Freedom and Democracy,,,kiesraad
+NLD,1012,2017-03-15,9646,1501,NA,13.1,PVV,Partij voor de Vrijheid,Party for Freedom,,,kiesraad
+NLD,1012,2017-03-15,9654,2109,NA,3.1,50+,50PLUS,50PLUS,,,kiesraad
+NLD,1012,2017-03-15,9658,2110,NA,0.4,no-seat,no seat,no seat,For Netherlands (VoorNederland),,kiesraad
+NLD,1012,2017-03-15,9656,2641,NA,2.1,DENK,Beweging DENK,Think,,,kiesraad
+NLD,1012,2017-03-15,9657,2642,NA,1.8,FvD,Forum voor Democratie,Forum for Democracy,,,kiesraad
+NLD,1097,2021-03-17,10733,235,NA,9.5,CDA,Christen Democratisch Appèl,Christian Democratic Appeal,,,kiesraad
+NLD,1097,2021-03-17,10734,345,NA,15.02,D66,Democraten 66,Democrats 66,,,kiesraad
+NLD,1097,2021-03-17,10736,357,NA,5.98,SP,Socialistiese Partij,Socialist Party,,,kiesraad
+NLD,1097,2021-03-17,10737,742,NA,5.73,PvdA,Partij van de Arbeid,Labour Party,,,kiesraad
+NLD,1097,2021-03-17,10735,756,NA,5.16,GL,GroenLinks,GreenLeft,,,kiesraad
+NLD,1097,2021-03-17,10739,990,NA,3.84,PvdD,Partij voor de Dieren,Party for the Animals,,,kiesraad
+NLD,1097,2021-03-17,10738,1206,NA,3.37,CU,ChristenUnie,ChristianUnion,,,kiesraad
+NLD,1097,2021-03-17,10741,1251,NA,2.07,SGP,Staatkundig Gereformeerde Partij,Political Reformed Party,,,kiesraad
+NLD,1097,2021-03-17,10731,1409,NA,21.87,VVD,Volkspartij voor Vrijheid en Democratie,People's Party for Freedom and Democracy,,,kiesraad
+NLD,1097,2021-03-17,10732,1501,NA,10.79,PVV,Partij voor de Vrijheid,Party for Freedom,,,kiesraad
+NLD,1097,2021-03-17,10740,2109,NA,1.02,50+,50PLUS,50PLUS,,,kiesraad
+NLD,1097,2021-03-17,10876,2110,NA,0.39,no-seat,no seat,no seat,Code Orange (Code Oranje),,kiesraad
+NLD,1097,2021-03-17,10747,2288,NA,0.84,one-seat,one seat,one seat,BIJ1 (BIJ1),,kiesraad
+NLD,1097,2021-03-17,10742,2641,NA,2.03,DENK,Beweging DENK,Think,,,kiesraad
+NLD,1097,2021-03-17,10743,2642,NA,5.02,FvD,Forum voor Democratie,Forum for Democracy,,,kiesraad
+NLD,1097,2021-03-17,10744,2735,NA,2.42,VN,Volt Nederland,Volt Netherlands,,,kiesraad
+NLD,1097,2021-03-17,10745,2823,NA,2.37,JA21,Juiste Antwoord21,Right Answer 2021,,,kiesraad
+NLD,1097,2021-03-17,10746,2824,NA,1,BBB,BoerBurgerBeweging,Farmer-Citizen Movement,,,kiesraad
+NOR,1017,2017-09-11,9715,81,NA,6,SV,Sosialistisk Venstreparti,Socialist Left Party,,,valg
+NOR,1017,2017-09-11,9711,104,NA,27.4,DNA,Det norske Arbeiderparti,Norwegian Labour Party,,,valg
+NOR,1017,2017-09-11,9713,351,NA,15.2,Fr,Fremskrittspartiet,Progress Party,,,valg
+NOR,1017,2017-09-11,9717,647,NA,4.4,V,Venstre,Liberal Party of Norway,,,valg
+NOR,1017,2017-09-11,9714,702,NA,10.3,Sp,Senterpartiet,Centre Party,,,valg
+NOR,1017,2017-09-11,9745,733,NA,0.4,P,Pensjonistpartiet,Pensioners Party,,,valg
+NOR,1017,2017-09-11,9712,1435,NA,25,H,Høyre,Conservative Party,,,valg
+NOR,1017,2017-09-11,9716,1538,NA,4.2,KrF,Kristelig Folkeparti,Christian Democratic Party,,,valg
+NOR,1017,2017-09-11,9719,1638,NA,2.4,RV,Rød Valgallianse,Red Electoral Alliance,,,valg
+NOR,1017,2017-09-11,9718,2254,NA,3.2,MDG,Miljøpartiet De Grønne,Green Party,,,valg
+NOR,1104,2021-09-13,10822,81,NA,7.6,SV,Sosialistisk Venstreparti,Socialist Left Party,,,valg
+NOR,1104,2021-09-13,10818,104,NA,26.3,DNA,Det norske Arbeiderparti,Norwegian Labour Party,,,valg
+NOR,1104,2021-09-13,10821,351,NA,11.6,Fr,Fremskrittspartiet,Progress Party,,,valg
+NOR,1104,2021-09-13,10827,474,NA,0.2,one-seat,one seat,one seat,Patient Focus (Pasientfokus),,valg
+NOR,1104,2021-09-13,10824,647,NA,4.6,V,Venstre,Liberal Party of Norway,,,valg
+NOR,1104,2021-09-13,10820,702,NA,13.5,Sp,Senterpartiet,Centre Party,,,valg
+NOR,1104,2021-09-13,10819,1435,NA,20.4,H,Høyre,Conservative Party,,,valg
+NOR,1104,2021-09-13,10826,1538,NA,3.8,KrF,Kristelig Folkeparti,Christian Democratic Party,,,valg
+NOR,1104,2021-09-13,10823,1638,NA,4.7,RV,Rød Valgallianse,Red Electoral Alliance,,,valg
+NOR,1104,2021-09-13,10825,2254,NA,3.9,MDG,Miljøpartiet De Grønne,Green Party,,,valg
+NOR,1104,2021-09-13,10828,2816,NA,1.1,D,Demokratene,Democrats,,,valg
+POL,996,2015-10-25,9439,512,NA,24.09,PO,Platforma Obywatelska,Civic Platform,,,pkw
+POL,996,2015-10-25,9438,528,NA,37.58,PiS,Prawo i Sprawiedliwość,Law and Justice,,,pkw
+POL,996,2015-10-25,9443,629,NA,7.55,SLD,Sojusz Lewicy Demokratycznej,Democratic Left Alliance,Electoral alliance: United Left (Zjednoczona Lewica) with Polish Socialist Party (Polska Partia Socjalistyczna) and The Greens (Partia Zieloni),,pkw
+POL,996,2015-10-25,9442,664,NA,5.13,PSL,Polskie Stronnictwo Ludowe,Polish People's Party,,,pkw
+POL,996,2015-10-25,9448,838,9443,NA,UP,Unia Pracy,Labour Union,,,pkw
+POL,996,2015-10-25,9446,900,NA,0.18,MN,Mniejszość niemiecka w Polsce,German minority,,,pkw
+POL,996,2015-10-25,9447,1945,9443,NA,RP,Twój Ruch (Palikota),Your (Palikot's) Movement,,,pkw
+POL,996,2015-10-25,9530,2331,9438,NA,PR|A,Polska Razem | Porozumienie,Poland Together | Agreement,,,
+POL,996,2015-10-25,9764,2372,9438,NA,SP,Solidarna Polska,United Poland,,,
+POL,996,2015-10-25,9440,2600,NA,8.81,K,Kukiz'15,Kukiz'15,,,pkw
+POL,996,2015-10-25,9441,2601,NA,7.6,N,Nowoczesna,Modern,,,pkw
+POL,996,2015-10-25,9444,2602,NA,4.76,KORWIN,Koalicja Odnowy Rzeczypospolitej Wolność i Nadzieja KORWiN,Coalition for the Renewal of the Republic -- Liberty and Hope,,,pkw
+POL,996,2015-10-25,9445,2625,NA,3.62,Razem,Partia Razem,Together Party,,,pkw
+POL,1082,2019-10-13,10465,512,NA,27.4,PO,Platforma Obywatelska,Civic Platform,Electoral alliance: Civic Coalition (Koalicja Obywatelska),,
+POL,1082,2019-10-13,10464,528,NA,43.59,PiS,Prawo i Sprawiedliwość,Law and Justice,Informal electoral alliance: Zjednoczona Prawica (United Right),,pkw
+POL,1082,2019-10-13,10466,629,NA,12.56,SLD,Sojusz Lewicy Demokratycznej,Democratic Left Alliance,Electoral alliance: The Left (Lewica),,pkw
+POL,1082,2019-10-13,10469,664,NA,8.55,PSL,Polskie Stronnictwo Ludowe,Polish People's Party,Electoral alliance: Polish Coalition (Koalicja Polska),,
+POL,1082,2019-10-13,10473,900,NA,0.17,MN,Mniejszość niemiecka w Polsce,German minority,,,
+POL,1082,2019-10-13,10472,1011,10469,NA,none,no party affiliation,no party affiliation,,,
+POL,1082,2019-10-13,10470,1104,10469,NA,D|W|U,Demokratyczna | Wolności | Unia,Democratic | Freedom | Union,,,
+POL,1082,2019-10-13,10594,1208,10465,NA,RAS,Ruch Autonomii Śląska,Movement for Silesian Autonomy,,,
+POL,1082,2019-10-13,10628,1945,10466,NA,RP,Twój Ruch (Palikota),Your (Palikot's) Movement,,,
+POL,1082,2019-10-13,11216,2053,NA,0.73,no-seat,no seat,no seat,Nonpartisan Local Government Activists (Bezpartyjni Samorządowcy),,pkw
+POL,1082,2019-10-13,10476,2287,10474,NA,one-seat,one seat,one seat,"Confederation of the Polish Crown (Konfederacja Korony Polskiej)
+",,
+POL,1082,2019-10-13,10531,2331,10464,NA,PR|A,Polska Razem | Porozumienie,Poland Together | Agreement,,,pkw
+POL,1082,2019-10-13,10532,2372,10464,NA,SP,Solidarna Polska,United Poland,,,pkw
+POL,1082,2019-10-13,10475,2398,10474,NA,RN,Ruch Narodowy,National Movement ,,,
+POL,1082,2019-10-13,10471,2600,10469,NA,K,Kukiz'15,Kukiz'15,,,
+POL,1082,2019-10-13,10593,2601,10465,NA,N,Nowoczesna,Modern,,,
+POL,1082,2019-10-13,10474,2602,NA,6.81,KORWIN,Koalicja Odnowy Rzeczypospolitej Wolność i Nadzieja KORWiN,Coalition for the Renewal of the Republic -- Liberty and Hope,Electoral alliance: Confederation Liberty and Independence (Konfederacja Wolność i Niepodległość),,
+POL,1082,2019-10-13,10467,2740,10466,NA,WIO,Wiosna,Spring,,,
+POL,1082,2019-10-13,10592,2778,10465,NA,PZ,Partia Zieloni,The Greens,,,
+POL,1082,2019-10-13,10468,2790,10466,NA,LR,Lewica Razem,Left Together,,,
+PRT,993,2015-10-04,9408,251,9407,NA,CDS-PP,Centro Democrático e Social – Partido Popular,Democratic and Social Centre -- People's Party,,,cne
+PRT,993,2015-10-04,9414,281,NA,1.15,PCTP/MRPP,Comunista dos Trabalhadores Portugueses / Movimento Reorganizativo do Partido do Proletariado,Communist Party of the Portuguese Workers / Reorganizative Movement of the Party of the Proletariat,,,cne
+PRT,993,2015-10-04,9410,557,NA,10.58,BE,Bloco de Esquerda,Bloc of the Left,,,cne
+PRT,993,2015-10-04,9409,725,NA,33.57,PS,Partido Socialista,Socialist Party,,,cne
+PRT,993,2015-10-04,9407,1273,NA,39.84,PSD,Partido Social Democrata,Social Democratic Party,Electoral alliance: Portugal Ahead (Portuguese: Portugal à Frente) ,,cne
+PRT,993,2015-10-04,9411,1295,NA,8.56,CDU,Coligação Democrático Unitária,Unified Democratic Coalition,,,cne
+PRT,993,2015-10-04,9412,1781,NA,1.44,PAN,Partido pelos Animais e pela Natureza,Party for Animals and Nature,,,cne
+PRT,993,2015-10-04,9413,2597,NA,1.19,PDR,Partido Democrático Republicano,Republican Democratic Party,,,cne
+PRT,1109,2022-01-30,10912,107,10906,0.51,PPM,Partido Popular Monárquico,Popular Monarchist Party,,,cne
+PRT,1109,2022-01-30,10911,251,10906,1.65,CDS-PP,Centro Democrático e Social – Partido Popular,Democratic and Social Centre -- People's Party,,,cne
+PRT,1109,2022-01-30,10905,514,NA,4.41,PCP,Partido Comunista Português,Portuguese Communist Party,,,cne
+PRT,1109,2022-01-30,10910,557,NA,4.52,BE,Bloco de Esquerda,Bloc of the Left,,,cne
+PRT,1109,2022-01-30,10909,725,NA,42.5,PS,Partido Socialista,Socialist Party,,,cne
+PRT,1109,2022-01-30,10906,1273,NA,28.41,PSD,Partido Social Democrata,Social Democratic Party,"AD – Democratic Alliance (AD – Aliança Democrática, AD) ",,cne
+PRT,1109,2022-01-30,10913,1535,10905,NA,PEV,Partido Ecologista – Os Verdes,Ecology Party -- Greens,,,"cne, parlamento-pt"
+PRT,1109,2022-01-30,10904,1781,NA,1.63,PAN,Partido pelos Animais e pela Natureza,Party for Animals and Nature,,,cne
+PRT,1109,2022-01-30,10903,2374,NA,1.31,L,"Livre – Liberdade, Esquerda, Europa e Ecologia",Livre,,,cne
+PRT,1109,2022-01-30,10902,2788,NA,5.05,IL,Iniciativa Liberal,Liberal Initiative,,,cne
+PRT,1109,2022-01-30,10907,2789,NA,7.38,CH,Chega,Enough,,,cne
+PRT,1109,2022-01-30,10956,2864,NA,0.43,no-seat,no seat,no seat,"React–Include–Recycle (Reagir–Incluir–Reciclar, R.I.R.)",,cne
+ROU,1015,2016-12-11,9698,425,NA,NA,etnice,Partidele minorităţilor etnice din România,Romanian ethnic minorities parties,,,bec
+ROU,1015,2016-12-11,9700,713,NA,1.04,PRM,Partidul România Mare,Greater Romania Party,,,bec
+ROU,1015,2016-12-11,9695,948,NA,6.19,UDMR,Uniunea Democrată Maghiară din România,Democratic Union of Hungarians in Romania,,,bec
+ROU,1015,2016-12-11,9693,1015,NA,20.04,PNL,Partidul Naţional Liberal,National Liberal Party,,,bec
+ROU,1015,2016-12-11,9692,1120,NA,45.48,PSD,Partidul Social Democrat,Social Democratic Party,,,bec
+ROU,1015,2016-12-11,9697,2395,NA,5.35,PMP,Partidul Mișcarea Populară,People's Movement Party,,,bec
+ROU,1015,2016-12-11,9694,2646,NA,8.87,USR|PLUS,"Uniunea Salvați România | Partidul Libertate, Unitate și Solidaritate","Save Romania Union | Party of Liberty, Unity and Solidarity",,,bec
+ROU,1015,2016-12-11,9696,2647,NA,5.62,PLR|ALDE,Partidul Liberal Reformator | Alianța Liberalilor și Democraților,Liberal Reformist Party | Alliance of Liberals and Democrats,,,bec
+ROU,1015,2016-12-11,9699,2648,NA,2.79,PRU,Partidul România Unită,United Romania Party,,,bec
+ROU,1093,2020-12-06,10882,5,NA,1.01,PU|PC,Partidul Umanist | Partidul Conservator,Humanist Party | Conservative Party,,,
+ROU,1093,2020-12-06,10687,425,NA,NA,etnice,Partidele minorităţilor etnice din România,Romanian ethnic minorities parties,,,"bec, parline"
+ROU,1093,2020-12-06,10881,792,NA,1.12,PER,Partidul Ecologist Român,Romanian Ecologist Party,,,bic
+ROU,1093,2020-12-06,10692,948,NA,5.74,UDMR,Uniunea Democrată Maghiară din România,Democratic Union of Hungarians in Romania,,,bec
+ROU,1093,2020-12-06,10664,1015,NA,25.19,PNL,Partidul Naţional Liberal,National Liberal Party,,,bec
+ROU,1093,2020-12-06,10663,1120,NA,28.9,PSD,Partidul Social Democrat,Social Democratic Party,,,bec
+ROU,1093,2020-12-06,10693,2395,NA,4.82,PMP,Partidul Mișcarea Populară,People's Movement Party,,,bic
+ROU,1093,2020-12-06,10665,2646,NA,15.37,USR|PLUS,"Uniunea Salvați România | Partidul Libertate, Unitate și Solidaritate","Save Romania Union | Party of Liberty, Unity and Solidarity",,,bec
+ROU,1093,2020-12-06,10694,2746,NA,4.09,PROR,PRO România,PRO Romania,,,
+ROU,1093,2020-12-06,10666,2807,NA,9.08,AUR,Alianța pentru Unirea Românilor,Alliance for the Unity of Romanians,,,bec
+ROU,1093,2020-12-06,10689,2811,10665,NA,PLUS,"Partidul Libertate, Unitate și Solidaritate","Party of Liberty, Unity and Solidarity",,,
+SVK,1003,2016-03-06,9523,220,NA,28.28,Smer,Smer – sociálna demokracia,Direction -- Social Democracy,,,ssr
+SVK,1003,2016-03-06,9528,559,NA,4.05,MK,Maďarskej koalície – Magyar koalíció,Hungarian Coalition,,,ssr
+SVK,1003,2016-03-06,9524,586,NA,8.04,LsNS,Ľudová strana Naše Slovensko,People's Party Our Slovakia,,,ssr
+SVK,1003,2016-03-06,9522,1072,NA,8.64,SNS,Slovenská národná strana,Slovak National Party,,,ssr
+SVK,1003,2016-03-06,9527,1432,NA,4.94,KDH,Kresťanskodemokratické hnutie,Christian Democratic Movement,,,ssr
+SVK,1003,2016-03-06,9526,1460,NA,12.1,SaS,Sloboda a solidarita,Freedom and Solidarity,,,ssr
+SVK,1003,2016-03-06,9521,1620,NA,6.5,MH,Most-Híd,Most-Hid,,,ssr
+SVK,1003,2016-03-06,10421,1645,9526,NA,OKS,Obcianska konzervatívna strana,Civic Conservative Party,,,
+SVK,1003,2016-03-06,9519,1759,NA,11.03,OLaNO,Obyčajní ľudia a nezávislé osobnosti,Ordinary People and Independent,,,ssr
+SVK,1003,2016-03-06,10622,2013,9519,NA,ZZ,"Zmena zdola, DÚ","Change from the Bottom, DU",,,
+SVK,1003,2016-03-06,9520,2623,NA,6.63,SR,Sme Rodina – Boris Kollár,We are family -- Boris Kollar,,,ssr
+SVK,1003,2016-03-06,9525,2624,NA,5.61,S,Sieť,Network,,,ssr
+SVK,1003,2016-03-06,10626,2803,9519,NA,NOVA,Nová väčšina,New Majority,,,
+SVK,1089,2020-02-29,10557,220,NA,18.29,Smer,Smer – sociálna demokracia,Direction -- Social Democracy,,,ssr
+SVK,1089,2020-02-29,10565,559,NA,3.9,MK,Maďarskej koalície – Magyar koalíció,Hungarian Coalition,,,ssr
+SVK,1089,2020-02-29,10559,586,NA,7.97,LsNS,Ľudová strana Naše Slovensko,People's Party Our Slovakia,,,ssr
+SVK,1089,2020-02-29,10566,1072,NA,3.16,SNS,Slovenská národná strana,Slovak National Party,,,ssr
+SVK,1089,2020-02-29,10564,1432,NA,4.65,KDH,Kresťanskodemokratické hnutie,Christian Democratic Movement,,,ssr
+SVK,1089,2020-02-29,10562,1460,NA,6.22,SaS,Sloboda a solidarita,Freedom and Solidarity,,,ssr
+SVK,1089,2020-02-29,10567,1620,NA,2.05,MH,Most-Híd,Most-Hid,,,ssr
+SVK,1089,2020-02-29,10556,1759,NA,25.02,OLaNO,Obyčajní ľudia a nezávislé osobnosti,Ordinary People and Independent,,,ssr
+SVK,1089,2020-02-29,10623,2013,10556,NA,ZZ,"Zmena zdola, DÚ","Change from the Bottom, DU",,,ssr
+SVK,1089,2020-02-29,10558,2623,NA,8.24,SR,Sme Rodina – Boris Kollár,We are family -- Boris Kollar,,,ssr
+SVK,1089,2020-02-29,10624,2750,10556,NA,KU,Kresťanská únia,Christian Union,,,ssr
+SVK,1089,2020-02-29,10560,2751,NA,6.96,PS,Progresívne Slovensko,Progressive Slovakia,,,ssr
+SVK,1089,2020-02-29,10561,2752,10560,NA,SPOLU,SPOLU – občianska demokracia,TOGETHER -- Civic Democracy,,,ssr
+SVK,1089,2020-02-29,10563,2796,NA,5.77,ZAL,Za ľudí,For the People,,,ssr
+SVK,1089,2020-02-29,10568,2797,NA,3.06,DV,Dobrá voľba,Good Choice,,,ssr
+SVK,1089,2020-02-29,10569,2798,NA,2.93,V,Vlasť,Homeland,,,ssr
+SVK,1089,2020-02-29,10627,2803,10556,NA,NOVA,Nová väčšina,New Majority,,,ssr
+SVN,817,2014-07-13,7875,16,NA,3.95,SLS,Slovenska ljudska stranka,Slovenian People's Party,,,voltive
+SVN,817,2014-07-13,7885,65,NA,NA,Mad,Madžarska narodna skupnost,Hungarian national community,MP László Goencz representing Slovenia's Hungarian community won in a separate election.,,voltive
+SVN,817,2014-07-13,7871,179,NA,20.71,SDS,Slovenska demokratska stranka,Slovenian Democratic Party,,,voltive
+SVN,817,2014-07-13,7884,199,NA,NA,Ita,Italijanska narodna skupnost,Italian national community,MP Roberto Battelli representing Slovenia's Italian community won in a separate election.,,voltive
+SVN,817,2014-07-13,7873,706,NA,5.98,ZL-SD,Združena lista – Socialni demokrati,United List -- Social Democrats,,,voltive
+SVN,817,2014-07-13,7877,981,NA,2.2,SNS,Slovenska nacionalna stranka,Slovenian National Party,,,voltive
+SVN,817,2014-07-13,7874,1047,NA,5.59,NSI,Nova Slovenija – Krščanska ljudska stranka,New Slovenia -- Christian People's Party,,,voltive
+SVN,817,2014-07-13,7872,1587,NA,10.18,DeSUS,Demokratična stranka upokojencev Slovenije,Democratic Party of Pensioners of Slovenia,,,voltive
+SVN,817,2014-07-13,7876,1987,NA,2.97,LZJ-PS,Lista Zorana Jankovića – Pozitivna Slovenija,Zoran Jankovic's List -- Positive Slovenia,,,voltive
+SVN,817,2014-07-13,7880,1989,7879,NA,TRS,Stranka za trajnostni razvoj Slovenije,Party for Sustainable Development of Slovenia,,,voltive
+SVN,817,2014-07-13,7878,2333,NA,34.49,SMC,Stranka modernega,Modern Center Party,,,voltive
+SVN,817,2014-07-13,7879,2334,NA,5.97,ZdLe,Združena levica,United Left,Electoral alliance with Democratic Labour Party (Demokratična Stranka Dela) winning 1 seat.,"Iniciativa za demokratični socializem (IDS): Miha Kordiš, Matej Tašner Vatovec, Luka Mesec
+Demokratična stranka dela (DSD): Violeta Tomić
+Stranka za trajnostni razvoj Slovenije (TRS): Matjaž Hanžek
+Civilnodružbena gibanja in posamezniki: Franc Trček
+",voltive
+SVN,817,2014-07-13,7881,2335,7879,NA,IDS,Iniciativa za demokratični socializem,Initiative for Democratic Socialism,,,voltive
+SVN,817,2014-07-13,7883,2337,NA,4.38,ZaAB,Zavezništvo Alenke Bratušek,Alliance of Alenka Bratusek,,,voltive
+SVN,817,2014-07-13,7886,2338,NA,1.34,PSS, Piratska stranka Slovenije,Slovenian Pirate Party,,,voltive
+SVN,1108,2022-04-22,11022,16,NA,3.72,SLS,Slovenska ljudska stranka,Slovenian People's Party,Electoral alliance: Let's Connect Slovenia (Povežimo Slovenijo),,voltive
+SVN,1108,2022-04-22,10945,65,NA,NA,Mad,Madžarska narodna skupnost,Hungarian national community,,,voltive
+SVN,1108,2022-04-22,10898,179,NA,23.48,SDS,Slovenska demokratska stranka,Slovenian Democratic Party,,,voltive
+SVN,1108,2022-04-22,10944,199,NA,NA,Ita,Italijanska narodna skupnost,Italian national community,,,voltive
+SVN,1108,2022-04-22,10943,706,NA,6.69,ZL-SD,Združena lista – Socialni demokrati,United List -- Social Democrats,,,voltive
+SVN,1108,2022-04-22,10967,981,NA,1.49,SNS,Slovenska nacionalna stranka,Slovenian National Party,,,voltive
+SVN,1108,2022-04-22,10899,1047,NA,6.86,NSI,Nova Slovenija – Krščanska ljudska stranka,New Slovenia -- Christian People's Party,,,voltive
+SVN,1108,2022-04-22,11166,1619,11022,NA,ZS,Zeleni Slovenije,Greens of Slovenia,,,
+SVN,1108,2022-04-22,11024,2337,NA,2.61,ZaAB,Zavezništvo Alenke Bratušek,Alliance of Alenka Bratusek,,,voltive
+SVN,1108,2022-04-22,10969,2338,NA,1.63,PSS, Piratska stranka Slovenije,Slovenian Pirate Party,,,voltive
+SVN,1108,2022-04-22,10955,2668,NA,3.72,LMS,Lista Marjana Šarca,List of Marjan Sarec,,,voltive
+SVN,1108,2022-04-22,10970,2669,NA,1.7,DD,Dobra Drzava,Good Country,Electoral alliance with Our future (Naša prihodnost),,voltive
+SVN,1108,2022-04-22,10941,2670,NA,4.46,L,Levica,The Left,,,voltive
+SVN,1108,2022-04-22,10942,2856,NA,34.45,GS,Gibanje Svoboda,Freedom Movement,,,voltive
+SVN,1108,2022-04-22,10966,2865,NA,1.35,VESNA,VESNA – zelena stranka,Vesna -- the Green Party,,,voltive
+SVN,1108,2022-04-22,10968,2866,NA,1.5,ND,Naša dežela,Our Country,,,voltive
+SVN,1108,2022-04-22,11023,2885,NA,2.86,Resni.ca,Resni.ca,Resni.ca,,,voltive
+SVN,1108,2022-04-22,11025,2886,NA,1.76,GZD,Gibanje Zdrava Družba,Healthy Society Movement,,,voltive
+SWE,828,2014-09-14,8019,282,NA,4.57,KD,Kristdemokraterna,Christian Democrats,,,rpv
+SWE,828,2014-09-14,8016,657,NA,23.33,M,Moderaterna,Moderate Party,,,rpv
+SWE,828,2014-09-14,8021,882,NA,5.72,V,Vänsterpartiet (kommunisterna),Left Party (Communists),,,rpv
+SWE,828,2014-09-14,8018,892,NA,5.42,FP,Folkpartiet,People's Party,,,rpv
+SWE,828,2014-09-14,8020,904,NA,31.01,SAP,Socialdemokraterna,Social Democrats,,,rpv
+SWE,828,2014-09-14,8022,1154,NA,6.89,MP,Miljöpartiet de Gröna,Greens,,,rpv
+SWE,828,2014-09-14,8017,1461,NA,6.11,C,Centerpartiet,Centre Party,,,rpv
+SWE,828,2014-09-14,8024,1521,NA,3.12,Fi,Feministiskt initiativ,Feminist Initiative,,,rpv
+SWE,828,2014-09-14,8023,1546,NA,12.86,SD,Sverigedemokraterna,Sweden Democrats,,,rpv
+SWE,1112,2022-09-11,10959,282,NA,5.34,KD,Kristdemokraterna,Christian Democrats,,,val
+SWE,1112,2022-09-11,10957,657,NA,19.1,M,Moderaterna,Moderate Party,,,val
+SWE,1112,2022-09-11,10963,882,NA,6.75,V,Vänsterpartiet (kommunisterna),Left Party (Communists),,,val
+SWE,1112,2022-09-11,10962,892,NA,4.61,FP,Folkpartiet,People's Party,,,val
+SWE,1112,2022-09-11,10960,904,NA,30.33,SAP,Socialdemokraterna,Social Democrats,,,val
+SWE,1112,2022-09-11,10964,1154,NA,5.08,MP,Miljöpartiet de Gröna,Greens,,,val
+SWE,1112,2022-09-11,10958,1461,NA,6.71,C,Centerpartiet,Centre Party,,,val
+SWE,1112,2022-09-11,10961,1546,NA,20.54,SD,Sverigedemokraterna,Sweden Democrats,,,val
+SWE,1112,2022-09-11,10965,2405,NA,0.44,no-seat,no seat,no seat,Nuance Party (Partiet Nyans),,dnse

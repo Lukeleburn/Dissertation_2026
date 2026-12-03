@@ -1,0 +1,23 @@
+```{r fig-rq1-items, fig.height=7.18}
+rq1_item_histogramme()
+```
+
+```{r fig-rq1-transformationen, fig.height=8.1}
+rq1_transformationsvergleich()
+```
+
+```{r fig-rq1-skalen, fig.height=8.1}
+rq1_skalenverteilungen()
+```
+
+```{r fig-rq2-modellvergleich, fig.height=8.0}
+rq2_modellvergleich()
+```
+
+```{r fig-rq2-kandidatenstabilitaet, fig.height=8.0}
+rq2_kandidatenstabilitaet()
+```
+
+```{r fig-rq2-stabilitaet, fig.height=8.0}
+rq2_stabilitaet()
+```

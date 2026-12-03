@@ -1,0 +1,31 @@
+study,class,profile,variable,category,assignment_method,weighted_count,n_unweighted,n_contributing
+GRC_2019,1,Pragmatisten,close_to_any_party,Keiner Partei nahe,posterior,35.73582469665165,,547
+GRC_2019,1,Pragmatisten,close_to_any_party,Mindestens einer Partei nahe,posterior,73.22731655743041,,458
+GRC_2019,2,populistisch geneigte Grauzone,close_to_any_party,Keiner Partei nahe,posterior,316.3054804857001,,547
+GRC_2019,2,populistisch geneigte Grauzone,close_to_any_party,Mindestens einer Partei nahe,posterior,325.4354846584774,,458
+GRC_2019,3,exklusionistisch geneigte und anti-pragmatische Populisten,close_to_any_party,Keiner Partei nahe,posterior,202.2664042440212,,547
+GRC_2019,3,exklusionistisch geneigte und anti-pragmatische Populisten,close_to_any_party,Mindestens einer Partei nahe,posterior,61.53768084927501,,458
+GRC_2019,1,Pragmatisten,close_party_strength,Nicht sehr nahe,hard,30.423520503956883,48,
+GRC_2019,1,Pragmatisten,close_party_strength,Sehr nahe,hard,4.801189411067076,9,
+GRC_2019,1,Pragmatisten,close_party_strength,Ziemlich nahe,hard,41.57023682684602,68,
+GRC_2019,2,populistisch geneigte Grauzone,close_party_strength,Nicht sehr nahe,hard,130.28340249334937,108,
+GRC_2019,2,populistisch geneigte Grauzone,close_party_strength,Sehr nahe,hard,95.09927640275296,95,
+GRC_2019,2,populistisch geneigte Grauzone,close_party_strength,Ziemlich nahe,hard,222.69717754433503,212,
+GRC_2019,3,exklusionistisch geneigte und anti-pragmatische Populisten,close_party_strength,Nicht sehr nahe,hard,20.655629367553754,11,
+GRC_2019,3,exklusionistisch geneigte und anti-pragmatische Populisten,close_party_strength,Sehr nahe,hard,23.789807444937065,27,
+GRC_2019,3,exklusionistisch geneigte und anti-pragmatische Populisten,close_party_strength,Ziemlich nahe,hard,29.768747639644484,24,
+GRC_2019,1,Pragmatisten,turnout_main,99,posterior,0.9121884664928169,,11
+GRC_2019,1,Pragmatisten,turnout_main,Gewählt,posterior,114.3348148171304,,993
+GRC_2019,1,Pragmatisten,turnout_main,Nicht gewählt,posterior,3.181251453943844,,104
+GRC_2019,2,populistisch geneigte Grauzone,turnout_main,99,posterior,4.62812616052142,,11
+GRC_2019,2,populistisch geneigte Grauzone,turnout_main,Gewählt,posterior,626.2587763654791,,993
+GRC_2019,2,populistisch geneigte Grauzone,turnout_main,Nicht gewählt,posterior,64.31086229297057,,104
+GRC_2019,3,exklusionistisch geneigte und anti-pragmatische Populisten,turnout_main,99,posterior,2.1221368906012876,,11
+GRC_2019,3,exklusionistisch geneigte und anti-pragmatische Populisten,turnout_main,Gewählt,posterior,242.4155059732538,,993
+GRC_2019,3,exklusionistisch geneigte und anti-pragmatische Populisten,turnout_main,Nicht gewählt,posterior,49.83633757960653,,104
+GRC_2019,1,Pragmatisten,vote_same_party,Gleiche Partei gewählt,posterior,59.87539881071742,,395
+GRC_2019,1,Pragmatisten,vote_same_party,Partei gewechselt,posterior,20.226189605723146,,229
+GRC_2019,2,populistisch geneigte Grauzone,vote_same_party,Gleiche Partei gewählt,posterior,271.89173537216305,,395
+GRC_2019,2,populistisch geneigte Grauzone,vote_same_party,Partei gewechselt,posterior,124.34414581332577,,229
+GRC_2019,3,exklusionistisch geneigte und anti-pragmatische Populisten,vote_same_party,Gleiche Partei gewählt,posterior,72.82438730448264,,395
+GRC_2019,3,exklusionistisch geneigte und anti-pragmatische Populisten,vote_same_party,Partei gewechselt,posterior,58.060088149552364,,229

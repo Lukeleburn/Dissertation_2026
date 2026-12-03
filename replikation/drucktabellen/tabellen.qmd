@@ -1,0 +1,82 @@
+---
+title: "Die vielen Gesichter der Demokratie"
+subtitle: "Tabellen der Druckfassung"
+lang: de
+bibliography: tabellenquellen.bib
+nocite: |
+  @cses52023e, @cses52023f
+csl: zitierstil.csl
+filters: [buchverweise.lua]
+format:
+  pdf:
+    pdf-engine: xelatex
+    latex-tinytex: false
+    documentclass: article
+    papersize: a4
+    fontsize: 11pt
+    geometry: [left=30mm, right=25mm, top=25mm, bottom=27mm]
+    tbl-cap-location: top
+    include-in-header:
+      text: |
+        \usepackage{setspace,threeparttable,makecell,multirow,float,needspace,placeins}
+        \setmainfont{texgyrepagella}[Extension=.otf,UprightFont=*-regular,BoldFont=*-bold,ItalicFont=*-italic,BoldItalicFont=*-bolditalic]
+        \AtBeginDocument{\let\drucktable\table\let\enddrucktable\endtable
+          \RenewDocumentEnvironment{table}{O{H}}{\drucktable[H]}{\enddrucktable}
+          \raggedbottom}
+        \interfootnotelinepenalty=10000
+---
+
+```{r}
+#| include: false
+source(here::here("drucktabellen", "quellen", "csv_export.R"), local = TRUE)
+```
+
+# Wahlergebnisse
+
+{{< include quellen/_04_faelle.qmd >}}
+
+\FloatBarrier
+
+# Erhebungsmerkmale
+
+{{< include quellen/_05_daten_methodik.qmd >}}
+
+\FloatBarrier
+
+# Demokratiedimensionen
+
+{{< include quellen/_07_analyse_I.qmd >}}
+
+\FloatBarrier
+
+# Demokratieprofile
+
+{{< include quellen/_08_analyse_II.qmd >}}
+
+\FloatBarrier
+
+# Operationalisierungen zu RQ3
+
+{{< include quellen/_09_analyse_III.qmd >}}
+
+\FloatBarrier
+
+# Hypothesenbewertungen
+
+{{< include quellen/_10_fazit.qmd >}}
+
+\clearpage
+\setcounter{table}{0}
+\renewcommand{\thetable}{A.\arabic{table}}
+\renewcommand{\theHtable}{A.\arabic{table}}
+
+# Anhang
+
+{{< include quellen/_anhang_robustheit.qmd >}}
+
+\clearpage
+
+# Literatur
+
+::: {#refs}
+:::

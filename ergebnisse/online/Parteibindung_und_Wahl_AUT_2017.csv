@@ -1,0 +1,37 @@
+study,class,profile,variable,category,assignment_method,weighted_count,n_unweighted,n_contributing
+AUT_2017,1,exklusionistisch und anti-elitär geneigte Grauzone,close_to_any_party,Keiner Partei nahe,posterior,141.11288315420848,,553
+AUT_2017,1,exklusionistisch und anti-elitär geneigte Grauzone,close_to_any_party,Mindestens einer Partei nahe,posterior,44.405464738678795,,486
+AUT_2017,2,anti-anti-elitäre Minimalpragmatiker,close_to_any_party,Keiner Partei nahe,posterior,165.6672032180926,,553
+AUT_2017,2,anti-anti-elitäre Minimalpragmatiker,close_to_any_party,Mindestens einer Partei nahe,posterior,167.90593000261214,,486
+AUT_2017,3,anti-exklusionistische Minimalpragmatiker,close_to_any_party,Keiner Partei nahe,posterior,48.00737670828414,,553
+AUT_2017,3,anti-exklusionistische Minimalpragmatiker,close_to_any_party,Mindestens einer Partei nahe,posterior,45.799937594720696,,486
+AUT_2017,4,anti-elitäre und exklusionistische Minimalpragmatiker,close_to_any_party,Keiner Partei nahe,posterior,206.51227839742884,,553
+AUT_2017,4,anti-elitäre und exklusionistische Minimalpragmatiker,close_to_any_party,Mindestens einer Partei nahe,posterior,220.20533019470278,,486
+AUT_2017,1,exklusionistisch und anti-elitär geneigte Grauzone,close_party_strength,Nicht sehr nahe,hard,1.8460507030748978,2,
+AUT_2017,1,exklusionistisch und anti-elitär geneigte Grauzone,close_party_strength,Sehr nahe,hard,43.981376718686306,36,
+AUT_2017,1,exklusionistisch und anti-elitär geneigte Grauzone,close_party_strength,Ziemlich nahe,hard,25.861903105499827,24,
+AUT_2017,2,anti-anti-elitäre Minimalpragmatiker,close_party_strength,Nicht sehr nahe,hard,56.628942851504384,63,
+AUT_2017,2,anti-anti-elitäre Minimalpragmatiker,close_party_strength,Sehr nahe,hard,85.9684361298651,104,
+AUT_2017,2,anti-anti-elitäre Minimalpragmatiker,close_party_strength,Ziemlich nahe,hard,141.02571251964895,168,
+AUT_2017,3,anti-exklusionistische Minimalpragmatiker,close_party_strength,Nicht sehr nahe,hard,7.194166693794265,9,
+AUT_2017,3,anti-exklusionistische Minimalpragmatiker,close_party_strength,Sehr nahe,hard,18.598659951386704,21,
+AUT_2017,3,anti-exklusionistische Minimalpragmatiker,close_party_strength,Ziemlich nahe,hard,25.521274235289113,31,
+AUT_2017,4,anti-elitäre und exklusionistische Minimalpragmatiker,close_party_strength,Nicht sehr nahe,hard,52.15343549860508,45,
+AUT_2017,4,anti-elitäre und exklusionistische Minimalpragmatiker,close_party_strength,Sehr nahe,hard,109.3397434640439,94,
+AUT_2017,4,anti-elitäre und exklusionistische Minimalpragmatiker,close_party_strength,Ziemlich nahe,hard,161.21919926864626,149,
+AUT_2017,1,exklusionistisch und anti-elitär geneigte Grauzone,turnout_main,Gewählt,posterior,125.71978254431781,,978
+AUT_2017,1,exklusionistisch und anti-elitär geneigte Grauzone,turnout_main,Nicht gewählt,posterior,60.88677470585895,,69
+AUT_2017,2,anti-anti-elitäre Minimalpragmatiker,turnout_main,Gewählt,posterior,329.3923915282393,,978
+AUT_2017,2,anti-anti-elitäre Minimalpragmatiker,turnout_main,Nicht gewählt,posterior,6.047017965582796,,69
+AUT_2017,3,anti-exklusionistische Minimalpragmatiker,turnout_main,Gewählt,posterior,90.56075006379308,,978
+AUT_2017,3,anti-exklusionistische Minimalpragmatiker,turnout_main,Nicht gewählt,posterior,4.842901943926024,,69
+AUT_2017,4,anti-elitäre und exklusionistische Minimalpragmatiker,turnout_main,Gewählt,posterior,424.4980723686803,,978
+AUT_2017,4,anti-elitäre und exklusionistische Minimalpragmatiker,turnout_main,Nicht gewählt,posterior,5.0523088796006395,,69
+AUT_2017,1,exklusionistisch und anti-elitär geneigte Grauzone,vote_same_party,Gleiche Partei gewählt,posterior,35.22591514866814,,474
+AUT_2017,1,exklusionistisch und anti-elitär geneigte Grauzone,vote_same_party,Partei gewechselt,posterior,29.911649647914405,,317
+AUT_2017,2,anti-anti-elitäre Minimalpragmatiker,vote_same_party,Gleiche Partei gewählt,posterior,187.73160544520059,,474
+AUT_2017,2,anti-anti-elitäre Minimalpragmatiker,vote_same_party,Partei gewechselt,posterior,81.7670228448802,,317
+AUT_2017,3,anti-exklusionistische Minimalpragmatiker,vote_same_party,Gleiche Partei gewählt,posterior,39.04604801617896,,474
+AUT_2017,3,anti-exklusionistische Minimalpragmatiker,vote_same_party,Partei gewechselt,posterior,34.4630457366451,,317
+AUT_2017,4,anti-elitäre und exklusionistische Minimalpragmatiker,vote_same_party,Gleiche Partei gewählt,posterior,195.92148010612814,,474
+AUT_2017,4,anti-elitäre und exklusionistische Minimalpragmatiker,vote_same_party,Partei gewechselt,posterior,149.15468824443843,,317

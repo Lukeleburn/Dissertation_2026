@@ -1,0 +1,481 @@
+election_study_id,lpa_class_label,block,item,item_question,item_facet,response,pct,share
+DEU_2021,anti-populistische Pragmatiker,Block 1: Politische Involviertheit und Aufmerksamkeit,internal_efficacy_rev,Interne politische Wirksamkeit,"Interne politische Wirksamkeit
+Stimme überhaupt nicht zu | Stimme eher nicht zu | Weder noch
+Stimme eher zu | Stimme voll und ganz zu",Stimme eher nicht zu,7.230947998803416,0.07230947998803416
+DEU_2021,anti-populistische Pragmatiker,Block 1: Politische Involviertheit und Aufmerksamkeit,internal_efficacy_rev,Interne politische Wirksamkeit,"Interne politische Wirksamkeit
+Stimme überhaupt nicht zu | Stimme eher nicht zu | Weder noch
+Stimme eher zu | Stimme voll und ganz zu",Stimme eher zu,36.79734308307927,0.3679734308307927
+DEU_2021,anti-populistische Pragmatiker,Block 1: Politische Involviertheit und Aufmerksamkeit,internal_efficacy_rev,Interne politische Wirksamkeit,"Interne politische Wirksamkeit
+Stimme überhaupt nicht zu | Stimme eher nicht zu | Weder noch
+Stimme eher zu | Stimme voll und ganz zu",Stimme voll und ganz zu,19.2964159114294,0.192964159114294
+DEU_2021,anti-populistische Pragmatiker,Block 1: Politische Involviertheit und Aufmerksamkeit,internal_efficacy_rev,Interne politische Wirksamkeit,"Interne politische Wirksamkeit
+Stimme überhaupt nicht zu | Stimme eher nicht zu | Weder noch
+Stimme eher zu | Stimme voll und ganz zu",Stimme überhaupt nicht zu,2.161292950695861,0.021612929506958613
+DEU_2021,anti-populistische Pragmatiker,Block 1: Politische Involviertheit und Aufmerksamkeit,internal_efficacy_rev,Interne politische Wirksamkeit,"Interne politische Wirksamkeit
+Stimme überhaupt nicht zu | Stimme eher nicht zu | Weder noch
+Stimme eher zu | Stimme voll und ganz zu",Weder noch,34.51400005599205,0.34514000055992056
+DEU_2021,anti-populistische Pragmatiker,Block 1: Politische Involviertheit und Aufmerksamkeit,pol_interest_rev,Politisches Interesse,"Politisches Interesse
+Überhaupt nicht interessiert | Wenig interessiert
+Etwas interessiert | Sehr interessiert",Etwas interessiert,39.91665529472227,0.3991665529472227
+DEU_2021,anti-populistische Pragmatiker,Block 1: Politische Involviertheit und Aufmerksamkeit,pol_interest_rev,Politisches Interesse,"Politisches Interesse
+Überhaupt nicht interessiert | Wenig interessiert
+Etwas interessiert | Sehr interessiert",Sehr interessiert,54.37217366615734,0.5437217366615734
+DEU_2021,anti-populistische Pragmatiker,Block 1: Politische Involviertheit und Aufmerksamkeit,pol_interest_rev,Politisches Interesse,"Politisches Interesse
+Überhaupt nicht interessiert | Wenig interessiert
+Etwas interessiert | Sehr interessiert",Wenig interessiert,5.130283223442922,0.05130283223442922
+DEU_2021,anti-populistische Pragmatiker,Block 1: Politische Involviertheit und Aufmerksamkeit,pol_interest_rev,Politisches Interesse,"Politisches Interesse
+Überhaupt nicht interessiert | Wenig interessiert
+Etwas interessiert | Sehr interessiert",Überhaupt nicht interessiert,0.5808878156774538,0.005808878156774539
+DEU_2021,anti-populistische Pragmatiker,Block 1: Politische Involviertheit und Aufmerksamkeit,pol_media_follow_rev,Politische Mediennutzung,"Politische Mediennutzung
+Überhaupt nicht | Nicht sehr aufmerksam
+Ziemlich aufmerksam | Sehr aufmerksam",Nicht sehr aufmerksam,11.686987372599578,0.11686987372599579
+DEU_2021,anti-populistische Pragmatiker,Block 1: Politische Involviertheit und Aufmerksamkeit,pol_media_follow_rev,Politische Mediennutzung,"Politische Mediennutzung
+Überhaupt nicht | Nicht sehr aufmerksam
+Ziemlich aufmerksam | Sehr aufmerksam",Sehr aufmerksam,33.69917900872831,0.336991790087283
+DEU_2021,anti-populistische Pragmatiker,Block 1: Politische Involviertheit und Aufmerksamkeit,pol_media_follow_rev,Politische Mediennutzung,"Politische Mediennutzung
+Überhaupt nicht | Nicht sehr aufmerksam
+Ziemlich aufmerksam | Sehr aufmerksam",Ziemlich aufmerksam,54.613833618672125,0.5461383361867213
+DEU_2021,anti-populistische Pragmatiker,Block 2: Systembezogene Einstellungen,gov_performance_overall_rev,Bewertung der Regierungsleistung,"Bewertung der Regierungsleistung
+Sehr schlechte Arbeit | Schlechte Arbeit
+Gute Arbeit | Sehr gute Arbeit",Gute Arbeit,78.5979622710952,0.7859796227109521
+DEU_2021,anti-populistische Pragmatiker,Block 2: Systembezogene Einstellungen,gov_performance_overall_rev,Bewertung der Regierungsleistung,"Bewertung der Regierungsleistung
+Sehr schlechte Arbeit | Schlechte Arbeit
+Gute Arbeit | Sehr gute Arbeit",Schlechte Arbeit,16.73774250713718,0.16737742507137182
+DEU_2021,anti-populistische Pragmatiker,Block 2: Systembezogene Einstellungen,gov_performance_overall_rev,Bewertung der Regierungsleistung,"Bewertung der Regierungsleistung
+Sehr schlechte Arbeit | Schlechte Arbeit
+Gute Arbeit | Sehr gute Arbeit",Sehr gute Arbeit,3.6207457150780153,0.03620745715078015
+DEU_2021,anti-populistische Pragmatiker,Block 2: Systembezogene Einstellungen,gov_performance_overall_rev,Bewertung der Regierungsleistung,"Bewertung der Regierungsleistung
+Sehr schlechte Arbeit | Schlechte Arbeit
+Gute Arbeit | Sehr gute Arbeit",Sehr schlechte Arbeit,1.0435495066895994,0.010435495066895995
+DEU_2021,anti-populistische Pragmatiker,Block 2: Systembezogene Einstellungen,satisfaction_democracy_rev,Zufriedenheit mit der Demokratie,"Zufriedenheit mit der Demokratie
+Überhaupt nicht zufrieden | Wenig zufrieden
+Ziemlich zufrieden | Sehr zufrieden",Sehr zufrieden,23.75514771688814,0.2375514771688814
+DEU_2021,anti-populistische Pragmatiker,Block 2: Systembezogene Einstellungen,satisfaction_democracy_rev,Zufriedenheit mit der Demokratie,"Zufriedenheit mit der Demokratie
+Überhaupt nicht zufrieden | Wenig zufrieden
+Ziemlich zufrieden | Sehr zufrieden",Wenig zufrieden,6.791392896272563,0.06791392896272562
+DEU_2021,anti-populistische Pragmatiker,Block 2: Systembezogene Einstellungen,satisfaction_democracy_rev,Zufriedenheit mit der Demokratie,"Zufriedenheit mit der Demokratie
+Überhaupt nicht zufrieden | Wenig zufrieden
+Ziemlich zufrieden | Sehr zufrieden",Ziemlich zufrieden,69.4534593868393,0.694534593868393
+DEU_2021,anti-populistische Pragmatiker,Block 2: Systembezogene Einstellungen,strong_leader_rules_rev,Starker Führer auch bei Regelbruch,"Starker Führer auch bei Regelbruch
+Stimme überhaupt nicht zu | Stimme eher nicht zu | Weder noch
+Stimme eher zu | Stimme voll und ganz zu",Stimme eher nicht zu,17.823216918813173,0.17823216918813173
+DEU_2021,anti-populistische Pragmatiker,Block 2: Systembezogene Einstellungen,strong_leader_rules_rev,Starker Führer auch bei Regelbruch,"Starker Führer auch bei Regelbruch
+Stimme überhaupt nicht zu | Stimme eher nicht zu | Weder noch
+Stimme eher zu | Stimme voll und ganz zu",Stimme eher zu,2.8576486634696097,0.028576486634696096
+DEU_2021,anti-populistische Pragmatiker,Block 2: Systembezogene Einstellungen,strong_leader_rules_rev,Starker Führer auch bei Regelbruch,"Starker Führer auch bei Regelbruch
+Stimme überhaupt nicht zu | Stimme eher nicht zu | Weder noch
+Stimme eher zu | Stimme voll und ganz zu",Stimme voll und ganz zu,0.7001804723257168,0.007001804723257167
+DEU_2021,anti-populistische Pragmatiker,Block 2: Systembezogene Einstellungen,strong_leader_rules_rev,Starker Führer auch bei Regelbruch,"Starker Führer auch bei Regelbruch
+Stimme überhaupt nicht zu | Stimme eher nicht zu | Weder noch
+Stimme eher zu | Stimme voll und ganz zu",Stimme überhaupt nicht zu,74.56716251918574,0.7456716251918575
+DEU_2021,anti-populistische Pragmatiker,Block 2: Systembezogene Einstellungen,strong_leader_rules_rev,Starker Führer auch bei Regelbruch,"Starker Führer auch bei Regelbruch
+Stimme überhaupt nicht zu | Stimme eher nicht zu | Weder noch
+Stimme eher zu | Stimme voll und ganz zu",Weder noch,4.051791426205756,0.04051791426205756
+DEU_2021,anti-populistische Pragmatiker,Block 3: Policy-Einstellungen,economy_state_rev,Einschätzung der wirtschaftlichen Lage,"Einschätzung der wirtschaftlichen Lage
+Viel schlechter geworden | Etwas schlechter geworden | Etwa gleich geblieben
+Etwas besser geworden | Viel besser geworden",Etwa gleich geblieben,32.841737231548784,0.3284173723154878
+DEU_2021,anti-populistische Pragmatiker,Block 3: Policy-Einstellungen,economy_state_rev,Einschätzung der wirtschaftlichen Lage,"Einschätzung der wirtschaftlichen Lage
+Viel schlechter geworden | Etwas schlechter geworden | Etwa gleich geblieben
+Etwas besser geworden | Viel besser geworden",Etwas besser geworden,15.386897115274383,0.1538689711527438
+DEU_2021,anti-populistische Pragmatiker,Block 3: Policy-Einstellungen,economy_state_rev,Einschätzung der wirtschaftlichen Lage,"Einschätzung der wirtschaftlichen Lage
+Viel schlechter geworden | Etwas schlechter geworden | Etwa gleich geblieben
+Etwas besser geworden | Viel besser geworden",Etwas schlechter geworden,47.68351447888805,0.47683514478888056
+DEU_2021,anti-populistische Pragmatiker,Block 3: Policy-Einstellungen,economy_state_rev,Einschätzung der wirtschaftlichen Lage,"Einschätzung der wirtschaftlichen Lage
+Viel schlechter geworden | Etwas schlechter geworden | Etwa gleich geblieben
+Etwas besser geworden | Viel besser geworden",Viel besser geworden,1.3291117733124538,0.013291117733124538
+DEU_2021,anti-populistische Pragmatiker,Block 3: Policy-Einstellungen,economy_state_rev,Einschätzung der wirtschaftlichen Lage,"Einschätzung der wirtschaftlichen Lage
+Viel schlechter geworden | Etwas schlechter geworden | Etwa gleich geblieben
+Etwas besser geworden | Viel besser geworden",Viel schlechter geworden,2.758739400976322,0.027587394009763223
+DEU_2021,anti-populistische Pragmatiker,Block 3: Policy-Einstellungen,gov_decrease_income_diff_rev,Staatliche Verringerung von Einkommensunterschieden,"Staatliche Verringerung von Einkommensunterschieden
+Stimme überhaupt nicht zu | Stimme eher nicht zu | Weder noch
+Stimme eher zu | Stimme voll und ganz zu",Stimme eher nicht zu,14.280013291795173,0.1428001329179517
+DEU_2021,anti-populistische Pragmatiker,Block 3: Policy-Einstellungen,gov_decrease_income_diff_rev,Staatliche Verringerung von Einkommensunterschieden,"Staatliche Verringerung von Einkommensunterschieden
+Stimme überhaupt nicht zu | Stimme eher nicht zu | Weder noch
+Stimme eher zu | Stimme voll und ganz zu",Stimme eher zu,38.06549129521595,0.3806549129521595
+DEU_2021,anti-populistische Pragmatiker,Block 3: Policy-Einstellungen,gov_decrease_income_diff_rev,Staatliche Verringerung von Einkommensunterschieden,"Staatliche Verringerung von Einkommensunterschieden
+Stimme überhaupt nicht zu | Stimme eher nicht zu | Weder noch
+Stimme eher zu | Stimme voll und ganz zu",Stimme voll und ganz zu,26.20078030099129,0.2620078030099129
+DEU_2021,anti-populistische Pragmatiker,Block 3: Policy-Einstellungen,gov_decrease_income_diff_rev,Staatliche Verringerung von Einkommensunterschieden,"Staatliche Verringerung von Einkommensunterschieden
+Stimme überhaupt nicht zu | Stimme eher nicht zu | Weder noch
+Stimme eher zu | Stimme voll und ganz zu",Stimme überhaupt nicht zu,4.031170996103235,0.04031170996103235
+DEU_2021,anti-populistische Pragmatiker,Block 3: Policy-Einstellungen,gov_decrease_income_diff_rev,Staatliche Verringerung von Einkommensunterschieden,"Staatliche Verringerung von Einkommensunterschieden
+Stimme überhaupt nicht zu | Stimme eher nicht zu | Weder noch
+Stimme eher zu | Stimme voll und ganz zu",Weder noch,17.422544115894365,0.17422544115894362
+DEU_2021,anti-populistische Pragmatiker,Block 3: Policy-Einstellungen,immig_good_econ_rev,Einwanderung als gut für die Wirtschaft,"Einwanderung als gut für die Wirtschaft
+Stimme überhaupt nicht zu | Stimme eher nicht zu | Weder noch
+Stimme eher zu | Stimme voll und ganz zu",Stimme eher nicht zu,2.4759428523370977,0.02475942852337098
+DEU_2021,anti-populistische Pragmatiker,Block 3: Policy-Einstellungen,immig_good_econ_rev,Einwanderung als gut für die Wirtschaft,"Einwanderung als gut für die Wirtschaft
+Stimme überhaupt nicht zu | Stimme eher nicht zu | Weder noch
+Stimme eher zu | Stimme voll und ganz zu",Stimme eher zu,47.56125799055717,0.47561257990557176
+DEU_2021,anti-populistische Pragmatiker,Block 3: Policy-Einstellungen,immig_good_econ_rev,Einwanderung als gut für die Wirtschaft,"Einwanderung als gut für die Wirtschaft
+Stimme überhaupt nicht zu | Stimme eher nicht zu | Weder noch
+Stimme eher zu | Stimme voll und ganz zu",Stimme voll und ganz zu,21.405756423688718,0.21405756423688718
+DEU_2021,anti-populistische Pragmatiker,Block 3: Policy-Einstellungen,immig_good_econ_rev,Einwanderung als gut für die Wirtschaft,"Einwanderung als gut für die Wirtschaft
+Stimme überhaupt nicht zu | Stimme eher nicht zu | Weder noch
+Stimme eher zu | Stimme voll und ganz zu",Stimme überhaupt nicht zu,0.5018380344624584,0.005018380344624584
+DEU_2021,anti-populistische Pragmatiker,Block 3: Policy-Einstellungen,immig_good_econ_rev,Einwanderung als gut für die Wirtschaft,"Einwanderung als gut für die Wirtschaft
+Stimme überhaupt nicht zu | Stimme eher nicht zu | Weder noch
+Stimme eher zu | Stimme voll und ganz zu",Weder noch,28.05520469895455,0.2805520469895455
+DEU_2021,anti-populistische Pragmatiker,Block 4: Nativismus,grandparents_born_plot,Großeltern im Land geboren,"Großeltern im Land geboren
+Überhaupt nicht wichtig | Eher nicht wichtig
+Eher wichtig | Sehr wichtig",Eher nicht wichtig,39.26056285340173,0.3926056285340173
+DEU_2021,anti-populistische Pragmatiker,Block 4: Nativismus,grandparents_born_plot,Großeltern im Land geboren,"Großeltern im Land geboren
+Überhaupt nicht wichtig | Eher nicht wichtig
+Eher wichtig | Sehr wichtig",Eher wichtig,9.487166846043579,0.09487166846043579
+DEU_2021,anti-populistische Pragmatiker,Block 4: Nativismus,grandparents_born_plot,Großeltern im Land geboren,"Großeltern im Land geboren
+Überhaupt nicht wichtig | Eher nicht wichtig
+Eher wichtig | Sehr wichtig",Sehr wichtig,1.360943884297404,0.013609438842974041
+DEU_2021,anti-populistische Pragmatiker,Block 4: Nativismus,grandparents_born_plot,Großeltern im Land geboren,"Großeltern im Land geboren
+Überhaupt nicht wichtig | Eher nicht wichtig
+Eher wichtig | Sehr wichtig",Überhaupt nicht wichtig,49.891326416257286,0.49891326416257287
+DEU_2021,anti-populistische Pragmatiker,Block 4: Nativismus,immig_increase_crime_plot,Einwanderung erhöht Kriminalität,"Einwanderung erhöht Kriminalität
+Stimme überhaupt nicht zu | Stimme eher nicht zu | Weder noch
+Stimme eher zu | Stimme voll und ganz zu",Stimme eher nicht zu,32.41023623596057,0.3241023623596057
+DEU_2021,anti-populistische Pragmatiker,Block 4: Nativismus,immig_increase_crime_plot,Einwanderung erhöht Kriminalität,"Einwanderung erhöht Kriminalität
+Stimme überhaupt nicht zu | Stimme eher nicht zu | Weder noch
+Stimme eher zu | Stimme voll und ganz zu",Stimme eher zu,11.267522964653129,0.1126752296465313
+DEU_2021,anti-populistische Pragmatiker,Block 4: Nativismus,immig_increase_crime_plot,Einwanderung erhöht Kriminalität,"Einwanderung erhöht Kriminalität
+Stimme überhaupt nicht zu | Stimme eher nicht zu | Weder noch
+Stimme eher zu | Stimme voll und ganz zu",Stimme voll und ganz zu,2.4948248391982566,0.024948248391982564
+DEU_2021,anti-populistische Pragmatiker,Block 4: Nativismus,immig_increase_crime_plot,Einwanderung erhöht Kriminalität,"Einwanderung erhöht Kriminalität
+Stimme überhaupt nicht zu | Stimme eher nicht zu | Weder noch
+Stimme eher zu | Stimme voll und ganz zu",Stimme überhaupt nicht zu,21.24499695115954,0.2124499695115954
+DEU_2021,anti-populistische Pragmatiker,Block 4: Nativismus,immig_increase_crime_plot,Einwanderung erhöht Kriminalität,"Einwanderung erhöht Kriminalität
+Stimme überhaupt nicht zu | Stimme eher nicht zu | Weder noch
+Stimme eher zu | Stimme voll und ganz zu",Weder noch,32.58241900902849,0.32582419009028496
+DEU_2021,anti-populistische Pragmatiker,Block 4: Nativismus,speak_language_plot,"Landessprache sprechen, um wirklich dazuzugehören","Landessprache sprechen, um wirklich dazuzugehören
+Überhaupt nicht wichtig | Eher nicht wichtig
+Eher wichtig | Sehr wichtig",Eher nicht wichtig,3.486693488678358,0.034866934886783586
+DEU_2021,anti-populistische Pragmatiker,Block 4: Nativismus,speak_language_plot,"Landessprache sprechen, um wirklich dazuzugehören","Landessprache sprechen, um wirklich dazuzugehören
+Überhaupt nicht wichtig | Eher nicht wichtig
+Eher wichtig | Sehr wichtig",Eher wichtig,36.46428335134415,0.36464283351344146
+DEU_2021,anti-populistische Pragmatiker,Block 4: Nativismus,speak_language_plot,"Landessprache sprechen, um wirklich dazuzugehören","Landessprache sprechen, um wirklich dazuzugehören
+Überhaupt nicht wichtig | Eher nicht wichtig
+Eher wichtig | Sehr wichtig",Sehr wichtig,58.2930583079449,0.582930583079449
+DEU_2021,anti-populistische Pragmatiker,Block 4: Nativismus,speak_language_plot,"Landessprache sprechen, um wirklich dazuzugehören","Landessprache sprechen, um wirklich dazuzugehören
+Überhaupt nicht wichtig | Eher nicht wichtig
+Eher wichtig | Sehr wichtig",Überhaupt nicht wichtig,1.7559648520326023,0.017559648520326022
+DEU_2021,exklusionistisch neigende Populisten,Block 1: Politische Involviertheit und Aufmerksamkeit,internal_efficacy_rev,Interne politische Wirksamkeit,"Interne politische Wirksamkeit
+Stimme überhaupt nicht zu | Stimme eher nicht zu | Weder noch
+Stimme eher zu | Stimme voll und ganz zu",Stimme eher nicht zu,20.1027075591752,0.201027075591752
+DEU_2021,exklusionistisch neigende Populisten,Block 1: Politische Involviertheit und Aufmerksamkeit,internal_efficacy_rev,Interne politische Wirksamkeit,"Interne politische Wirksamkeit
+Stimme überhaupt nicht zu | Stimme eher nicht zu | Weder noch
+Stimme eher zu | Stimme voll und ganz zu",Stimme eher zu,21.617988324753547,0.21617988324753545
+DEU_2021,exklusionistisch neigende Populisten,Block 1: Politische Involviertheit und Aufmerksamkeit,internal_efficacy_rev,Interne politische Wirksamkeit,"Interne politische Wirksamkeit
+Stimme überhaupt nicht zu | Stimme eher nicht zu | Weder noch
+Stimme eher zu | Stimme voll und ganz zu",Stimme voll und ganz zu,8.373703550131633,0.08373703550131634
+DEU_2021,exklusionistisch neigende Populisten,Block 1: Politische Involviertheit und Aufmerksamkeit,internal_efficacy_rev,Interne politische Wirksamkeit,"Interne politische Wirksamkeit
+Stimme überhaupt nicht zu | Stimme eher nicht zu | Weder noch
+Stimme eher zu | Stimme voll und ganz zu",Stimme überhaupt nicht zu,7.649812069417782,0.07649812069417782
+DEU_2021,exklusionistisch neigende Populisten,Block 1: Politische Involviertheit und Aufmerksamkeit,internal_efficacy_rev,Interne politische Wirksamkeit,"Interne politische Wirksamkeit
+Stimme überhaupt nicht zu | Stimme eher nicht zu | Weder noch
+Stimme eher zu | Stimme voll und ganz zu",Weder noch,42.25578849652184,0.4225578849652184
+DEU_2021,exklusionistisch neigende Populisten,Block 1: Politische Involviertheit und Aufmerksamkeit,pol_interest_rev,Politisches Interesse,"Politisches Interesse
+Überhaupt nicht interessiert | Wenig interessiert
+Etwas interessiert | Sehr interessiert",Etwas interessiert,42.843361618337255,0.42843361618337256
+DEU_2021,exklusionistisch neigende Populisten,Block 1: Politische Involviertheit und Aufmerksamkeit,pol_interest_rev,Politisches Interesse,"Politisches Interesse
+Überhaupt nicht interessiert | Wenig interessiert
+Etwas interessiert | Sehr interessiert",Sehr interessiert,33.6999660032354,0.336999660032354
+DEU_2021,exklusionistisch neigende Populisten,Block 1: Politische Involviertheit und Aufmerksamkeit,pol_interest_rev,Politisches Interesse,"Politisches Interesse
+Überhaupt nicht interessiert | Wenig interessiert
+Etwas interessiert | Sehr interessiert",Wenig interessiert,17.596512403495208,0.17596512403495207
+DEU_2021,exklusionistisch neigende Populisten,Block 1: Politische Involviertheit und Aufmerksamkeit,pol_interest_rev,Politisches Interesse,"Politisches Interesse
+Überhaupt nicht interessiert | Wenig interessiert
+Etwas interessiert | Sehr interessiert",Überhaupt nicht interessiert,5.8601599749321425,0.05860159974932143
+DEU_2021,exklusionistisch neigende Populisten,Block 1: Politische Involviertheit und Aufmerksamkeit,pol_media_follow_rev,Politische Mediennutzung,"Politische Mediennutzung
+Überhaupt nicht | Nicht sehr aufmerksam
+Ziemlich aufmerksam | Sehr aufmerksam",Nicht sehr aufmerksam,29.97753756637874,0.29977537566378737
+DEU_2021,exklusionistisch neigende Populisten,Block 1: Politische Involviertheit und Aufmerksamkeit,pol_media_follow_rev,Politische Mediennutzung,"Politische Mediennutzung
+Überhaupt nicht | Nicht sehr aufmerksam
+Ziemlich aufmerksam | Sehr aufmerksam",Sehr aufmerksam,20.056664931911865,0.20056664931911863
+DEU_2021,exklusionistisch neigende Populisten,Block 1: Politische Involviertheit und Aufmerksamkeit,pol_media_follow_rev,Politische Mediennutzung,"Politische Mediennutzung
+Überhaupt nicht | Nicht sehr aufmerksam
+Ziemlich aufmerksam | Sehr aufmerksam",Ziemlich aufmerksam,45.72610456549271,0.4572610456549271
+DEU_2021,exklusionistisch neigende Populisten,Block 1: Politische Involviertheit und Aufmerksamkeit,pol_media_follow_rev,Politische Mediennutzung,"Politische Mediennutzung
+Überhaupt nicht | Nicht sehr aufmerksam
+Ziemlich aufmerksam | Sehr aufmerksam",Überhaupt nicht,4.23969293621668,0.042396929362166796
+DEU_2021,exklusionistisch neigende Populisten,Block 2: Systembezogene Einstellungen,gov_performance_overall_rev,Bewertung der Regierungsleistung,"Bewertung der Regierungsleistung
+Sehr schlechte Arbeit | Schlechte Arbeit
+Gute Arbeit | Sehr gute Arbeit",Gute Arbeit,31.761656471438158,0.3176165647143816
+DEU_2021,exklusionistisch neigende Populisten,Block 2: Systembezogene Einstellungen,gov_performance_overall_rev,Bewertung der Regierungsleistung,"Bewertung der Regierungsleistung
+Sehr schlechte Arbeit | Schlechte Arbeit
+Gute Arbeit | Sehr gute Arbeit",Schlechte Arbeit,49.19469766593075,0.4919469766593075
+DEU_2021,exklusionistisch neigende Populisten,Block 2: Systembezogene Einstellungen,gov_performance_overall_rev,Bewertung der Regierungsleistung,"Bewertung der Regierungsleistung
+Sehr schlechte Arbeit | Schlechte Arbeit
+Gute Arbeit | Sehr gute Arbeit",Sehr gute Arbeit,0.5556658222640712,0.005556658222640712
+DEU_2021,exklusionistisch neigende Populisten,Block 2: Systembezogene Einstellungen,gov_performance_overall_rev,Bewertung der Regierungsleistung,"Bewertung der Regierungsleistung
+Sehr schlechte Arbeit | Schlechte Arbeit
+Gute Arbeit | Sehr gute Arbeit",Sehr schlechte Arbeit,18.48798004036701,0.1848798004036701
+DEU_2021,exklusionistisch neigende Populisten,Block 2: Systembezogene Einstellungen,satisfaction_democracy_rev,Zufriedenheit mit der Demokratie,"Zufriedenheit mit der Demokratie
+Überhaupt nicht zufrieden | Wenig zufrieden
+Ziemlich zufrieden | Sehr zufrieden",Sehr zufrieden,2.3687936140759636,0.023687936140759633
+DEU_2021,exklusionistisch neigende Populisten,Block 2: Systembezogene Einstellungen,satisfaction_democracy_rev,Zufriedenheit mit der Demokratie,"Zufriedenheit mit der Demokratie
+Überhaupt nicht zufrieden | Wenig zufrieden
+Ziemlich zufrieden | Sehr zufrieden",Wenig zufrieden,47.740816235900866,0.4774081623590087
+DEU_2021,exklusionistisch neigende Populisten,Block 2: Systembezogene Einstellungen,satisfaction_democracy_rev,Zufriedenheit mit der Demokratie,"Zufriedenheit mit der Demokratie
+Überhaupt nicht zufrieden | Wenig zufrieden
+Ziemlich zufrieden | Sehr zufrieden",Ziemlich zufrieden,28.05236916750077,0.2805236916750077
+DEU_2021,exklusionistisch neigende Populisten,Block 2: Systembezogene Einstellungen,satisfaction_democracy_rev,Zufriedenheit mit der Demokratie,"Zufriedenheit mit der Demokratie
+Überhaupt nicht zufrieden | Wenig zufrieden
+Ziemlich zufrieden | Sehr zufrieden",Überhaupt nicht zufrieden,21.838020982522394,0.2183802098252239
+DEU_2021,exklusionistisch neigende Populisten,Block 2: Systembezogene Einstellungen,strong_leader_rules_rev,Starker Führer auch bei Regelbruch,"Starker Führer auch bei Regelbruch
+Stimme überhaupt nicht zu | Stimme eher nicht zu | Weder noch
+Stimme eher zu | Stimme voll und ganz zu",Stimme eher nicht zu,24.225329951138438,0.24225329951138436
+DEU_2021,exklusionistisch neigende Populisten,Block 2: Systembezogene Einstellungen,strong_leader_rules_rev,Starker Führer auch bei Regelbruch,"Starker Führer auch bei Regelbruch
+Stimme überhaupt nicht zu | Stimme eher nicht zu | Weder noch
+Stimme eher zu | Stimme voll und ganz zu",Stimme eher zu,12.026773418147906,0.12026773418147907
+DEU_2021,exklusionistisch neigende Populisten,Block 2: Systembezogene Einstellungen,strong_leader_rules_rev,Starker Führer auch bei Regelbruch,"Starker Führer auch bei Regelbruch
+Stimme überhaupt nicht zu | Stimme eher nicht zu | Weder noch
+Stimme eher zu | Stimme voll und ganz zu",Stimme voll und ganz zu,7.188920943867634,0.07188920943867635
+DEU_2021,exklusionistisch neigende Populisten,Block 2: Systembezogene Einstellungen,strong_leader_rules_rev,Starker Führer auch bei Regelbruch,"Starker Führer auch bei Regelbruch
+Stimme überhaupt nicht zu | Stimme eher nicht zu | Weder noch
+Stimme eher zu | Stimme voll und ganz zu",Stimme überhaupt nicht zu,31.8297384145694,0.318297384145694
+DEU_2021,exklusionistisch neigende Populisten,Block 2: Systembezogene Einstellungen,strong_leader_rules_rev,Starker Führer auch bei Regelbruch,"Starker Führer auch bei Regelbruch
+Stimme überhaupt nicht zu | Stimme eher nicht zu | Weder noch
+Stimme eher zu | Stimme voll und ganz zu",Weder noch,24.729237272276624,0.24729237272276625
+DEU_2021,exklusionistisch neigende Populisten,Block 3: Policy-Einstellungen,economy_state_rev,Einschätzung der wirtschaftlichen Lage,"Einschätzung der wirtschaftlichen Lage
+Viel schlechter geworden | Etwas schlechter geworden | Etwa gleich geblieben
+Etwas besser geworden | Viel besser geworden",Etwa gleich geblieben,25.189954993521564,0.2518995499352156
+DEU_2021,exklusionistisch neigende Populisten,Block 3: Policy-Einstellungen,economy_state_rev,Einschätzung der wirtschaftlichen Lage,"Einschätzung der wirtschaftlichen Lage
+Viel schlechter geworden | Etwas schlechter geworden | Etwa gleich geblieben
+Etwas besser geworden | Viel besser geworden",Etwas besser geworden,7.475668044659563,0.07475668044659563
+DEU_2021,exklusionistisch neigende Populisten,Block 3: Policy-Einstellungen,economy_state_rev,Einschätzung der wirtschaftlichen Lage,"Einschätzung der wirtschaftlichen Lage
+Viel schlechter geworden | Etwas schlechter geworden | Etwa gleich geblieben
+Etwas besser geworden | Viel besser geworden",Etwas schlechter geworden,41.98043937335377,0.4198043937335377
+DEU_2021,exklusionistisch neigende Populisten,Block 3: Policy-Einstellungen,economy_state_rev,Einschätzung der wirtschaftlichen Lage,"Einschätzung der wirtschaftlichen Lage
+Viel schlechter geworden | Etwas schlechter geworden | Etwa gleich geblieben
+Etwas besser geworden | Viel besser geworden",Viel besser geworden,0.2873476301382294,0.0028734763013822935
+DEU_2021,exklusionistisch neigende Populisten,Block 3: Policy-Einstellungen,economy_state_rev,Einschätzung der wirtschaftlichen Lage,"Einschätzung der wirtschaftlichen Lage
+Viel schlechter geworden | Etwas schlechter geworden | Etwa gleich geblieben
+Etwas besser geworden | Viel besser geworden",Viel schlechter geworden,25.066589958326876,0.25066589958326874
+DEU_2021,exklusionistisch neigende Populisten,Block 3: Policy-Einstellungen,gov_decrease_income_diff_rev,Staatliche Verringerung von Einkommensunterschieden,"Staatliche Verringerung von Einkommensunterschieden
+Stimme überhaupt nicht zu | Stimme eher nicht zu | Weder noch
+Stimme eher zu | Stimme voll und ganz zu",Stimme eher nicht zu,5.711738335789963,0.057117383357899634
+DEU_2021,exklusionistisch neigende Populisten,Block 3: Policy-Einstellungen,gov_decrease_income_diff_rev,Staatliche Verringerung von Einkommensunterschieden,"Staatliche Verringerung von Einkommensunterschieden
+Stimme überhaupt nicht zu | Stimme eher nicht zu | Weder noch
+Stimme eher zu | Stimme voll und ganz zu",Stimme eher zu,30.24121818706278,0.3024121818706278
+DEU_2021,exklusionistisch neigende Populisten,Block 3: Policy-Einstellungen,gov_decrease_income_diff_rev,Staatliche Verringerung von Einkommensunterschieden,"Staatliche Verringerung von Einkommensunterschieden
+Stimme überhaupt nicht zu | Stimme eher nicht zu | Weder noch
+Stimme eher zu | Stimme voll und ganz zu",Stimme voll und ganz zu,46.680074961229586,0.46680074961229584
+DEU_2021,exklusionistisch neigende Populisten,Block 3: Policy-Einstellungen,gov_decrease_income_diff_rev,Staatliche Verringerung von Einkommensunterschieden,"Staatliche Verringerung von Einkommensunterschieden
+Stimme überhaupt nicht zu | Stimme eher nicht zu | Weder noch
+Stimme eher zu | Stimme voll und ganz zu",Stimme überhaupt nicht zu,2.807219378685325,0.028072193786853248
+DEU_2021,exklusionistisch neigende Populisten,Block 3: Policy-Einstellungen,gov_decrease_income_diff_rev,Staatliche Verringerung von Einkommensunterschieden,"Staatliche Verringerung von Einkommensunterschieden
+Stimme überhaupt nicht zu | Stimme eher nicht zu | Weder noch
+Stimme eher zu | Stimme voll und ganz zu",Weder noch,14.559749137232352,0.14559749137232353
+DEU_2021,exklusionistisch neigende Populisten,Block 3: Policy-Einstellungen,immig_good_econ_rev,Einwanderung als gut für die Wirtschaft,"Einwanderung als gut für die Wirtschaft
+Stimme überhaupt nicht zu | Stimme eher nicht zu | Weder noch
+Stimme eher zu | Stimme voll und ganz zu",Stimme eher nicht zu,19.809587696061303,0.19809587696061304
+DEU_2021,exklusionistisch neigende Populisten,Block 3: Policy-Einstellungen,immig_good_econ_rev,Einwanderung als gut für die Wirtschaft,"Einwanderung als gut für die Wirtschaft
+Stimme überhaupt nicht zu | Stimme eher nicht zu | Weder noch
+Stimme eher zu | Stimme voll und ganz zu",Stimme eher zu,18.282288750417333,0.18282288750417333
+DEU_2021,exklusionistisch neigende Populisten,Block 3: Policy-Einstellungen,immig_good_econ_rev,Einwanderung als gut für die Wirtschaft,"Einwanderung als gut für die Wirtschaft
+Stimme überhaupt nicht zu | Stimme eher nicht zu | Weder noch
+Stimme eher zu | Stimme voll und ganz zu",Stimme voll und ganz zu,5.328334972327237,0.053283349723272366
+DEU_2021,exklusionistisch neigende Populisten,Block 3: Policy-Einstellungen,immig_good_econ_rev,Einwanderung als gut für die Wirtschaft,"Einwanderung als gut für die Wirtschaft
+Stimme überhaupt nicht zu | Stimme eher nicht zu | Weder noch
+Stimme eher zu | Stimme voll und ganz zu",Stimme überhaupt nicht zu,6.994191648964768,0.06994191648964768
+DEU_2021,exklusionistisch neigende Populisten,Block 3: Policy-Einstellungen,immig_good_econ_rev,Einwanderung als gut für die Wirtschaft,"Einwanderung als gut für die Wirtschaft
+Stimme überhaupt nicht zu | Stimme eher nicht zu | Weder noch
+Stimme eher zu | Stimme voll und ganz zu",Weder noch,49.58559693222936,0.49585596932229353
+DEU_2021,exklusionistisch neigende Populisten,Block 4: Nativismus,grandparents_born_plot,Großeltern im Land geboren,"Großeltern im Land geboren
+Überhaupt nicht wichtig | Eher nicht wichtig
+Eher wichtig | Sehr wichtig",Eher nicht wichtig,40.28490353513115,0.4028490353513115
+DEU_2021,exklusionistisch neigende Populisten,Block 4: Nativismus,grandparents_born_plot,Großeltern im Land geboren,"Großeltern im Land geboren
+Überhaupt nicht wichtig | Eher nicht wichtig
+Eher wichtig | Sehr wichtig",Eher wichtig,19.715674485922527,0.19715674485922527
+DEU_2021,exklusionistisch neigende Populisten,Block 4: Nativismus,grandparents_born_plot,Großeltern im Land geboren,"Großeltern im Land geboren
+Überhaupt nicht wichtig | Eher nicht wichtig
+Eher wichtig | Sehr wichtig",Sehr wichtig,11.95674577189008,0.1195674577189008
+DEU_2021,exklusionistisch neigende Populisten,Block 4: Nativismus,grandparents_born_plot,Großeltern im Land geboren,"Großeltern im Land geboren
+Überhaupt nicht wichtig | Eher nicht wichtig
+Eher wichtig | Sehr wichtig",Überhaupt nicht wichtig,28.04267620705625,0.2804267620705625
+DEU_2021,exklusionistisch neigende Populisten,Block 4: Nativismus,immig_increase_crime_plot,Einwanderung erhöht Kriminalität,"Einwanderung erhöht Kriminalität
+Stimme überhaupt nicht zu | Stimme eher nicht zu | Weder noch
+Stimme eher zu | Stimme voll und ganz zu",Stimme eher nicht zu,9.446959452988834,0.09446959452988835
+DEU_2021,exklusionistisch neigende Populisten,Block 4: Nativismus,immig_increase_crime_plot,Einwanderung erhöht Kriminalität,"Einwanderung erhöht Kriminalität
+Stimme überhaupt nicht zu | Stimme eher nicht zu | Weder noch
+Stimme eher zu | Stimme voll und ganz zu",Stimme eher zu,29.13185344084579,0.2913185344084579
+DEU_2021,exklusionistisch neigende Populisten,Block 4: Nativismus,immig_increase_crime_plot,Einwanderung erhöht Kriminalität,"Einwanderung erhöht Kriminalität
+Stimme überhaupt nicht zu | Stimme eher nicht zu | Weder noch
+Stimme eher zu | Stimme voll und ganz zu",Stimme voll und ganz zu,29.222071977169563,0.2922207197716956
+DEU_2021,exklusionistisch neigende Populisten,Block 4: Nativismus,immig_increase_crime_plot,Einwanderung erhöht Kriminalität,"Einwanderung erhöht Kriminalität
+Stimme überhaupt nicht zu | Stimme eher nicht zu | Weder noch
+Stimme eher zu | Stimme voll und ganz zu",Stimme überhaupt nicht zu,5.903169830112428,0.05903169830112428
+DEU_2021,exklusionistisch neigende Populisten,Block 4: Nativismus,immig_increase_crime_plot,Einwanderung erhöht Kriminalität,"Einwanderung erhöht Kriminalität
+Stimme überhaupt nicht zu | Stimme eher nicht zu | Weder noch
+Stimme eher zu | Stimme voll und ganz zu",Weder noch,26.295945298883378,0.2629594529888338
+DEU_2021,exklusionistisch neigende Populisten,Block 4: Nativismus,speak_language_plot,"Landessprache sprechen, um wirklich dazuzugehören","Landessprache sprechen, um wirklich dazuzugehören
+Überhaupt nicht wichtig | Eher nicht wichtig
+Eher wichtig | Sehr wichtig",Eher nicht wichtig,4.264647774321554,0.04264647774321554
+DEU_2021,exklusionistisch neigende Populisten,Block 4: Nativismus,speak_language_plot,"Landessprache sprechen, um wirklich dazuzugehören","Landessprache sprechen, um wirklich dazuzugehören
+Überhaupt nicht wichtig | Eher nicht wichtig
+Eher wichtig | Sehr wichtig",Eher wichtig,29.492673691858116,0.2949267369185812
+DEU_2021,exklusionistisch neigende Populisten,Block 4: Nativismus,speak_language_plot,"Landessprache sprechen, um wirklich dazuzugehören","Landessprache sprechen, um wirklich dazuzugehören
+Überhaupt nicht wichtig | Eher nicht wichtig
+Eher wichtig | Sehr wichtig",Sehr wichtig,65.99812513124769,0.6599812513124769
+DEU_2021,exklusionistisch neigende Populisten,Block 4: Nativismus,speak_language_plot,"Landessprache sprechen, um wirklich dazuzugehören","Landessprache sprechen, um wirklich dazuzugehören
+Überhaupt nicht wichtig | Eher nicht wichtig
+Eher wichtig | Sehr wichtig",Überhaupt nicht wichtig,0.24455340257262967,0.0024455340257262966
+DEU_2021,pragmatisch geneigte Grauzone,Block 1: Politische Involviertheit und Aufmerksamkeit,internal_efficacy_rev,Interne politische Wirksamkeit,"Interne politische Wirksamkeit
+Stimme überhaupt nicht zu | Stimme eher nicht zu | Weder noch
+Stimme eher zu | Stimme voll und ganz zu",Stimme eher nicht zu,19.676232456386447,0.19676232456386447
+DEU_2021,pragmatisch geneigte Grauzone,Block 1: Politische Involviertheit und Aufmerksamkeit,internal_efficacy_rev,Interne politische Wirksamkeit,"Interne politische Wirksamkeit
+Stimme überhaupt nicht zu | Stimme eher nicht zu | Weder noch
+Stimme eher zu | Stimme voll und ganz zu",Stimme eher zu,25.855121783040808,0.2585512178304081
+DEU_2021,pragmatisch geneigte Grauzone,Block 1: Politische Involviertheit und Aufmerksamkeit,internal_efficacy_rev,Interne politische Wirksamkeit,"Interne politische Wirksamkeit
+Stimme überhaupt nicht zu | Stimme eher nicht zu | Weder noch
+Stimme eher zu | Stimme voll und ganz zu",Stimme voll und ganz zu,7.92746460165578,0.0792746460165578
+DEU_2021,pragmatisch geneigte Grauzone,Block 1: Politische Involviertheit und Aufmerksamkeit,internal_efficacy_rev,Interne politische Wirksamkeit,"Interne politische Wirksamkeit
+Stimme überhaupt nicht zu | Stimme eher nicht zu | Weder noch
+Stimme eher zu | Stimme voll und ganz zu",Stimme überhaupt nicht zu,2.012187029261621,0.02012187029261621
+DEU_2021,pragmatisch geneigte Grauzone,Block 1: Politische Involviertheit und Aufmerksamkeit,internal_efficacy_rev,Interne politische Wirksamkeit,"Interne politische Wirksamkeit
+Stimme überhaupt nicht zu | Stimme eher nicht zu | Weder noch
+Stimme eher zu | Stimme voll und ganz zu",Weder noch,44.52899412965535,0.4452899412965535
+DEU_2021,pragmatisch geneigte Grauzone,Block 1: Politische Involviertheit und Aufmerksamkeit,pol_interest_rev,Politisches Interesse,"Politisches Interesse
+Überhaupt nicht interessiert | Wenig interessiert
+Etwas interessiert | Sehr interessiert",Etwas interessiert,47.86006122842784,0.47860061228427847
+DEU_2021,pragmatisch geneigte Grauzone,Block 1: Politische Involviertheit und Aufmerksamkeit,pol_interest_rev,Politisches Interesse,"Politisches Interesse
+Überhaupt nicht interessiert | Wenig interessiert
+Etwas interessiert | Sehr interessiert",Sehr interessiert,37.2888636233253,0.37288863623325297
+DEU_2021,pragmatisch geneigte Grauzone,Block 1: Politische Involviertheit und Aufmerksamkeit,pol_interest_rev,Politisches Interesse,"Politisches Interesse
+Überhaupt nicht interessiert | Wenig interessiert
+Etwas interessiert | Sehr interessiert",Wenig interessiert,12.91036693595354,0.1291036693595354
+DEU_2021,pragmatisch geneigte Grauzone,Block 1: Politische Involviertheit und Aufmerksamkeit,pol_interest_rev,Politisches Interesse,"Politisches Interesse
+Überhaupt nicht interessiert | Wenig interessiert
+Etwas interessiert | Sehr interessiert",Überhaupt nicht interessiert,1.940708212293319,0.01940708212293319
+DEU_2021,pragmatisch geneigte Grauzone,Block 1: Politische Involviertheit und Aufmerksamkeit,pol_media_follow_rev,Politische Mediennutzung,"Politische Mediennutzung
+Überhaupt nicht | Nicht sehr aufmerksam
+Ziemlich aufmerksam | Sehr aufmerksam",Nicht sehr aufmerksam,23.053926555536705,0.23053926555536708
+DEU_2021,pragmatisch geneigte Grauzone,Block 1: Politische Involviertheit und Aufmerksamkeit,pol_media_follow_rev,Politische Mediennutzung,"Politische Mediennutzung
+Überhaupt nicht | Nicht sehr aufmerksam
+Ziemlich aufmerksam | Sehr aufmerksam",Sehr aufmerksam,18.91332160239371,0.18913321602393712
+DEU_2021,pragmatisch geneigte Grauzone,Block 1: Politische Involviertheit und Aufmerksamkeit,pol_media_follow_rev,Politische Mediennutzung,"Politische Mediennutzung
+Überhaupt nicht | Nicht sehr aufmerksam
+Ziemlich aufmerksam | Sehr aufmerksam",Ziemlich aufmerksam,56.71490481878737,0.5671490481878737
+DEU_2021,pragmatisch geneigte Grauzone,Block 1: Politische Involviertheit und Aufmerksamkeit,pol_media_follow_rev,Politische Mediennutzung,"Politische Mediennutzung
+Überhaupt nicht | Nicht sehr aufmerksam
+Ziemlich aufmerksam | Sehr aufmerksam",Überhaupt nicht,1.3178470232822088,0.013178470232822087
+DEU_2021,pragmatisch geneigte Grauzone,Block 2: Systembezogene Einstellungen,gov_performance_overall_rev,Bewertung der Regierungsleistung,"Bewertung der Regierungsleistung
+Sehr schlechte Arbeit | Schlechte Arbeit
+Gute Arbeit | Sehr gute Arbeit",Gute Arbeit,62.78426617327445,0.6278426617327445
+DEU_2021,pragmatisch geneigte Grauzone,Block 2: Systembezogene Einstellungen,gov_performance_overall_rev,Bewertung der Regierungsleistung,"Bewertung der Regierungsleistung
+Sehr schlechte Arbeit | Schlechte Arbeit
+Gute Arbeit | Sehr gute Arbeit",Schlechte Arbeit,31.80764453677566,0.3180764453677566
+DEU_2021,pragmatisch geneigte Grauzone,Block 2: Systembezogene Einstellungen,gov_performance_overall_rev,Bewertung der Regierungsleistung,"Bewertung der Regierungsleistung
+Sehr schlechte Arbeit | Schlechte Arbeit
+Gute Arbeit | Sehr gute Arbeit",Sehr gute Arbeit,2.2144645978366273,0.02214464597836627
+DEU_2021,pragmatisch geneigte Grauzone,Block 2: Systembezogene Einstellungen,gov_performance_overall_rev,Bewertung der Regierungsleistung,"Bewertung der Regierungsleistung
+Sehr schlechte Arbeit | Schlechte Arbeit
+Gute Arbeit | Sehr gute Arbeit",Sehr schlechte Arbeit,3.193624692113255,0.031936246921132554
+DEU_2021,pragmatisch geneigte Grauzone,Block 2: Systembezogene Einstellungen,satisfaction_democracy_rev,Zufriedenheit mit der Demokratie,"Zufriedenheit mit der Demokratie
+Überhaupt nicht zufrieden | Wenig zufrieden
+Ziemlich zufrieden | Sehr zufrieden",Sehr zufrieden,6.41460310089326,0.0641460310089326
+DEU_2021,pragmatisch geneigte Grauzone,Block 2: Systembezogene Einstellungen,satisfaction_democracy_rev,Zufriedenheit mit der Demokratie,"Zufriedenheit mit der Demokratie
+Überhaupt nicht zufrieden | Wenig zufrieden
+Ziemlich zufrieden | Sehr zufrieden",Wenig zufrieden,27.027652495676406,0.270276524956764
+DEU_2021,pragmatisch geneigte Grauzone,Block 2: Systembezogene Einstellungen,satisfaction_democracy_rev,Zufriedenheit mit der Demokratie,"Zufriedenheit mit der Demokratie
+Überhaupt nicht zufrieden | Wenig zufrieden
+Ziemlich zufrieden | Sehr zufrieden",Ziemlich zufrieden,64.840592482740945,0.6484059248274096
+DEU_2021,pragmatisch geneigte Grauzone,Block 2: Systembezogene Einstellungen,satisfaction_democracy_rev,Zufriedenheit mit der Demokratie,"Zufriedenheit mit der Demokratie
+Überhaupt nicht zufrieden | Wenig zufrieden
+Ziemlich zufrieden | Sehr zufrieden",Überhaupt nicht zufrieden,1.7171519206893928,0.01717151920689393
+DEU_2021,pragmatisch geneigte Grauzone,Block 2: Systembezogene Einstellungen,strong_leader_rules_rev,Starker Führer auch bei Regelbruch,"Starker Führer auch bei Regelbruch
+Stimme überhaupt nicht zu | Stimme eher nicht zu | Weder noch
+Stimme eher zu | Stimme voll und ganz zu",Stimme eher nicht zu,30.0104056768045,0.300104056768045
+DEU_2021,pragmatisch geneigte Grauzone,Block 2: Systembezogene Einstellungen,strong_leader_rules_rev,Starker Führer auch bei Regelbruch,"Starker Führer auch bei Regelbruch
+Stimme überhaupt nicht zu | Stimme eher nicht zu | Weder noch
+Stimme eher zu | Stimme voll und ganz zu",Stimme eher zu,9.544714623149254,0.09544714623149253
+DEU_2021,pragmatisch geneigte Grauzone,Block 2: Systembezogene Einstellungen,strong_leader_rules_rev,Starker Führer auch bei Regelbruch,"Starker Führer auch bei Regelbruch
+Stimme überhaupt nicht zu | Stimme eher nicht zu | Weder noch
+Stimme eher zu | Stimme voll und ganz zu",Stimme voll und ganz zu,1.9268888764225591,0.01926888876422559
+DEU_2021,pragmatisch geneigte Grauzone,Block 2: Systembezogene Einstellungen,strong_leader_rules_rev,Starker Führer auch bei Regelbruch,"Starker Führer auch bei Regelbruch
+Stimme überhaupt nicht zu | Stimme eher nicht zu | Weder noch
+Stimme eher zu | Stimme voll und ganz zu",Stimme überhaupt nicht zu,40.97829767465206,0.40978297674652064
+DEU_2021,pragmatisch geneigte Grauzone,Block 2: Systembezogene Einstellungen,strong_leader_rules_rev,Starker Führer auch bei Regelbruch,"Starker Führer auch bei Regelbruch
+Stimme überhaupt nicht zu | Stimme eher nicht zu | Weder noch
+Stimme eher zu | Stimme voll und ganz zu",Weder noch,17.539693148971622,0.17539693148971622
+DEU_2021,pragmatisch geneigte Grauzone,Block 3: Policy-Einstellungen,economy_state_rev,Einschätzung der wirtschaftlichen Lage,"Einschätzung der wirtschaftlichen Lage
+Viel schlechter geworden | Etwas schlechter geworden | Etwa gleich geblieben
+Etwas besser geworden | Viel besser geworden",Etwa gleich geblieben,32.034055785381405,0.32034055785381405
+DEU_2021,pragmatisch geneigte Grauzone,Block 3: Policy-Einstellungen,economy_state_rev,Einschätzung der wirtschaftlichen Lage,"Einschätzung der wirtschaftlichen Lage
+Viel schlechter geworden | Etwas schlechter geworden | Etwa gleich geblieben
+Etwas besser geworden | Viel besser geworden",Etwas besser geworden,11.086000906382887,0.11086000906382887
+DEU_2021,pragmatisch geneigte Grauzone,Block 3: Policy-Einstellungen,economy_state_rev,Einschätzung der wirtschaftlichen Lage,"Einschätzung der wirtschaftlichen Lage
+Viel schlechter geworden | Etwas schlechter geworden | Etwa gleich geblieben
+Etwas besser geworden | Viel besser geworden",Etwas schlechter geworden,49.104915294488016,0.4910491529448801
+DEU_2021,pragmatisch geneigte Grauzone,Block 3: Policy-Einstellungen,economy_state_rev,Einschätzung der wirtschaftlichen Lage,"Einschätzung der wirtschaftlichen Lage
+Viel schlechter geworden | Etwas schlechter geworden | Etwa gleich geblieben
+Etwas besser geworden | Viel besser geworden",Viel besser geworden,1.105150948422825,0.01105150948422825
+DEU_2021,pragmatisch geneigte Grauzone,Block 3: Policy-Einstellungen,economy_state_rev,Einschätzung der wirtschaftlichen Lage,"Einschätzung der wirtschaftlichen Lage
+Viel schlechter geworden | Etwas schlechter geworden | Etwa gleich geblieben
+Etwas besser geworden | Viel besser geworden",Viel schlechter geworden,6.669877065324871,0.06669877065324871
+DEU_2021,pragmatisch geneigte Grauzone,Block 3: Policy-Einstellungen,gov_decrease_income_diff_rev,Staatliche Verringerung von Einkommensunterschieden,"Staatliche Verringerung von Einkommensunterschieden
+Stimme überhaupt nicht zu | Stimme eher nicht zu | Weder noch
+Stimme eher zu | Stimme voll und ganz zu",Stimme eher nicht zu,9.734201731170565,0.09734201731170565
+DEU_2021,pragmatisch geneigte Grauzone,Block 3: Policy-Einstellungen,gov_decrease_income_diff_rev,Staatliche Verringerung von Einkommensunterschieden,"Staatliche Verringerung von Einkommensunterschieden
+Stimme überhaupt nicht zu | Stimme eher nicht zu | Weder noch
+Stimme eher zu | Stimme voll und ganz zu",Stimme eher zu,38.66414515861898,0.3866414515861898
+DEU_2021,pragmatisch geneigte Grauzone,Block 3: Policy-Einstellungen,gov_decrease_income_diff_rev,Staatliche Verringerung von Einkommensunterschieden,"Staatliche Verringerung von Einkommensunterschieden
+Stimme überhaupt nicht zu | Stimme eher nicht zu | Weder noch
+Stimme eher zu | Stimme voll und ganz zu",Stimme voll und ganz zu,28.859110355255403,0.288591103552554
+DEU_2021,pragmatisch geneigte Grauzone,Block 3: Policy-Einstellungen,gov_decrease_income_diff_rev,Staatliche Verringerung von Einkommensunterschieden,"Staatliche Verringerung von Einkommensunterschieden
+Stimme überhaupt nicht zu | Stimme eher nicht zu | Weder noch
+Stimme eher zu | Stimme voll und ganz zu",Stimme überhaupt nicht zu,3.095376735185934,0.03095376735185934
+DEU_2021,pragmatisch geneigte Grauzone,Block 3: Policy-Einstellungen,gov_decrease_income_diff_rev,Staatliche Verringerung von Einkommensunterschieden,"Staatliche Verringerung von Einkommensunterschieden
+Stimme überhaupt nicht zu | Stimme eher nicht zu | Weder noch
+Stimme eher zu | Stimme voll und ganz zu",Weder noch,19.647166019769127,0.1964716601976913
+DEU_2021,pragmatisch geneigte Grauzone,Block 3: Policy-Einstellungen,immig_good_econ_rev,Einwanderung als gut für die Wirtschaft,"Einwanderung als gut für die Wirtschaft
+Stimme überhaupt nicht zu | Stimme eher nicht zu | Weder noch
+Stimme eher zu | Stimme voll und ganz zu",Stimme eher nicht zu,5.09769436809847,0.050976943680984696
+DEU_2021,pragmatisch geneigte Grauzone,Block 3: Policy-Einstellungen,immig_good_econ_rev,Einwanderung als gut für die Wirtschaft,"Einwanderung als gut für die Wirtschaft
+Stimme überhaupt nicht zu | Stimme eher nicht zu | Weder noch
+Stimme eher zu | Stimme voll und ganz zu",Stimme eher zu,36.90179269423879,0.36901792694238794
+DEU_2021,pragmatisch geneigte Grauzone,Block 3: Policy-Einstellungen,immig_good_econ_rev,Einwanderung als gut für die Wirtschaft,"Einwanderung als gut für die Wirtschaft
+Stimme überhaupt nicht zu | Stimme eher nicht zu | Weder noch
+Stimme eher zu | Stimme voll und ganz zu",Stimme voll und ganz zu,8.660613206778187,0.08660613206778188
+DEU_2021,pragmatisch geneigte Grauzone,Block 3: Policy-Einstellungen,immig_good_econ_rev,Einwanderung als gut für die Wirtschaft,"Einwanderung als gut für die Wirtschaft
+Stimme überhaupt nicht zu | Stimme eher nicht zu | Weder noch
+Stimme eher zu | Stimme voll und ganz zu",Stimme überhaupt nicht zu,1.0514667110463425,0.010514667110463425
+DEU_2021,pragmatisch geneigte Grauzone,Block 3: Policy-Einstellungen,immig_good_econ_rev,Einwanderung als gut für die Wirtschaft,"Einwanderung als gut für die Wirtschaft
+Stimme überhaupt nicht zu | Stimme eher nicht zu | Weder noch
+Stimme eher zu | Stimme voll und ganz zu",Weder noch,48.288433019838216,0.4828843301983822
+DEU_2021,pragmatisch geneigte Grauzone,Block 4: Nativismus,grandparents_born_plot,Großeltern im Land geboren,"Großeltern im Land geboren
+Überhaupt nicht wichtig | Eher nicht wichtig
+Eher wichtig | Sehr wichtig",Eher nicht wichtig,43.624107005310265,0.43624107005310264
+DEU_2021,pragmatisch geneigte Grauzone,Block 4: Nativismus,grandparents_born_plot,Großeltern im Land geboren,"Großeltern im Land geboren
+Überhaupt nicht wichtig | Eher nicht wichtig
+Eher wichtig | Sehr wichtig",Eher wichtig,15.012537041574326,0.15012537041574325
+DEU_2021,pragmatisch geneigte Grauzone,Block 4: Nativismus,grandparents_born_plot,Großeltern im Land geboren,"Großeltern im Land geboren
+Überhaupt nicht wichtig | Eher nicht wichtig
+Eher wichtig | Sehr wichtig",Sehr wichtig,5.408780491051575,0.054087804910515756
+DEU_2021,pragmatisch geneigte Grauzone,Block 4: Nativismus,grandparents_born_plot,Großeltern im Land geboren,"Großeltern im Land geboren
+Überhaupt nicht wichtig | Eher nicht wichtig
+Eher wichtig | Sehr wichtig",Überhaupt nicht wichtig,35.954575462063836,0.35954575462063837
+DEU_2021,pragmatisch geneigte Grauzone,Block 4: Nativismus,immig_increase_crime_plot,Einwanderung erhöht Kriminalität,"Einwanderung erhöht Kriminalität
+Stimme überhaupt nicht zu | Stimme eher nicht zu | Weder noch
+Stimme eher zu | Stimme voll und ganz zu",Stimme eher nicht zu,20.411017679256705,0.20411017679256704
+DEU_2021,pragmatisch geneigte Grauzone,Block 4: Nativismus,immig_increase_crime_plot,Einwanderung erhöht Kriminalität,"Einwanderung erhöht Kriminalität
+Stimme überhaupt nicht zu | Stimme eher nicht zu | Weder noch
+Stimme eher zu | Stimme voll und ganz zu",Stimme eher zu,22.50445931078307,0.2250445931078307
+DEU_2021,pragmatisch geneigte Grauzone,Block 4: Nativismus,immig_increase_crime_plot,Einwanderung erhöht Kriminalität,"Einwanderung erhöht Kriminalität
+Stimme überhaupt nicht zu | Stimme eher nicht zu | Weder noch
+Stimme eher zu | Stimme voll und ganz zu",Stimme voll und ganz zu,9.747289156773043,0.09747289156773044
+DEU_2021,pragmatisch geneigte Grauzone,Block 4: Nativismus,immig_increase_crime_plot,Einwanderung erhöht Kriminalität,"Einwanderung erhöht Kriminalität
+Stimme überhaupt nicht zu | Stimme eher nicht zu | Weder noch
+Stimme eher zu | Stimme voll und ganz zu",Stimme überhaupt nicht zu,10.89323628393987,0.10893236283939871
+DEU_2021,pragmatisch geneigte Grauzone,Block 4: Nativismus,immig_increase_crime_plot,Einwanderung erhöht Kriminalität,"Einwanderung erhöht Kriminalität
+Stimme überhaupt nicht zu | Stimme eher nicht zu | Weder noch
+Stimme eher zu | Stimme voll und ganz zu",Weder noch,36.443997569247315,0.3644399756924731
+DEU_2021,pragmatisch geneigte Grauzone,Block 4: Nativismus,speak_language_plot,"Landessprache sprechen, um wirklich dazuzugehören","Landessprache sprechen, um wirklich dazuzugehören
+Überhaupt nicht wichtig | Eher nicht wichtig
+Eher wichtig | Sehr wichtig",Eher nicht wichtig,3.724119334716341,0.03724119334716341
+DEU_2021,pragmatisch geneigte Grauzone,Block 4: Nativismus,speak_language_plot,"Landessprache sprechen, um wirklich dazuzugehören","Landessprache sprechen, um wirklich dazuzugehören
+Überhaupt nicht wichtig | Eher nicht wichtig
+Eher wichtig | Sehr wichtig",Eher wichtig,33.675373496623116,0.3367537349662312
+DEU_2021,pragmatisch geneigte Grauzone,Block 4: Nativismus,speak_language_plot,"Landessprache sprechen, um wirklich dazuzugehören","Landessprache sprechen, um wirklich dazuzugehören
+Überhaupt nicht wichtig | Eher nicht wichtig
+Eher wichtig | Sehr wichtig",Sehr wichtig,60.52303536642802,0.6052303536642802
+DEU_2021,pragmatisch geneigte Grauzone,Block 4: Nativismus,speak_language_plot,"Landessprache sprechen, um wirklich dazuzugehören","Landessprache sprechen, um wirklich dazuzugehören
+Überhaupt nicht wichtig | Eher nicht wichtig
+Eher wichtig | Sehr wichtig",Überhaupt nicht wichtig,2.07747180223252,0.020774718022325202

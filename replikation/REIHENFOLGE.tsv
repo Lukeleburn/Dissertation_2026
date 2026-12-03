@@ -1,0 +1,59 @@
+id	archiv	neuschaetzung	pfad	aufgabe	baustein
+01.01	ja	ja	skripte/01_Datenbereinigung.R	CSES5 importieren, Parteicodes zuordnen und den Eingabedatensatz der zwölf Wahlstudien erzeugen	daten
+01.02	ja	ja	skripte/01_Datenbereinigung.R	CSES-Variablen für die Analyse vorbereiten	daten
+01.05	ja	ja	skripte/02_Skalentransformation_und_Operationalisierung.R	Die Indizes für alle drei Länder itemweise um die Skalenmitte transformieren	operationalisierung
+01.06	ja	ja	skripte/02_Skalentransformation_und_Operationalisierung.R	Historische EFA-Faktorwerte als vierte Variante des Transformationsvergleichs berechnen	operationalisierung
+01.03	ja	ja	skripte/03_RQ1_Demokratiedimensionen.R	Reliabilität und Faktorenstruktur der Demokratie-Items untersuchen	rq1
+01.04	ja	ja	skripte/03_RQ1_Demokratiedimensionen.R	Deskriptive Item- und Skalenverteilungen erstellen	rq1
+01.07	ja	ja	skripte/03_RQ1_Demokratiedimensionen.R	Rohindizes, z-Werte, skalenmittige Indizes und EFA-Faktorwerte vergleichen	rq1
+01.08	ja	ja	skripte/03_RQ1_Demokratiedimensionen.R	Die empirische Relevanz der Dimensionen und die Robustheit der Operationalisierung prüfen	rq1
+01.09	ja	ja	skripte/03_RQ1_Demokratiedimensionen.R	Alternative Operationalisierungen der populistischen Dimension prüfen	rq1
+01.10	ja	ja	skripte/03_RQ1_Demokratiedimensionen.R	Drei- und Zwei-Faktoren-Modelle für den Anhang vergleichen	rq1
+01.11	ja	ja	skripte/03_RQ1_Demokratiedimensionen.R	Diskriminanz der Faktoren prüfen	rq1
+01.12	ja	ja	skripte/04_RQ2_Demokratieprofile.R	LPA-Modellfamilien und Profilzahlen vergleichen	rq2
+lpa-rekonstruieren	ja	ja	ablauf/lpa_rekonstruieren.R	Die drei archivierten Fits aus den dokumentierten Starts und den lokalen CSES-Daten wiederherstellen und prüfen	rq2
+01.13	–	ja	skripte/04_RQ2_Demokratieprofile.R	Die finalen Ländermodelle aus je 100 Schätzläufen bestimmen und Zuordnungen schreiben	rq2
+lpa-archiv	ja	–	skripte/04_RQ2_Demokratieprofile.R	Gespeicherte LPA-Fits und Zuordnungen für Profilgrafiken, Robustheitsprüfungen und RQ3 bereitstellen.	rq2
+01.14	ja	ja	skripte/04_RQ2_Demokratieprofile.R	Stabilität der finalen Lösungen bei anderen Zufallsstarts und leicht veränderten Daten prüfen	rq2
+01.15	ja	ja	skripte/04_RQ2_Demokratieprofile.R	Konkurrierende deutsche Profillösungen prüfen	rq2
+01.16	ja	ja	skripte/04_RQ2_Demokratieprofile.R	Profilanteile, Profilbeschreibungen und Länderabbildungen erstellen	rq2
+01.17	ja	ja	skripte/04_RQ2_Demokratieprofile.R	Die Profildimensionen länderübergreifend vergleichen	rq2
+kontext-01	ja	ja	skripte/04_RQ2_Demokratieprofile.R	Profilgrafiken und Ländervergleich für Kapitel 8 aus den RQ2-Ergebnistabellen setzen	rq2
+kontext-02	ja	ja	skripte/04_RQ2_Demokratieprofile.R	LPA-Diagnostik und ergänzende Profilgrafiken aus den RQ2-Ergebnistabellen setzen	rq2
+rq3-01	ja	ja	skripte/05_RQ3_Profile_und_externe_Variablen.R	LPA-Zuordnungen über die Befragten-ID mit den operationalisierten Daten verbinden. Erwerbsstatus, Einkommen, Parteien und Polarisierungsmaße vorbereiten.	rq3
+rq3-02	ja	ja	skripte/05_RQ3_Profile_und_externe_Variablen.R	Verfügbarkeit und Verteilungen der Regressionsvariablen dokumentieren.	rq3
+rq3-03-bundles-neu	–	ja	skripte/05_RQ3_Profile_und_externe_Variablen.R	Nur im Neuschätzungsweg die neuen Fits, Fallreihenfolge und Zuordnungen prüfen und zugehörige Messmodell-Bundles erzeugen.	rq3
+lpa-abgleich	–	ja	skripte/05_RQ3_Profile_und_externe_Variablen.R	Neue LPA-Lösungen nach Profil- und ID-Abgleich mit den archivierten Fits und Messparametern vergleichen.	rq3
+rq3-04	ja	–	skripte/05_RQ3_Profile_und_externe_Variablen.R	Deskriptive Einstellungsverteilungen für S7–S10, S13–S16 und S19–S22 erzeugen.	rq3
+rq3-05	ja	–	skripte/05_RQ3_Profile_und_externe_Variablen.R	Parteibewertungen und Einzelgrafiken für die Alluvialübersichten des Online-Anhangs erstellen.	rq3
+rq3-06	ja	–	skripte/05_RQ3_Profile_und_externe_Variablen.R	Zwölf Alluvialdiagramme zu den drei Länderübersichten S12, S18 und S24 zusammensetzen.	rq3
+rq3-07	ja	–	skripte/05_RQ3_Profile_und_externe_Variablen.R	Fünf demografisch gewichtete Strukturmodelle zu Soziodemografie und politischen Einstellungen je Land schätzen.	rq3
+rq3-08	ja	–	skripte/05_RQ3_Profile_und_externe_Variablen.R	Soziodemografie und politische Einstellungen aus den geschätzten Modelltabellen für Kapitel 9 darstellen.	rq3
+grafik-rq3-druck	ja	–	skripte/05_RQ3_Profile_und_externe_Variablen.R	Die drei Vollseitengrafiken zu politischen Einstellungen in Kapitel 9 im Drucklayout erstellen.	rq3
+rq3-09	ja	–	skripte/05_RQ3_Profile_und_externe_Variablen.R	Je Land die vier P2-Parteimodelle für beide Wahlentscheidungen, Parteinähe und beste Repräsentation schätzen.	rq3
+rq3-10	ja	–	skripte/05_RQ3_Profile_und_externe_Variablen.R	Parteigrafiken für Kapitel 9 sowie die sechs Kontrastgrafiken für S25–S30 erzeugen.	rq3
+rq3-11	ja	–	skripte/05_RQ3_Profile_und_externe_Variablen.R	HC1-Kovarianzen, Simulationen und Modelltabellen aus den historischen v2-Parametern für die neun demografisch gewichteten Maß-Land-Kombinationen erstellen.	rq3
+rq3-12	ja	–	skripte/05_RQ3_Profile_und_externe_Variablen.R	AP-Kontrollvarianten S0–S4 schätzen. S1 bildet die Hauptspezifikation, S1–S3 ergeben den Einkommensvergleich im Anhang.	rq3
+rq3-13	ja	–	skripte/05_RQ3_Profile_und_externe_Variablen.R	AP-Hauptmodell S1 in beiden Richtungen je Maß übernehmen und prüfen (07_03). Die drei AP-Hauptgrafiken und drei Einkommensgrafiken (07_04) erzeugen.	rq3
+rq3-14	ja	–	skripte/05_RQ3_Profile_und_externe_Variablen.R	15 modale Vergleichsmodelle zu Soziodemografie und Einstellungen mit den Fallmengen der Hauptanalyse berechnen.	rq3
+rq3-15	ja	–	skripte/05_RQ3_Profile_und_externe_Variablen.R	12 modale Vergleichsmodelle für die vier Parteivariablen berechnen.	rq3
+rq3-16	ja	–	skripte/05_RQ3_Profile_und_externe_Variablen.R	18 modale AP-Vergleichsmodelle berechnen.	rq3
+rq3-17	ja	–	RQ_Arbeitsdateien/RQ3/Robustheit_modale_Zuordnung/vergleich_und_abbildungen.py	500 Kontraste und weitere Schätzwerte aus den drei Vergleichsanalysen zusammenführen sowie die 24 Abbildungen für S31–S54 ausgeben.	rq3
+rq3-abgleich	ja	–	ablauf/rq3_ergebnisse_vergleichen.py	Schätzwerte und Intervallgrenzen mit der archivierten Hauptanalyse und der modalen Robustheitsprüfung vergleichen.	rq3
+kontext-03	ja	–	skripte/06_Kontextanalysen_und_Abbildungen.R	V-Dem-Länderjahre und Variablendokumentation aus dem archivierten Datenstand aufbereiten	kontext
+kontext-04	ja	–	skripte/06_Kontextanalysen_und_Abbildungen.R	Demokratie- und Wirtschaftsindikatoren für Kapitel 4 darstellen, einschließlich der Weltbank-Daten vom Mai 2026	kontext
+kontext-05	ja	–	skripte/06_Kontextanalysen_und_Abbildungen.R	ParlGov-Wahl- und Regierungsdaten mit der CSES-Parteizuordnung verbinden	kontext
+kontext-06	ja	–	skripte/06_Kontextanalysen_und_Abbildungen.R	Wahltabellen für die drei Länder berechnen	kontext
+kontext-07	ja	–	skripte/06_Kontextanalysen_und_Abbildungen.R	Parteidaten des Manifesto Project (2025a) mit den CSES-Parteien verknüpfen	kontext
+kontext-08	ja	–	skripte/06_Kontextanalysen_und_Abbildungen.R	Programmschwerpunkte und Links-Rechts-Indizes der Parteien für Kapitel 4 darstellen	kontext
+kontext-09	ja	–	skripte/06_Kontextanalysen_und_Abbildungen.R	CHES-Trenddaten 1999–2024 mit den CSES-Parteien verknüpfen	kontext
+kontext-10	ja	–	skripte/06_Kontextanalysen_und_Abbildungen.R	Ergänzende CHES-Zeitreihen und Positionsveränderungen berechnen	kontext
+kontext-11	ja	–	skripte/06_Kontextanalysen_und_Abbildungen.R	PopuList, POPPA, Party Facts und ParlGov verbinden, die europäischen Stimmenanteile und die ersten beiden Abbildungen in Kapitel 11 erstellen	kontext
+kontext-12	ja	–	skripte/06_Kontextanalysen_und_Abbildungen.R	Demokratische Regelbindung und Kompromissbereitschaft mit den Parteizuordnungen des vorhergehenden Schritts darstellen	kontext
+grafik-theorie	ja	–	skripte/06_Kontextanalysen_und_Abbildungen.R	Theoriegrafik für Kapitel 3 erzeugen.	kontext
+grafik-druckanhang	ja	–	skripte/06_Kontextanalysen_und_Abbildungen.R	Die sechs analytischen Vektorabbildungen im gedruckten Anhang aus den Ergebnistabellen von RQ1 und RQ2 setzen.	kontext
+grafik-vdem-druck	ja	–	skripte/06_Kontextanalysen_und_Abbildungen.R	Die drei V-Dem-Übersichten von Kapitel 4 im ursprünglichen Druckexport setzen.	kontext
+grafik-kontext	ja	–	ablauf/kontextgrafiken_uebernehmen.py	Druckfertige Kontextgrafiken aus der Parteianalyse an die vier Manuskriptpfade übernehmen.	kontext
+grafik-online	ja	–	ablauf/online_grafiken.R	Die Online-Grafiken zu Profilen, Parteibewertungen und Parteikontrasten im jeweiligen Publikationslayout aus den aktuellen Ergebnistabellen zeichnen.	online
+online-pdf	ja	–	online_anhang/online_pdf_erstellen.py	Aktuellen Online-Anhang S1–S58 aus den Replikationsausgaben erzeugen.	online
+drucktabellen	ja	–	drucktabellen/erstellen.py	Alle 26 Tabellen der Druckfassung als PDF und einzelne CSV-Dateien ausgeben.	druck

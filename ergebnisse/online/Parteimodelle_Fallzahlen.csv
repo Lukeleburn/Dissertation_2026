@@ -1,0 +1,13 @@
+study,outcome_var,outcome_label,weight_mode,specification,n,reference_profile
+AUT_2017,best_party_short_20262301,"Partei, von der man sich am besten repräsentiert fühlt",demographic_weighted,P2,552,exklusionistisch und anti-elitär geneigte Grauzone
+AUT_2017,close_party_short_20262301,Nahe stehende Partei,demographic_weighted,P2,613,exklusionistisch und anti-elitär geneigte Grauzone
+AUT_2017,vote_lh_current_short_20262301,Aktuelle Wahlentscheidung,demographic_weighted,P2,831,exklusionistisch und anti-elitär geneigte Grauzone
+AUT_2017,vote_prev_lh_short_20262301,Vorherige Wahlentscheidung,demographic_weighted,P2,823,exklusionistisch und anti-elitär geneigte Grauzone
+DEU_2021,best_party_short_20262301,"Partei, von der man sich am besten repräsentiert fühlt",demographic_weighted,P2,1138,pragmatisch geneigte Grauzone
+DEU_2021,close_party_short_20262301,Nahe stehende Partei,demographic_weighted,P2,1672,pragmatisch geneigte Grauzone
+DEU_2021,vote_lh_current_short_20262301,Aktuelle Wahlentscheidung,demographic_weighted,P2,1974,pragmatisch geneigte Grauzone
+DEU_2021,vote_prev_lh_short_20262301,Vorherige Wahlentscheidung,demographic_weighted,P2,1924,pragmatisch geneigte Grauzone
+GRC_2019,best_party_short_20262301,"Partei, von der man sich am besten repräsentiert fühlt",demographic_weighted,P2,361,populistisch geneigte Grauzone
+GRC_2019,close_party_short_20262301,Nahe stehende Partei,demographic_weighted,P2,482,populistisch geneigte Grauzone
+GRC_2019,vote_lh_current_short_20262301,Aktuelle Wahlentscheidung,demographic_weighted,P2,753,populistisch geneigte Grauzone
+GRC_2019,vote_prev_lh_short_20262301,Vorherige Wahlentscheidung,demographic_weighted,P2,768,populistisch geneigte Grauzone

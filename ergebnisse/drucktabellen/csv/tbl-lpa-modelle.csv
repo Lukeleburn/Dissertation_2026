@@ -1,0 +1,4 @@
+"Fall","Jahr","Profile","Modell","Varianz-Kovarianz-Struktur"
+"Österreich",2017,4,"EEE","Für jeden Indikator gelten über alle Profile hinweg gleiche Varianzen. Die Kovarianzen werden frei geschätzt, aber ebenfalls profilübergreifend gleichgesetzt."
+"Deutschland",2021,3,"VVI","Die Varianzen werden für jedes Profil frei geschätzt. Die Kovarianzen zwischen den Indikatoren sind auf null fixiert."
+"Griechenland",2019,3,"VVI","Die Varianzen werden für jedes Profil frei geschätzt. Die Kovarianzen zwischen den Indikatoren sind auf null fixiert."

@@ -1,0 +1,21 @@
+# Lokale Arbeitsumgebung
+.DS_Store
+.Rhistory
+.RData
+.Rproj.user/
+__pycache__/
+.venv/
+Rplots.pdf
+/Lauf_*/
+/replikation/.laufmodus
+/replikation/outputs/
+/replikation/figures/
+/replikation/referenz/lpa/*.rds
+
+# Fremddaten lokal beziehen. Nur die dokumentierten Beigaben versionieren.
+/replikation/data/raw/**/*
+!/replikation/data/raw/**/
+!/replikation/data/raw/**/*.R
+!/replikation/data/raw/PopuList/full_lookup.xlsx
+/replikation/data/processed/*
+!/replikation/data/processed/econ_processed.rds

@@ -1,0 +1,46 @@
+```{r}
+#| label: tbl-gesamtbewertung-hypothesen
+#| tbl-cap: "Gesamtübersicht der Hypothesenbewertungen"
+#| tbl-colwidths: [26, 7, 67]
+#| echo: false
+#| results: asis
+
+hypothesen_bewertung <- tibble::tribble(
+  ~`These bzw. Hypothese`, ~Urteil, ~Begründung,
+  "**Differenzierungsthese**",
+  "**−**",
+  "**Abgelehnt.** Die Perspektiven sind empirisch bedeutsam, die starke Erwartung ihrer vollständigen fallübergreifenden Differenzierbarkeit wird durch den österreichischen Befund jedoch widerlegt. Für Österreich wird angenommen, dass sich der Populismus in einem Exklusionismus aufgelöst hat.",
+  "[[H1.1](#ch10_text_h11)]{#ch10_bilanz_h11}: Unterscheidbarkeit der drei Perspektiven",
+  "−",
+  "Die drei vollständigen Perspektiven lassen sich in Deutschland und Griechenland, nicht aber in Österreich nachweisen. Dort treten neben der exklusionistischen Dimension nur eine anti-elitäre und eine minimal-pragmatische Form hervor.",
+  "[[H1.2](#ch10_text_h12)]{#ch10_bilanz_h12}: Substanzielle empirische Bedeutung",
+  "+",
+  "Die identifizierten Perspektiven bilden in allen Fällen verbreitete Orientierungen oder gesellschaftlich relevante Einstellungskonflikte und keine statistischen Randphänomene ab.",
+  "**Nuancierungsthese**",
+  "**(+)**",
+  "**Mit Einschränkungen bestätigt.** Die erwarteten Perspektiven prägen die fallspezifischen Profilstrukturen, allerdings eher als profilübergreifende positive Bezugspunkte und nicht durchgängig als jeweils stärkste Differenzierungsdimensionen.",
+  "[[H2.1](#ch10_text_h21)]{#ch10_bilanz_h21}: Exklusionistische Profile in Österreich",
+  "(+)",
+  "Die exklusionistische Perspektive tritt in Österreich stärker hervor als in den Vergleichsfällen, ist innerhalb Österreichs aber weder die stärkste Differenzierungs- noch die stärkste Aktivierungsdimension.",
+  "[[H2.2](#ch10_text_h22)]{#ch10_bilanz_h22}: Populistische Profile in Griechenland",
+  "(+)",
+  "Die populistische Perspektive ist in Griechenland besonders breit positiv verankert. Sie erzeugt jedoch keine ausgeprägte populistisch–anti-populistische Spaltung und trennt die Profile nicht am stärksten.",
+  "[[H2.3](#ch10_text_h23)]{#ch10_bilanz_h23}: Pragmatische Profile in Deutschland",
+  "−",
+  "Die pragmatische Perspektive bildet in Deutschland einen breiten positiven Bezugspunkt, tritt im Fallvergleich aber weder hinsichtlich ihrer positiven Verankerung noch ihrer Differenzierungswirkung am stärksten hervor.",
+  "[[H2.4](#ch10_text_h24)]{#ch10_bilanz_h24}: Grauzonen in allen Fällen",
+  "+",
+  "In allen drei Fällen wird eine relevante Grauzone identifiziert. In Deutschland und Griechenland dominiert sie die Profilstruktur; ihre fallspezifischen Neigungen entsprechen jeweils dem politischen Kontext.",
+  "**(Un-) Ähnlichkeitsthese**",
+  "**±**",
+  "**Geteiltes Urteil.** Die länderinterne Unähnlichkeitsannahme wird weitgehend bestätigt. Länderübergreifend besteht dagegen nur ein begrenzter sozioökonomischer Ähnlichkeitskern; die politischen Implikationen bleiben kontextabhängig.",
+  "[[H3.1](#ch10_text_h31)]{#ch10_bilanz_h31}: Länderinterne Unähnlichkeit der Profile",
+  "+",
+  "Die Profile unterscheiden sich innerhalb aller Fälle systematisch in ihren sozialen Grundlagen und politischen Merkmalen; einzelne Gemeinsamkeiten zwischen Grauzonen und konturierteren Profilen bleiben.",
+  "[[H3.2](#ch10_text_h32)]{#ch10_bilanz_h32}: Länderübergreifende Ähnlichkeit der Profile",
+  "(−)",
+  "Ähnliche Profile teilen teilweise sozioökonomische Grundlagen, unterscheiden sich länderübergreifend aber deutlich in politischen Einstellungen, Parteibindungen, Wahlverhalten und affektiver Polarisierung."
+)
+
+druck_kable(hypothesen_bewertung, format = "pipe", align = c("l", "c", "l"))
+```

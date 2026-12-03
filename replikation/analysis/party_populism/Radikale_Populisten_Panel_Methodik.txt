@@ -1,0 +1,46 @@
+ERGÄNZUNG: POSITIONSWANDEL POPULISTISCHER UND RADIKALER PARTEIEN, 2018–2023
+
+Aktualisierung der Klassifikation: Abweichend von der unten erläuterten reinen
+PopuList-Regel wird SYRIZA auf Wunsch des Autors durchgehend populistisch-radikal
+links zugeordnet. Die zentrale Regel und ihre Auswirkungen sind in
+SYRIZA_Projektzuordnung.txt dokumentiert; die Messwerte bleiben unverändert.
+
+Das Hauptskript 01_party_populism_zeitgeist.R lädt _radical_populist_panel.R und erstellt drei Einzelplots (Nativismus, Einwanderungsskepsis, Law-and-Order) sowie einen Zweierplot mit Nativismus und Einwanderungsskepsis. Die QMD-Dateien bleiben unverändert.
+
+Ausgangspunkt sind die 2018 als populistisch klassifizierten Parteien sowie nichtpopulistische Parteien der radikal linken oder radikal rechten POPPA-Parteifamilie. Die Populismusklassifikation stammt aus der vorhandenen Verknüpfung mit der PopuList. Die Zuordnung bleibt auf dem Stand von 2018; spätere Gruppenwechsel verändern die Zusammensetzung nicht.
+
+Innerhalb der populistischen Parteien gilt ausschließlich die vorhandene PopuList-Dreiteilung: populistisch-radikal links, populistisch-radikal rechts und nur populistisch. Maßgeblich ist die Klassifikation zum Ausgangsjahr 2018, einschließlich der zeitlichen Gültigkeit der Klassifikationen und der bestehenden Kernkodierung ohne Grenzfälle. Die POPPA-Links-rechts-Position lroverall spielt für diese Zuordnung keine Rolle. „Nur populistisch“ bedeutet nicht politisch zentristisch, sondern populistisch ohne gleichzeitige radikal linke oder radikal rechte PopuList-Klassifikation. Bei nichtpopulistischen radikalen Parteien bleibt die vorhandene radikal linke bzw. radikal rechte POPPA-Parteifamilie von 2018 maßgeblich.
+
+Für jedes Merkmal werden nur identische Parteien mit gültigen Werten 2018 und 2023 verglichen. Das Matching verwendet Land und POPPA-Partei-ID, nicht den Namen. Neue Parteien von 2023 werden nicht ergänzt; fehlende Werte werden nicht imputiert. Deshalb können die Fallzahlen zwischen den Merkmalen variieren. Beschriftet werden alle in der jeweiligen Teilmenge verfügbaren Parteien aus Österreich, Deutschland und Griechenland.
+
+Die x-Achse zeigt 2018, die y-Achse 2023. Auf der Diagonale ist der Merkmalswert unverändert; oberhalb hat er zugenommen, unterhalb abgenommen. Einwanderungsskepsis ist als 10 minus immigration kodiert. Bei allen drei Merkmalen bedeutet eine Zunahme damit mehr Nativismus, mehr Einwanderungsskepsis bzw. stärkeren Vorrang von Law-and-Order gegenüber Bürgerrechten. Die Diagramme und die darin ausgewiesenen Anteile sind ungewichtet. Sie zeigen Positionswandel unter den beobachteten Parteien, nicht deren verändertes elektorales Gewicht und keine kausalen Effekte.
+
+Die Quellenzeile lautet: „Parteiklassifikation nach Rooduijn u. a. 2026 & Zaslove, Meijers, und Huber 2024.“ Die Information zur ungewichteten Berechnung und konstanten Zuordnung von 2018 bleibt im Untertitel erhalten. Die PopuList-Dreiteilung ersetzt auch in den bereits erstellten populistisch/radikalen Panelplots die frühere Unterteilung anhand von lroverall.
+
+Exporte: data/24_radical_populist_paired_changes.csv enthält die einzelnen Veränderungen. tables/47_radical_populist_unweighted_changes.csv enthält Kennwerte je Gruppe und Merkmal; 48_radical_populist_change_shares.csv die Veränderungsanteile; 49_radical_populist_panel_eligibility.csv dokumentiert verfügbare und fehlende Wertepaarungen.
+
+GEMEINSAME ABBILDUNGEN MIT DEN MAINSTREAM-FAMILIEN
+
+_all_party_family_panel.R vereinigt diese fünf Gruppen mit den fünf bisherigen Mainstream-Familien (sozialdemokratisch, liberal, grün, christlich-konservativ und andere). Die Rohwerte und Labels der beiden Teilanalysen werden übernommen; keine Partei wird doppelt gezählt. Die Grundgesamtheit sind sämtliche in beiden Wellen beobachteten Parteien mit gültigen Wertepaaren des jeweiligen Merkmals. Die Anteile oberhalb und unterhalb der Diagonale beziehen sich hier auf dieses gesamte Panel, nicht nur auf eine Teilgruppe. Kreise kennzeichnen Mainstream-Parteien, Rauten populistische Parteien und Quadrate nichtpopulistische radikale Parteien; Farben unterscheiden die zehn Gruppen.
+
+Die drei Einzelplots beginnen mit 23_poppa_all_party_families_position_changes_; der Zweierplot heißt 23b_poppa_all_party_families_nativism_immigration_scepticism.png. data/25_all_party_families_paired_changes.csv enthält die zugrunde liegenden Veränderungen; tables/50_all_party_families_unweighted_changes.csv und 51_all_party_families_change_shares.csv dokumentieren Gruppenkennwerte und Gesamtanteile.
+
+MITTELWERTVERSCHIEBUNGEN
+
+52_all_party_families_mean_shifts.csv enthält für jede der zehn Gruppen und jedes der drei Merkmale eine Zeile: Zahl der Parteien und Länder, Mittelwert 2018, Mittelwert 2023 und die Differenz 2023 minus 2018. Beide Mittelwerte beziehen sich innerhalb einer Zeile auf dieselben Parteien. Jede Partei zählt gleich. Die Differenz entspricht daher dem Mittel der individuellen Positionsveränderungen. Positive Differenzen bedeuten mehr Nativismus, Einwanderungsskepsis bzw. Law-and-Order-Orientierung; die Einheit sind Skalenpunkte auf der 0–10-Skala, nicht Prozentpunkte. Es handelt sich um deskriptive Veränderungen ohne Signifikanztests.
+
+ZUSATZVERSION MIT PUNKTGRÖSSEN NACH STIMMENANTEIL
+
+Die Abbildungen 24_ bzw. 24b_ zeigen nur Parteien mit zwei verwendbaren Referenzergebnissen und einem durchschnittlichen Stimmenanteil von mindestens 5 %. Die drei Größenklassen sind 5 bis unter 10 %, 10 bis unter 20 % und mindestens 20 %. Alle Symbole sind Kreise; ausschließlich ihre Farben unterscheiden die Parteigruppen. Die vollständigen Abbildungen 23_ bzw. 23b_ bleiben ohne diese Auswahl erhalten.
+
+Grundlage ist je Partei das arithmetische Mittel der beiden letzten nationalen Parlamentswahlergebnisse vor Beginn der POPPA-Erhebungen. Die Referenzgrenzen des bestehenden Skripts sind 1. April 2018 und 25. Januar 2023. Es handelt sich nicht um einen Durchschnitt sämtlicher Wahlen zwischen 2018 und 2023 oder um eine Gewichtung nach Zeitdauer. Die beiden Anteile werden vor der Klassenzuordnung gemittelt und nicht gerundet. Auch ein tatsächlich berichtetes Nullergebnis kann in diesen Durchschnitt eingehen.
+
+ParlGov liefert die Wahlergebnisse. Zusätzlich zur bisherigen Ergebnistabelle wird die Originaltabelle election_result derselben stabilen Datenversion 2024 verwendet (https://doi.org/10.7910/DVN/2VZ5ZC). Sie enthält auch Bündnismitglieder ohne separate Stimmenanteile. Eindeutige bestehende ParlGov-IDs werden für dieselbe POPPA-Partei zwischen den Wellen weiterverwendet, sofern die ID in der jeweiligen Referenzwahl vorkommt. Vollständige Namensvarianten werden exakt und länderspezifisch abgeglichen; unscharfes Matching findet nicht statt. Nicht auflösbare Identitätskonflikte, mehrdeutige Zuordnungen und mehrfach verwendete Wahlergebnisse werden ausgeschlossen. Die Erweiterung betrifft ausschließlich die Punktgrößen, nicht die zuvor berechneten Schätzgewichte anderer Analysen.
+
+Bei Wahlbündnissen ist besondere Vorsicht erforderlich: ParlGov berichtet gemeinsame Listenstimmen teilweise unter der führenden Partei. Solche direkt berichteten Werte bleiben verwendbar, werden aber im Export unter vote_basis ausdrücklich als gemeinsame Listenanteile gekennzeichnet. Sie dürfen nicht als exakt isolierte Unterstützung der einzelnen Partei interpretiert werden. Fehlende Einzelanteile weiterer Bündnismitglieder werden nicht durch Kopieren des gemeinsamen Listenanteils ersetzt. Sind nicht beide Referenzergebnisse verwendbar, wird kein Mittelwert aus nur einem Ergebnis gebildet und die Partei erscheint nicht im Zusatzplot.
+
+53_all_party_families_reference_vote_sizes.csv dokumentiert die beiden Referenzwahlen, Stimmenanteile, ParlGov-IDs und Parteinamen, Matchingmethode und -status, Listenbezug, Mittelwerte, Größenklassen sowie die Aufnahme in den Zusatzplot. Aktuell liegen für 167 der 202 Parteien des merkmalsübergreifenden Panels zwei verwendbare Ergebnisse vor; 35 bleiben ohne ausreichende Zuordnung. Von den 167 Parteien liegen 34 unter der 5-%-Grenze, sodass insgesamt 133 die Auswahl erfüllen. Wegen fehlender Positionswerte werden für Nativismus 132, Einwanderungsskepsis 133 und Law-and-Order 128 Parteien gezeigt.
+
+Die Punktgröße ist ausschließlich eine grafische Zusatzinformation: Die im Plot ausgewiesenen Fallzahlen und Veränderungsanteile werden ungewichtet über die tatsächlich gezeigte Auswahl neu berechnet. Die Mittelwertdifferenzen in Tabelle 52 bleiben dagegen auf das vollständige Panel bezogen, damit sich die Grundanalyse nicht durch die grafische Auswahl verändert. Auch beschriftete Fallparteien erhalten genau die Punktgröße ihrer Klasse. Die Größen sind kategorial, nicht proportional zum exakten Stimmenanteil.
+
+In den Legenden aller Familienplots lauten die Kurzlabels nun „Christlich/konservativ“, „Populistisch“, „Radikal links“ und „Radikal rechts“. „Populistisch“ verkürzt ausschließlich die bisherige Kategorie „Nur populistisch“; populistisch-radikal linke und populistisch-radikal rechte Parteien bleiben separat ausgewiesen. Die zugrunde liegende Klassifikation und die Gruppenschlüssel der CSVs ändern sich dadurch nicht.

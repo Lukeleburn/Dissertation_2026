@@ -1,0 +1,739 @@
+```{r}
+#| label: setup
+#| include: false
+
+library(tidyverse)
+library(knitr)
+library(kableExtra)
+library(here)
+
+options(
+  knitr.kable.NA = "",
+  dplyr.summarise.inform = FALSE
+)
+
+# Verzeichnis mit den erzeugten LPA-Tabellen
+lpa_table_dir <- here(
+  "outputs",
+  "tables",
+  "tidylpa_scaled_midpoint",
+  "plots"
+)
+
+# Verzeichnis mit den fallvergleichenden Dimensionsmetriken
+lpa_comparison_table_dir <- here(
+  "outputs",
+  "tables",
+  "tidylpa_scaled_midpoint",
+  "cross_case_hypotheses"
+)
+
+# Ausgabeformat für HTML beziehungsweise PDF
+table_format <- function() {
+  if (knitr::is_latex_output()) {
+    "latex"
+  } else {
+    "html"
+  }
+}
+
+# Zahlen mit deutschem Dezimaltrennzeichen formatieren
+format_de <- function(
+  x,
+  digits = 2
+) {
+  formatC(
+    x,
+    format = "f",
+    digits = digits,
+    decimal.mark = ",",
+    big.mark = "."
+  )
+}
+
+# Prüfen, ob eine benötigte Datei existiert
+check_lpa_file <- function(file) {
+  if (!file.exists(file)) {
+    stop(
+      paste0(
+        "Die folgende Datei wurde nicht gefunden:\n",
+        file
+      ),
+      call. = FALSE
+    )
+  }
+
+  invisible(file)
+}
+
+# Summary-Datei eines Falls laden
+load_lpa_summary <- function(
+  study,
+  weighted = FALSE
+) {
+  weight_suffix <- if (weighted) {
+    "weighted_demographic"
+  } else {
+    "unweighted"
+  }
+
+  file <- file.path(
+    lpa_table_dir,
+    paste0(
+      "lpa_summary_",
+      study,
+      "_",
+      weight_suffix,
+      ".csv"
+    )
+  )
+
+  check_lpa_file(file)
+
+  readr::read_csv(
+    file,
+    show_col_types = FALSE
+  )
+}
+
+# Posterior-Diagnostik eines Falls laden
+load_lpa_posterior <- function(study) {
+  file <- file.path(
+    lpa_table_dir,
+    paste0(
+      "lpa_posterior_diagnostics_",
+      study,
+      ".csv"
+    )
+  )
+
+  check_lpa_file(file)
+
+  readr::read_csv(
+    file,
+    show_col_types = FALSE
+  )
+}
+
+# Fallvergleichende Dimensionsmetriken laden
+load_lpa_dimension_metrics <- function() {
+  file <- file.path(
+    lpa_comparison_table_dir,
+    "lpa_dimension_metrics_main.csv"
+  )
+
+  check_lpa_file(file)
+
+  readr::read_csv(
+    file,
+    show_col_types = FALSE
+  )
+}
+
+# Gemeinsames Tabellenlayout
+style_lpa_table <- function(
+  table,
+  first_column_width = "6cm",
+  font_size = 8
+) {
+  out <- table |>
+    kableExtra::kable_styling(
+      latex_options = if (knitr::is_latex_output()) "HOLD_position" else NULL,
+      font_size = font_size,
+      full_width = FALSE,
+      position = "center"
+    )
+
+  if (!is.null(first_column_width)) {
+    out <- out |>
+      kableExtra::column_spec(
+        1,
+        width = first_column_width
+      )
+  }
+
+  out
+}
+
+# Word benoetigt echte Office-Tabellen statt der HTML-Ausgabe von kableExtra.
+# Diese Zweige veraendern nur die Darstellung, nicht Daten oder Berechnungen.
+is_word_output <- function() {
+  identical(knitr::pandoc_to(), "docx")
+}
+
+word_lpa_table <- function(
+    table_data,
+    widths,
+    note = NULL,
+    font_size = 8,
+    left_columns = 1
+) {
+  stopifnot(length(widths) == ncol(table_data))
+
+  out <- flextable::flextable(table_data) |>
+    flextable::theme_booktabs() |>
+    flextable::font(fontname = "Garamond", part = "all") |>
+    flextable::fontsize(size = font_size, part = "body") |>
+    flextable::fontsize(size = font_size, part = "header") |>
+    flextable::bold(part = "header", bold = TRUE) |>
+    flextable::align(align = "right", part = "body") |>
+    flextable::align(j = left_columns, align = "left", part = "body") |>
+    flextable::align(align = "center", part = "header") |>
+    flextable::valign(valign = "center", part = "all") |>
+    flextable::padding(
+      padding.top = 3,
+      padding.bottom = 3,
+      padding.left = 3,
+      padding.right = 3,
+      part = "all"
+    ) |>
+    flextable::width(j = seq_along(widths), width = widths) |>
+    flextable::set_table_properties(layout = "fixed", width = 1)
+
+  if (!is.null(note)) {
+    out <- out |>
+      flextable::add_footer_lines(values = paste0("Hinweis: ", note)) |>
+      flextable::font(fontname = "Garamond", part = "footer") |>
+      flextable::fontsize(size = 7, part = "footer") |>
+      flextable::align(align = "left", part = "footer")
+  }
+
+  out
+}
+
+word_lpa_output <- function(table) {
+  # Quarto bringt Pandoc selbst mit, meldet dessen Pfad beim direkten CLI-Aufruf
+  # aber nicht immer an rmarkdown. Die von flextable erzeugte native
+  # WordprocessingML-Ausgabe wird deshalb unmittelbar an Pandoc uebergeben.
+  knitr::asis_output(
+    flextable:::knit_to_wml(
+      table,
+      bookdown = FALSE,
+      quarto = TRUE
+    )
+  )
+}
+
+# Tabelle mit Profilgrößen, Mittelwerten und Standardabweichungen
+lpa_profile_table <- function(
+  study,
+  weighted = FALSE
+) {
+  dat <- load_lpa_summary(
+    study = study,
+    weighted = weighted
+  )
+
+  n_label <- if (weighted) {
+    "Ungewichtetes N"
+  } else {
+    "N"
+  }
+
+  pct_label <- if (weighted) {
+    "Gewichteter Anteil (%)"
+  } else {
+    "Anteil (%)"
+  }
+
+  table_data <- dat |>
+    arrange(lpa_class) |>
+    transmute(
+      Profil = stringr::str_replace(class_label, "exklusionistisch neigende Populisten", "exklusionistisch geneigte Populisten"),
+      !!n_label := n,
+      !!pct_label := format_de(pct, 1),
+      Populismus = paste0(
+        format_de(POP_mean, 2),
+        " (",
+        format_de(POP_sd, 2),
+        ")"
+      ),
+      Pragmatismus = paste0(
+        format_de(PRG_mean, 2),
+        " (",
+        format_de(PRG_sd, 2),
+        ")"
+      ),
+      Exklusionismus = paste0(
+        format_de(EXCL_mean, 2),
+        " (",
+        format_de(EXCL_sd, 2),
+        ")"
+      )
+    )
+
+  table_note <- paste0(
+    "Dargestellt sind die Profilmittelwerte. ",
+    "Standardabweichungen stehen in Klammern. ",
+    if (weighted) {
+      paste0(
+        "Die Fallzahlen beruhen auf der harten, ",
+        "ungewichteten Klassenzuordnung; Anteile, ",
+        "Mittelwerte und Standardabweichungen sind ",
+        "demografisch gewichtet."
+      )
+    } else {
+      "Die Ergebnisse sind ungewichtet."
+    }
+  )
+
+  if (is_word_output()) {
+    return(
+      word_lpa_output(
+        word_lpa_table(
+          table_data,
+          widths = c(2.00, 0.55, 0.80, 0.92, 0.92, 0.91),
+          note = table_note,
+          font_size = 8,
+          left_columns = 1
+        )
+      )
+    )
+  }
+
+  druck_kable(
+    table_data,
+    format = table_format(),
+    booktabs = knitr::is_latex_output(),
+    align = c(
+      "l",
+      "r",
+      "r",
+      "r",
+      "r",
+      "r"
+    ),
+    escape = TRUE
+  ) |>
+    style_lpa_table(
+      first_column_width = "5.2cm",
+      font_size = 8
+    ) |>
+    kableExtra::column_spec(2, width = "0.9cm") |>
+    kableExtra::column_spec(3, width = "1.5cm") |>
+    kableExtra::column_spec(4:6, width = "2.2cm") |>
+    kableExtra::footnote(
+      general = table_note,
+      general_title = "Hinweis: ",
+      footnote_as_chunk = TRUE,
+      threeparttable = knitr::is_latex_output(),
+      fixed_small_size = TRUE
+    )
+}
+
+# Tabelle mit Posteriorwahrscheinlichkeiten
+lpa_posterior_table <- function(study) {
+  summary_dat <- load_lpa_summary(
+    study = study,
+    weighted = FALSE
+  )
+
+  posterior_dat <- load_lpa_posterior(
+    study = study
+  )
+
+  entropy_value <- summary_dat |>
+    distinct(entropy) |>
+    pull(entropy)
+
+  if (length(entropy_value) != 1) {
+    stop(
+      paste0(
+        "Für ",
+        study,
+        " konnte keine eindeutige Entropie ermittelt werden."
+      ),
+      call. = FALSE
+    )
+  }
+
+  table_data <- posterior_dat |>
+    arrange(lpa_class) |>
+    transmute(
+      Profil = stringr::str_replace(class_label, "exklusionistisch neigende Populisten", "exklusionistisch geneigte Populisten"),
+      `N` = n,
+      `Mittelwert` =
+        format_de(avg_posterior, 3),
+      `Median` =
+        format_de(median_posterior, 3),
+      `≥ 0,70 (%)` =
+        format_de(pct_posterior_ge_070, 1),
+      `≥ 0,80 (%)` =
+        format_de(pct_posterior_ge_080, 1)
+    )
+
+  table_note <- paste0(
+    "Die Entropie der Gesamtlösung beträgt ",
+    format_de(entropy_value, 3),
+    ". Die profilspezifischen Werte beziehen sich auf ",
+    "die maximale Posteriorwahrscheinlichkeit der ",
+    "jeweils zugeordneten Personen."
+  )
+
+  if (is_word_output()) {
+    return(
+      word_lpa_output(
+        word_lpa_table(
+          table_data,
+          widths = c(2.15, 0.45, 0.90, 0.75, 0.90, 0.90),
+          note = table_note,
+          font_size = 8,
+          left_columns = 1
+        )
+      )
+    )
+  }
+
+  druck_kable(
+    table_data,
+    format = table_format(),
+    booktabs = knitr::is_latex_output(),
+    align = c(
+      "l",
+      "r",
+      "r",
+      "r",
+      "r",
+      "r"
+    ),
+    escape = TRUE
+  ) |>
+    style_lpa_table(
+      first_column_width = "5.6cm",
+      font_size = 8
+    ) |>
+    kableExtra::column_spec(2, width = "0.8cm") |>
+    kableExtra::column_spec(3, width = "1.6cm") |>
+    kableExtra::column_spec(4, width = "1.3cm") |>
+    kableExtra::column_spec(5:6, width = "1.5cm") |>
+    kableExtra::footnote(
+      general = table_note,
+      general_title = "Hinweis: ",
+      footnote_as_chunk = TRUE,
+      threeparttable = knitr::is_latex_output(),
+      fixed_small_size = TRUE
+    )
+}
+
+# Kleine Tabelle mit globalen Modellkennwerten
+lpa_fit_table <- function(study) {
+  dat <- load_lpa_summary(
+    study = study,
+    weighted = FALSE
+  )
+
+  table_data <- dat |>
+    distinct(
+      study_label,
+      entropy,
+      AIC,
+      BIC,
+      SABIC
+    ) |>
+    transmute(
+      Fall = study_label,
+      Entropie = format_de(entropy, 3),
+      AIC = format_de(AIC, 1),
+      BIC = format_de(BIC, 1),
+      SABIC = format_de(SABIC, 1)
+    )
+
+  if (is_word_output()) {
+    return(
+      word_lpa_output(
+        word_lpa_table(
+          table_data,
+          widths = c(2.10, 0.90, 1.00, 1.00, 1.00),
+          font_size = 8,
+          left_columns = 1
+        )
+      )
+    )
+  }
+
+  druck_kable(
+    table_data,
+    format = table_format(),
+    booktabs = knitr::is_latex_output(),
+    align = c(
+      "l",
+      "r",
+      "r",
+      "r",
+      "r"
+    ),
+    escape = TRUE
+  ) |>
+    style_lpa_table(
+      first_column_width = "4.0cm",
+      font_size = 8
+    )
+}
+
+# Tabelle der finalen Modellspezifikationen
+lpa_model_specification_table <- function() {
+  table_data <- tibble::tribble(
+    ~Fall, ~Jahr, ~Profile, ~Modell, ~`Varianz-Kovarianz-Struktur`,
+    "Österreich", 2017, 4, "EEE",
+    paste(
+      "Für jeden Indikator gelten über alle Profile hinweg gleiche Varianzen.",
+      "Die Kovarianzen werden frei geschätzt, aber ebenfalls profilübergreifend gleichgesetzt."
+    ),
+    "Deutschland", 2021, 3, "VVI",
+    paste(
+      "Die Varianzen werden für jedes Profil frei geschätzt.",
+      "Die Kovarianzen zwischen den Indikatoren sind auf null fixiert."
+    ),
+    "Griechenland", 2019, 3, "VVI",
+    paste(
+      "Die Varianzen werden für jedes Profil frei geschätzt.",
+      "Die Kovarianzen zwischen den Indikatoren sind auf null fixiert."
+    )
+  )
+
+  table_note <- paste(
+    "EEE bezeichnet eine über die Profile identische vollständige Varianz-Kovarianz-Matrix",
+    "(equal volume, equal shape, equal orientation). VVI bezeichnet profilspezifische",
+    "diagonale Varianz-Kovarianz-Matrizen mit auf null fixierten Kovarianzen",
+    "(variable volume, variable shape, identity orientation)."
+  )
+
+  if (is_word_output()) {
+    return(
+      word_lpa_output(
+        word_lpa_table(
+          table_data,
+          widths = c(1.00, 0.55, 0.55, 0.60, 3.35),
+          note = table_note,
+          font_size = 8,
+          left_columns = c(1, 5)
+        )
+      )
+    )
+  }
+
+  druck_kable(
+    table_data,
+    format = table_format(),
+    booktabs = knitr::is_latex_output(),
+    align = c("l", "r", "r", "c", "l"),
+    escape = TRUE,
+    linesep = ""
+  ) |>
+    style_lpa_table(
+      first_column_width = "2.4cm",
+      font_size = 8
+    ) |>
+    kableExtra::column_spec(2, width = "1.1cm") |>
+    kableExtra::column_spec(3, width = "1.2cm") |>
+    kableExtra::column_spec(4, width = "1.2cm") |>
+    kableExtra::column_spec(5, width = "7.45cm") |>
+    kableExtra::footnote(
+      general = table_note,
+      general_title = "Hinweis: ",
+      footnote_as_chunk = TRUE,
+      threeparttable = knitr::is_latex_output(),
+      fixed_small_size = TRUE
+    )
+}
+
+# Gemeinsame Tabelle der fallvergleichenden Dimensionsmetriken
+lpa_dimension_metrics_table <- function() {
+  dat <- load_lpa_dimension_metrics()
+
+  metrics <- dat |>
+    group_by(Fall) |>
+    mutate(
+      max_profildifferenz =
+        row_number() == which.max(`Gewichtete mittlere Paardistanz`),
+      max_positive_intensitaet =
+        row_number() == which.max(Zustimmungsintensität),
+      max_negative_intensitaet =
+        row_number() == which.max(Ablehnungsintensität),
+      max_profilaktivierung =
+        row_number() == which.max(Aktivierungswert)
+    ) |>
+    ungroup()
+
+  table_note <- paste0(
+    "Fett gesetzte Werte markieren innerhalb jedes Falls für jeden ",
+    "Kennwert die jeweils stärkste der drei Dimensionen. Die gewichtete ",
+    "Profildifferenz erfasst, wie stark sich ",
+    "die Profile auf einer Dimension im Durchschnitt ",
+    "voneinander unterscheiden, wobei größere Profile stärker ",
+    "berücksichtigt werden als kleine Randprofile. Die ",
+    "positive und die negative Profilintensität fassen jeweils ",
+    "zusammen, wie stark die Profilmittelwerte in die entsprechende ",
+    "Richtung weisen. Die Profilaktivierung misst die absolute ",
+    "Ausprägung der Profilmittelwerte unabhängig von ihrer ",
+    "Richtung. Alle Berechnungen basieren auf den ungewichteten ",
+    "Profilanteilen und Profilmittelwerten."
+  )
+
+  if (is_word_output()) {
+    table_data <- metrics |>
+      transmute(
+        Fall,
+        Dimension,
+        Profildifferenz = format_de(`Gewichtete mittlere Paardistanz`, 2),
+        `Positive Profilintensität` = format_de(Zustimmungsintensität, 2),
+        `Negative Profilintensität` = format_de(Ablehnungsintensität, 2),
+        Profilaktivierung = format_de(Aktivierungswert, 2)
+      )
+
+    out <- word_lpa_table(
+      table_data,
+      widths = c(0.95, 1.05, 1.02, 1.02, 1.02, 1.02),
+      note = table_note,
+      font_size = 7.5,
+      left_columns = 2
+    ) |>
+      flextable::merge_v(j = 1) |>
+      flextable::align(j = 1, align = "center", part = "body") |>
+      flextable::valign(j = 1, valign = "center", part = "body")
+
+    bold_columns <- list(
+      `3` = metrics$max_profildifferenz,
+      `4` = metrics$max_positive_intensitaet,
+      `5` = metrics$max_negative_intensitaet,
+      `6` = metrics$max_profilaktivierung
+    )
+    for (column in names(bold_columns)) {
+      out <- flextable::bold(
+        out,
+        i = which(bold_columns[[column]]),
+        j = as.integer(column),
+        bold = TRUE,
+        part = "body"
+      )
+    }
+
+    return(word_lpa_output(out))
+  }
+
+  table_data <- metrics |>
+    transmute(
+      Fall,
+      Dimension,
+      Profildifferenz =
+        kableExtra::cell_spec(
+          format_de(
+            `Gewichtete mittlere Paardistanz`,
+            2
+          ),
+          format = table_format(),
+          bold = max_profildifferenz
+        ),
+      `Positive Profilintensität` =
+        kableExtra::cell_spec(
+          format_de(
+            Zustimmungsintensität,
+            2
+          ),
+          format = table_format(),
+          bold = max_positive_intensitaet
+        ),
+      `Negative Profilintensität` =
+        kableExtra::cell_spec(
+          format_de(
+            Ablehnungsintensität,
+            2
+          ),
+          format = table_format(),
+          bold = max_negative_intensitaet
+        ),
+      Profilaktivierung =
+        kableExtra::cell_spec(
+          format_de(
+            Aktivierungswert,
+            2
+          ),
+          format = table_format(),
+          bold = max_profilaktivierung
+        )
+    )
+
+  druck_kable(
+    table_data,
+    format = table_format(),
+    booktabs = knitr::is_latex_output(),
+    align = c(
+      "l",
+      "l",
+      "r",
+      "r",
+      "r",
+      "r"
+    ),
+    escape = FALSE,
+    linesep = ""
+  ) |>
+    style_lpa_table(
+      first_column_width = "2.2cm",
+      font_size = 7.5
+    ) |>
+    kableExtra::column_spec(
+      2,
+      width = "2.6cm"
+    ) |>
+    kableExtra::column_spec(
+      3:6,
+      width = "1.9cm"
+    ) |>
+    kableExtra::collapse_rows(
+      columns = 1,
+      valign = "top",
+      latex_hline = "major"
+    ) |>
+    kableExtra::footnote(
+      general = table_note,
+      general_title = "Hinweis: ",
+      footnote_as_chunk = TRUE,
+      threeparttable = knitr::is_latex_output(),
+      fixed_small_size = TRUE
+    )
+}
+```
+
+```{r}
+#| label: tbl-lpa-modelle
+#| tbl-cap: "Finale Modellspezifikationen der latenten Profilanalysen"
+#| echo: false
+#| results: asis
+
+lpa_model_specification_table()
+```
+
+```{r}
+#| label: tbl-lpa-posterior-grc
+#| tbl-cap: "Klassifikationsqualität der Drei-Profil-Lösung für Griechenland 2019"
+#| echo: false
+
+lpa_posterior_table("GRC_2019")
+```
+
+```{r}
+#| label: tbl-lpa-posterior-deu
+#| tbl-cap: "Klassifikationsqualität der Drei-Profil-Lösung für Deutschland 2021"
+#| echo: false
+
+lpa_posterior_table("DEU_2021")
+```
+
+```{r}
+#| label: tbl-lpa-posterior-aut
+#| tbl-cap: "Klassifikationsqualität der Vier-Profil-Lösung für Österreich 2017"
+#| echo: false
+
+lpa_posterior_table("AUT_2017")
+```
+
+```{r}
+#| label: tbl-dimension-metrics
+#| tbl-cap: "Vergleichende profilbasierte Kennwerte der Demokratiedimensionen nach Fall"
+#| tbl-pos: "!htbp"
+#| echo: false
+#| results: asis
+
+lpa_dimension_metrics_table()
+```

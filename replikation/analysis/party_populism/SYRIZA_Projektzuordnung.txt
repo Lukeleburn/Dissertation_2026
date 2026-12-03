@@ -1,0 +1,41 @@
+SYRIZA: projektspezifische Zuordnung als populistisch-radikal links
+
+Auf ausdrücklichen Wunsch des Autors wird SYRIZA durchgehend als
+populistisch-radikal links behandelt. Das ist eine inhaltliche Projektentscheidung,
+keine Korrektur eines Matchingfehlers: Die PopuList 4.0 beendet die radikal-linke
+Kerneinstufung 2015. Ihre Originaldateien werden nicht verändert.
+
+Die Regel steht zentral in _classification_overrides.R. Die Identitäten lauten:
+Griechenland/GRC, POPPA-ID 1301, ParlGov-ID 1592, PartyFacts-ID 301.
+Andere griechische Parteien sind ausdrücklich nicht betroffen.
+
+Anwendung:
+- POPPA 2018 und 2023: Familienfarbe und Gruppenzuordnung werden angepasst.
+  Alle individuellen Messwerte, Fallzahlen, Wahlgewichte und die Zugehörigkeit
+  zur übergeordneten Kategorie „populistisch“ bleiben gleich. Gruppenbezogene
+  Mittelwerte werden mit der geänderten Zusammensetzung neu berechnet.
+- Historische Zehn-Familien-Rekonstruktion: SYRIZA wird auch nach 2015 zur
+  populistisch-radikal linken Gruppe gerechnet.
+- PopuList-basierte Wahlergebnisplots: Ab der Wahl 2019 wird der dokumentierte
+  SYRIZA-Stimmenanteil vom Segment „nur populistisch“ nach „populistisch-radikal
+  links“ übertragen. 2016–2018 bleibt die letzte Wahl 2015 maßgeblich, bei der
+  SYRIZA ohnehin dem linken Segment zugerechnet wurde. Bevölkerungsgewichte,
+  der Gesamtanteil populistischer Parteien und die anderen Segmente bleiben
+  unverändert. Die modifizierten Segmente sind eigene Berechnungen auf Basis
+  der PopuList, nicht mehr das unveränderte offizielle Untergruppenaggregat.
+
+Nachvollziehbarkeit:
+Die Quellflags bleiben im Crosswalk als farleft_core_source erhalten, die
+Projektänderung wird als classification_override ausgewiesen. Die Wahlaudits
+enthalten left_source und family_source. Die Exporte
+tables/00_project_classification_overrides.csv und
+tables/00_project_vote_reallocation.csv zeigen die betroffenen Zeilen.
+Ein erneuter Datenstand mit abweichenden griechischen Aggregaten löst einen
+Prüffehler aus, statt weitere Parteien ungeprüft umzugruppieren.
+
+Neuberechnung in dieser Reihenfolge:
+1. source("analysis/party_populism/01_party_populism_zeitgeist.R")
+2. source("analysis/party_populism/02_europe_ten_party_families.R")
+3. source("analysis/party_populism/03_poppa_nested_distributions.R")
+
+Die Abbildungs-Captions erhalten keinen zusätzlichen SYRIZA-Vermerk.

@@ -1,0 +1,11 @@
+project:
+  type: default
+  render: [tabellen.qmd]
+execute:
+  freeze: true
+  echo: false
+  warning: false
+  message: false
+knitr:
+  opts_knit:
+    root.dir: ".."

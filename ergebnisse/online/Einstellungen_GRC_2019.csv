@@ -1,0 +1,478 @@
+election_study_id,lpa_class_label,block,item,item_question,item_facet,response,pct,share
+GRC_2019,Pragmatisten,Block 1: Politische Involviertheit und Aufmerksamkeit,internal_efficacy_rev,Interne politische Wirksamkeit,"Interne politische Wirksamkeit
+Stimme überhaupt nicht zu | Stimme eher nicht zu | Weder noch
+Stimme eher zu | Stimme voll und ganz zu",Stimme eher nicht zu,1.3789709255355698,0.013789709255355696
+GRC_2019,Pragmatisten,Block 1: Politische Involviertheit und Aufmerksamkeit,internal_efficacy_rev,Interne politische Wirksamkeit,"Interne politische Wirksamkeit
+Stimme überhaupt nicht zu | Stimme eher nicht zu | Weder noch
+Stimme eher zu | Stimme voll und ganz zu",Stimme eher zu,47.499187475043875,0.4749918747504388
+GRC_2019,Pragmatisten,Block 1: Politische Involviertheit und Aufmerksamkeit,internal_efficacy_rev,Interne politische Wirksamkeit,"Interne politische Wirksamkeit
+Stimme überhaupt nicht zu | Stimme eher nicht zu | Weder noch
+Stimme eher zu | Stimme voll und ganz zu",Stimme voll und ganz zu,35.731783190483704,0.35731783190483707
+GRC_2019,Pragmatisten,Block 1: Politische Involviertheit und Aufmerksamkeit,internal_efficacy_rev,Interne politische Wirksamkeit,"Interne politische Wirksamkeit
+Stimme überhaupt nicht zu | Stimme eher nicht zu | Weder noch
+Stimme eher zu | Stimme voll und ganz zu",Stimme überhaupt nicht zu,0.3426533814967173,0.0034265338149671734
+GRC_2019,Pragmatisten,Block 1: Politische Involviertheit und Aufmerksamkeit,internal_efficacy_rev,Interne politische Wirksamkeit,"Interne politische Wirksamkeit
+Stimme überhaupt nicht zu | Stimme eher nicht zu | Weder noch
+Stimme eher zu | Stimme voll und ganz zu",Weder noch,15.047405027440126,0.15047405027440125
+GRC_2019,Pragmatisten,Block 1: Politische Involviertheit und Aufmerksamkeit,pol_interest_rev,Politisches Interesse,"Politisches Interesse
+Überhaupt nicht interessiert | Wenig interessiert
+Etwas interessiert | Sehr interessiert",Etwas interessiert,44.94084338164198,0.44940843381641987
+GRC_2019,Pragmatisten,Block 1: Politische Involviertheit und Aufmerksamkeit,pol_interest_rev,Politisches Interesse,"Politisches Interesse
+Überhaupt nicht interessiert | Wenig interessiert
+Etwas interessiert | Sehr interessiert",Sehr interessiert,41.21945067418256,0.4121945067418256
+GRC_2019,Pragmatisten,Block 1: Politische Involviertheit und Aufmerksamkeit,pol_interest_rev,Politisches Interesse,"Politisches Interesse
+Überhaupt nicht interessiert | Wenig interessiert
+Etwas interessiert | Sehr interessiert",Wenig interessiert,13.288259883350056,0.13288259883350056
+GRC_2019,Pragmatisten,Block 1: Politische Involviertheit und Aufmerksamkeit,pol_interest_rev,Politisches Interesse,"Politisches Interesse
+Überhaupt nicht interessiert | Wenig interessiert
+Etwas interessiert | Sehr interessiert",Überhaupt nicht interessiert,0.5514460608253962,0.005514460608253962
+GRC_2019,Pragmatisten,Block 1: Politische Involviertheit und Aufmerksamkeit,pol_media_follow_rev,Politische Mediennutzung,"Politische Mediennutzung
+Überhaupt nicht | Nicht sehr aufmerksam
+Ziemlich aufmerksam | Sehr aufmerksam",Nicht sehr aufmerksam,11.67073420987057,0.11670734209870569
+GRC_2019,Pragmatisten,Block 1: Politische Involviertheit und Aufmerksamkeit,pol_media_follow_rev,Politische Mediennutzung,"Politische Mediennutzung
+Überhaupt nicht | Nicht sehr aufmerksam
+Ziemlich aufmerksam | Sehr aufmerksam",Sehr aufmerksam,36.71250897791068,0.3671250897791068
+GRC_2019,Pragmatisten,Block 1: Politische Involviertheit und Aufmerksamkeit,pol_media_follow_rev,Politische Mediennutzung,"Politische Mediennutzung
+Überhaupt nicht | Nicht sehr aufmerksam
+Ziemlich aufmerksam | Sehr aufmerksam",Ziemlich aufmerksam,51.11729182240593,0.5111729182240593
+GRC_2019,Pragmatisten,Block 1: Politische Involviertheit und Aufmerksamkeit,pol_media_follow_rev,Politische Mediennutzung,"Politische Mediennutzung
+Überhaupt nicht | Nicht sehr aufmerksam
+Ziemlich aufmerksam | Sehr aufmerksam",Überhaupt nicht,0.4994649898128197,0.004994649898128197
+GRC_2019,Pragmatisten,Block 2: Systembezogene Einstellungen,gov_performance_overall_rev,Bewertung der Regierungsleistung,"Bewertung der Regierungsleistung
+Sehr schlechte Arbeit | Schlechte Arbeit
+Gute Arbeit | Sehr gute Arbeit",Gute Arbeit,19.195514006852502,0.19195514006852504
+GRC_2019,Pragmatisten,Block 2: Systembezogene Einstellungen,gov_performance_overall_rev,Bewertung der Regierungsleistung,"Bewertung der Regierungsleistung
+Sehr schlechte Arbeit | Schlechte Arbeit
+Gute Arbeit | Sehr gute Arbeit",Schlechte Arbeit,24.085096107217293,0.24085096107217294
+GRC_2019,Pragmatisten,Block 2: Systembezogene Einstellungen,gov_performance_overall_rev,Bewertung der Regierungsleistung,"Bewertung der Regierungsleistung
+Sehr schlechte Arbeit | Schlechte Arbeit
+Gute Arbeit | Sehr gute Arbeit",Sehr gute Arbeit,2.2993090097918327,0.022993090097918327
+GRC_2019,Pragmatisten,Block 2: Systembezogene Einstellungen,gov_performance_overall_rev,Bewertung der Regierungsleistung,"Bewertung der Regierungsleistung
+Sehr schlechte Arbeit | Schlechte Arbeit
+Gute Arbeit | Sehr gute Arbeit",Sehr schlechte Arbeit,54.420080876138364,0.5442008087613837
+GRC_2019,Pragmatisten,Block 2: Systembezogene Einstellungen,satisfaction_democracy_rev,Zufriedenheit mit der Demokratie,"Zufriedenheit mit der Demokratie
+Überhaupt nicht zufrieden | Wenig zufrieden
+Ziemlich zufrieden | Sehr zufrieden",Sehr zufrieden,6.82654398499745,0.0682654398499745
+GRC_2019,Pragmatisten,Block 2: Systembezogene Einstellungen,satisfaction_democracy_rev,Zufriedenheit mit der Demokratie,"Zufriedenheit mit der Demokratie
+Überhaupt nicht zufrieden | Wenig zufrieden
+Ziemlich zufrieden | Sehr zufrieden",Wenig zufrieden,41.52889654126158,0.41528896541261584
+GRC_2019,Pragmatisten,Block 2: Systembezogene Einstellungen,satisfaction_democracy_rev,Zufriedenheit mit der Demokratie,"Zufriedenheit mit der Demokratie
+Überhaupt nicht zufrieden | Wenig zufrieden
+Ziemlich zufrieden | Sehr zufrieden",Ziemlich zufrieden,48.34346846229347,0.4834346846229347
+GRC_2019,Pragmatisten,Block 2: Systembezogene Einstellungen,satisfaction_democracy_rev,Zufriedenheit mit der Demokratie,"Zufriedenheit mit der Demokratie
+Überhaupt nicht zufrieden | Wenig zufrieden
+Ziemlich zufrieden | Sehr zufrieden",Überhaupt nicht zufrieden,3.301091011447486,0.033010910114474865
+GRC_2019,Pragmatisten,Block 2: Systembezogene Einstellungen,strong_leader_rules_rev,Starker Führer auch bei Regelbruch,"Starker Führer auch bei Regelbruch
+Stimme überhaupt nicht zu | Stimme eher nicht zu | Weder noch
+Stimme eher zu | Stimme voll und ganz zu",Stimme eher nicht zu,34.88750829362446,0.3488750829362446
+GRC_2019,Pragmatisten,Block 2: Systembezogene Einstellungen,strong_leader_rules_rev,Starker Führer auch bei Regelbruch,"Starker Führer auch bei Regelbruch
+Stimme überhaupt nicht zu | Stimme eher nicht zu | Weder noch
+Stimme eher zu | Stimme voll und ganz zu",Stimme eher zu,37.89642611043178,0.3789642611043179
+GRC_2019,Pragmatisten,Block 2: Systembezogene Einstellungen,strong_leader_rules_rev,Starker Führer auch bei Regelbruch,"Starker Führer auch bei Regelbruch
+Stimme überhaupt nicht zu | Stimme eher nicht zu | Weder noch
+Stimme eher zu | Stimme voll und ganz zu",Stimme voll und ganz zu,8.3292664871771,0.08329266487177098
+GRC_2019,Pragmatisten,Block 2: Systembezogene Einstellungen,strong_leader_rules_rev,Starker Führer auch bei Regelbruch,"Starker Führer auch bei Regelbruch
+Stimme überhaupt nicht zu | Stimme eher nicht zu | Weder noch
+Stimme eher zu | Stimme voll und ganz zu",Stimme überhaupt nicht zu,7.556382937889664,0.07556382937889664
+GRC_2019,Pragmatisten,Block 2: Systembezogene Einstellungen,strong_leader_rules_rev,Starker Führer auch bei Regelbruch,"Starker Führer auch bei Regelbruch
+Stimme überhaupt nicht zu | Stimme eher nicht zu | Weder noch
+Stimme eher zu | Stimme voll und ganz zu",Weder noch,11.330416170876994,0.11330416170876995
+GRC_2019,Pragmatisten,Block 3: Policy-Einstellungen,economy_state_rev,Einschätzung der wirtschaftlichen Lage,"Einschätzung der wirtschaftlichen Lage
+Viel schlechter geworden | Etwas schlechter geworden | Etwa gleich geblieben
+Etwas besser geworden | Viel besser geworden",Etwa gleich geblieben,17.365093910845314,0.17365093910845314
+GRC_2019,Pragmatisten,Block 3: Policy-Einstellungen,economy_state_rev,Einschätzung der wirtschaftlichen Lage,"Einschätzung der wirtschaftlichen Lage
+Viel schlechter geworden | Etwas schlechter geworden | Etwa gleich geblieben
+Etwas besser geworden | Viel besser geworden",Etwas besser geworden,61.34236318093776,0.6134236318093776
+GRC_2019,Pragmatisten,Block 3: Policy-Einstellungen,economy_state_rev,Einschätzung der wirtschaftlichen Lage,"Einschätzung der wirtschaftlichen Lage
+Viel schlechter geworden | Etwas schlechter geworden | Etwa gleich geblieben
+Etwas besser geworden | Viel besser geworden",Etwas schlechter geworden,8.068229066312407,0.08068229066312407
+GRC_2019,Pragmatisten,Block 3: Policy-Einstellungen,economy_state_rev,Einschätzung der wirtschaftlichen Lage,"Einschätzung der wirtschaftlichen Lage
+Viel schlechter geworden | Etwas schlechter geworden | Etwa gleich geblieben
+Etwas besser geworden | Viel besser geworden",Viel besser geworden,13.224313841904529,0.13224313841904528
+GRC_2019,Pragmatisten,Block 3: Policy-Einstellungen,gov_decrease_income_diff_rev,Staatliche Verringerung von Einkommensunterschieden,"Staatliche Verringerung von Einkommensunterschieden
+Stimme überhaupt nicht zu | Stimme eher nicht zu | Weder noch
+Stimme eher zu | Stimme voll und ganz zu",Stimme eher nicht zu,6.272533921726967,0.06272533921726967
+GRC_2019,Pragmatisten,Block 3: Policy-Einstellungen,gov_decrease_income_diff_rev,Staatliche Verringerung von Einkommensunterschieden,"Staatliche Verringerung von Einkommensunterschieden
+Stimme überhaupt nicht zu | Stimme eher nicht zu | Weder noch
+Stimme eher zu | Stimme voll und ganz zu",Stimme eher zu,51.71494754880217,0.5171494754880217
+GRC_2019,Pragmatisten,Block 3: Policy-Einstellungen,gov_decrease_income_diff_rev,Staatliche Verringerung von Einkommensunterschieden,"Staatliche Verringerung von Einkommensunterschieden
+Stimme überhaupt nicht zu | Stimme eher nicht zu | Weder noch
+Stimme eher zu | Stimme voll und ganz zu",Stimme voll und ganz zu,23.068575154775587,0.23068575154775586
+GRC_2019,Pragmatisten,Block 3: Policy-Einstellungen,gov_decrease_income_diff_rev,Staatliche Verringerung von Einkommensunterschieden,"Staatliche Verringerung von Einkommensunterschieden
+Stimme überhaupt nicht zu | Stimme eher nicht zu | Weder noch
+Stimme eher zu | Stimme voll und ganz zu",Stimme überhaupt nicht zu,2.9508774723337465,0.029508774723337468
+GRC_2019,Pragmatisten,Block 3: Policy-Einstellungen,gov_decrease_income_diff_rev,Staatliche Verringerung von Einkommensunterschieden,"Staatliche Verringerung von Einkommensunterschieden
+Stimme überhaupt nicht zu | Stimme eher nicht zu | Weder noch
+Stimme eher zu | Stimme voll und ganz zu",Weder noch,15.993065902361536,0.15993065902361536
+GRC_2019,Pragmatisten,Block 3: Policy-Einstellungen,immig_good_econ_rev,Einwanderung als gut für die Wirtschaft,"Einwanderung als gut für die Wirtschaft
+Stimme überhaupt nicht zu | Stimme eher nicht zu | Weder noch
+Stimme eher zu | Stimme voll und ganz zu",Stimme eher nicht zu,22.69354989060641,0.22693549890606413
+GRC_2019,Pragmatisten,Block 3: Policy-Einstellungen,immig_good_econ_rev,Einwanderung als gut für die Wirtschaft,"Einwanderung als gut für die Wirtschaft
+Stimme überhaupt nicht zu | Stimme eher nicht zu | Weder noch
+Stimme eher zu | Stimme voll und ganz zu",Stimme eher zu,28.328736426329765,0.2832873642632977
+GRC_2019,Pragmatisten,Block 3: Policy-Einstellungen,immig_good_econ_rev,Einwanderung als gut für die Wirtschaft,"Einwanderung als gut für die Wirtschaft
+Stimme überhaupt nicht zu | Stimme eher nicht zu | Weder noch
+Stimme eher zu | Stimme voll und ganz zu",Stimme voll und ganz zu,4.29522926959443,0.042952292695944305
+GRC_2019,Pragmatisten,Block 3: Policy-Einstellungen,immig_good_econ_rev,Einwanderung als gut für die Wirtschaft,"Einwanderung als gut für die Wirtschaft
+Stimme überhaupt nicht zu | Stimme eher nicht zu | Weder noch
+Stimme eher zu | Stimme voll und ganz zu",Stimme überhaupt nicht zu,17.551959671508495,0.17551959671508494
+GRC_2019,Pragmatisten,Block 3: Policy-Einstellungen,immig_good_econ_rev,Einwanderung als gut für die Wirtschaft,"Einwanderung als gut für die Wirtschaft
+Stimme überhaupt nicht zu | Stimme eher nicht zu | Weder noch
+Stimme eher zu | Stimme voll und ganz zu",Weder noch,27.13052474196089,0.2713052474196089
+GRC_2019,Pragmatisten,Block 4: Nativismus,grandparents_born_plot,Großeltern im Land geboren,"Großeltern im Land geboren
+Überhaupt nicht wichtig | Eher nicht wichtig
+Eher wichtig | Sehr wichtig",Eher nicht wichtig,27.938319195331083,0.27938319195331085
+GRC_2019,Pragmatisten,Block 4: Nativismus,grandparents_born_plot,Großeltern im Land geboren,"Großeltern im Land geboren
+Überhaupt nicht wichtig | Eher nicht wichtig
+Eher wichtig | Sehr wichtig",Eher wichtig,27.213415291707108,0.2721341529170711
+GRC_2019,Pragmatisten,Block 4: Nativismus,grandparents_born_plot,Großeltern im Land geboren,"Großeltern im Land geboren
+Überhaupt nicht wichtig | Eher nicht wichtig
+Eher wichtig | Sehr wichtig",Sehr wichtig,31.533593977046543,0.3153359397704654
+GRC_2019,Pragmatisten,Block 4: Nativismus,grandparents_born_plot,Großeltern im Land geboren,"Großeltern im Land geboren
+Überhaupt nicht wichtig | Eher nicht wichtig
+Eher wichtig | Sehr wichtig",Überhaupt nicht wichtig,13.314671535915279,0.1331467153591528
+GRC_2019,Pragmatisten,Block 4: Nativismus,immig_increase_crime_plot,Einwanderung erhöht Kriminalität,"Einwanderung erhöht Kriminalität
+Stimme überhaupt nicht zu | Stimme eher nicht zu | Weder noch
+Stimme eher zu | Stimme voll und ganz zu",Stimme eher nicht zu,53.807207730846066,0.5380720773084606
+GRC_2019,Pragmatisten,Block 4: Nativismus,immig_increase_crime_plot,Einwanderung erhöht Kriminalität,"Einwanderung erhöht Kriminalität
+Stimme überhaupt nicht zu | Stimme eher nicht zu | Weder noch
+Stimme eher zu | Stimme voll und ganz zu",Stimme eher zu,16.791596524994194,0.16791596524994196
+GRC_2019,Pragmatisten,Block 4: Nativismus,immig_increase_crime_plot,Einwanderung erhöht Kriminalität,"Einwanderung erhöht Kriminalität
+Stimme überhaupt nicht zu | Stimme eher nicht zu | Weder noch
+Stimme eher zu | Stimme voll und ganz zu",Stimme voll und ganz zu,5.388891021317585,0.05388891021317585
+GRC_2019,Pragmatisten,Block 4: Nativismus,immig_increase_crime_plot,Einwanderung erhöht Kriminalität,"Einwanderung erhöht Kriminalität
+Stimme überhaupt nicht zu | Stimme eher nicht zu | Weder noch
+Stimme eher zu | Stimme voll und ganz zu",Stimme überhaupt nicht zu,10.534136832466046,0.10534136832466046
+GRC_2019,Pragmatisten,Block 4: Nativismus,immig_increase_crime_plot,Einwanderung erhöht Kriminalität,"Einwanderung erhöht Kriminalität
+Stimme überhaupt nicht zu | Stimme eher nicht zu | Weder noch
+Stimme eher zu | Stimme voll und ganz zu",Weder noch,13.478167890376104,0.13478167890376105
+GRC_2019,Pragmatisten,Block 4: Nativismus,speak_language_plot,"Landessprache sprechen, um wirklich dazuzugehören","Landessprache sprechen, um wirklich dazuzugehören
+Überhaupt nicht wichtig | Eher nicht wichtig
+Eher wichtig | Sehr wichtig",Eher nicht wichtig,10.454719095167855,0.10454719095167854
+GRC_2019,Pragmatisten,Block 4: Nativismus,speak_language_plot,"Landessprache sprechen, um wirklich dazuzugehören","Landessprache sprechen, um wirklich dazuzugehören
+Überhaupt nicht wichtig | Eher nicht wichtig
+Eher wichtig | Sehr wichtig",Eher wichtig,34.66186687430429,0.3466186687430429
+GRC_2019,Pragmatisten,Block 4: Nativismus,speak_language_plot,"Landessprache sprechen, um wirklich dazuzugehören","Landessprache sprechen, um wirklich dazuzugehören
+Überhaupt nicht wichtig | Eher nicht wichtig
+Eher wichtig | Sehr wichtig",Sehr wichtig,50.30323136059309,0.5030323136059309
+GRC_2019,Pragmatisten,Block 4: Nativismus,speak_language_plot,"Landessprache sprechen, um wirklich dazuzugehören","Landessprache sprechen, um wirklich dazuzugehören
+Überhaupt nicht wichtig | Eher nicht wichtig
+Eher wichtig | Sehr wichtig",Überhaupt nicht wichtig,4.580182669934765,0.045801826699347646
+GRC_2019,exklusionistisch geneigte und anti-pragmatische Populisten,Block 1: Politische Involviertheit und Aufmerksamkeit,internal_efficacy_rev,Interne politische Wirksamkeit,"Interne politische Wirksamkeit
+Stimme überhaupt nicht zu | Stimme eher nicht zu | Weder noch
+Stimme eher zu | Stimme voll und ganz zu",Stimme eher nicht zu,6.666394417210772,0.06666394417210772
+GRC_2019,exklusionistisch geneigte und anti-pragmatische Populisten,Block 1: Politische Involviertheit und Aufmerksamkeit,internal_efficacy_rev,Interne politische Wirksamkeit,"Interne politische Wirksamkeit
+Stimme überhaupt nicht zu | Stimme eher nicht zu | Weder noch
+Stimme eher zu | Stimme voll und ganz zu",Stimme eher zu,51.082702054907486,0.5108270205490748
+GRC_2019,exklusionistisch geneigte und anti-pragmatische Populisten,Block 1: Politische Involviertheit und Aufmerksamkeit,internal_efficacy_rev,Interne politische Wirksamkeit,"Interne politische Wirksamkeit
+Stimme überhaupt nicht zu | Stimme eher nicht zu | Weder noch
+Stimme eher zu | Stimme voll und ganz zu",Stimme voll und ganz zu,24.714255871556897,0.24714255871556898
+GRC_2019,exklusionistisch geneigte und anti-pragmatische Populisten,Block 1: Politische Involviertheit und Aufmerksamkeit,internal_efficacy_rev,Interne politische Wirksamkeit,"Interne politische Wirksamkeit
+Stimme überhaupt nicht zu | Stimme eher nicht zu | Weder noch
+Stimme eher zu | Stimme voll und ganz zu",Stimme überhaupt nicht zu,4.876576756283857,0.04876576756283857
+GRC_2019,exklusionistisch geneigte und anti-pragmatische Populisten,Block 1: Politische Involviertheit und Aufmerksamkeit,internal_efficacy_rev,Interne politische Wirksamkeit,"Interne politische Wirksamkeit
+Stimme überhaupt nicht zu | Stimme eher nicht zu | Weder noch
+Stimme eher zu | Stimme voll und ganz zu",Weder noch,12.660070900040994,0.12660070900040993
+GRC_2019,exklusionistisch geneigte und anti-pragmatische Populisten,Block 1: Politische Involviertheit und Aufmerksamkeit,pol_interest_rev,Politisches Interesse,"Politisches Interesse
+Überhaupt nicht interessiert | Wenig interessiert
+Etwas interessiert | Sehr interessiert",Etwas interessiert,44.343680477085556,0.44343680477085556
+GRC_2019,exklusionistisch geneigte und anti-pragmatische Populisten,Block 1: Politische Involviertheit und Aufmerksamkeit,pol_interest_rev,Politisches Interesse,"Politisches Interesse
+Überhaupt nicht interessiert | Wenig interessiert
+Etwas interessiert | Sehr interessiert",Sehr interessiert,17.374002380630937,0.1737400238063094
+GRC_2019,exklusionistisch geneigte und anti-pragmatische Populisten,Block 1: Politische Involviertheit und Aufmerksamkeit,pol_interest_rev,Politisches Interesse,"Politisches Interesse
+Überhaupt nicht interessiert | Wenig interessiert
+Etwas interessiert | Sehr interessiert",Wenig interessiert,26.82619808133681,0.26826198081336805
+GRC_2019,exklusionistisch geneigte und anti-pragmatische Populisten,Block 1: Politische Involviertheit und Aufmerksamkeit,pol_interest_rev,Politisches Interesse,"Politisches Interesse
+Überhaupt nicht interessiert | Wenig interessiert
+Etwas interessiert | Sehr interessiert",Überhaupt nicht interessiert,11.456119060946708,0.11456119060946708
+GRC_2019,exklusionistisch geneigte und anti-pragmatische Populisten,Block 1: Politische Involviertheit und Aufmerksamkeit,pol_media_follow_rev,Politische Mediennutzung,"Politische Mediennutzung
+Überhaupt nicht | Nicht sehr aufmerksam
+Ziemlich aufmerksam | Sehr aufmerksam",Nicht sehr aufmerksam,24.798775348066616,0.24798775348066618
+GRC_2019,exklusionistisch geneigte und anti-pragmatische Populisten,Block 1: Politische Involviertheit und Aufmerksamkeit,pol_media_follow_rev,Politische Mediennutzung,"Politische Mediennutzung
+Überhaupt nicht | Nicht sehr aufmerksam
+Ziemlich aufmerksam | Sehr aufmerksam",Sehr aufmerksam,20.37727805605883,0.20377278056058828
+GRC_2019,exklusionistisch geneigte und anti-pragmatische Populisten,Block 1: Politische Involviertheit und Aufmerksamkeit,pol_media_follow_rev,Politische Mediennutzung,"Politische Mediennutzung
+Überhaupt nicht | Nicht sehr aufmerksam
+Ziemlich aufmerksam | Sehr aufmerksam",Ziemlich aufmerksam,51.892416652941016,0.5189241665294102
+GRC_2019,exklusionistisch geneigte und anti-pragmatische Populisten,Block 1: Politische Involviertheit und Aufmerksamkeit,pol_media_follow_rev,Politische Mediennutzung,"Politische Mediennutzung
+Überhaupt nicht | Nicht sehr aufmerksam
+Ziemlich aufmerksam | Sehr aufmerksam",Überhaupt nicht,2.9315299429335453,0.029315299429335452
+GRC_2019,exklusionistisch geneigte und anti-pragmatische Populisten,Block 2: Systembezogene Einstellungen,gov_performance_overall_rev,Bewertung der Regierungsleistung,"Bewertung der Regierungsleistung
+Sehr schlechte Arbeit | Schlechte Arbeit
+Gute Arbeit | Sehr gute Arbeit",Gute Arbeit,35.89607164265176,0.3589607164265176
+GRC_2019,exklusionistisch geneigte und anti-pragmatische Populisten,Block 2: Systembezogene Einstellungen,gov_performance_overall_rev,Bewertung der Regierungsleistung,"Bewertung der Regierungsleistung
+Sehr schlechte Arbeit | Schlechte Arbeit
+Gute Arbeit | Sehr gute Arbeit",Schlechte Arbeit,34.216180011130355,0.34216180011130354
+GRC_2019,exklusionistisch geneigte und anti-pragmatische Populisten,Block 2: Systembezogene Einstellungen,gov_performance_overall_rev,Bewertung der Regierungsleistung,"Bewertung der Regierungsleistung
+Sehr schlechte Arbeit | Schlechte Arbeit
+Gute Arbeit | Sehr gute Arbeit",Sehr gute Arbeit,1.2410284707541128,0.012410284707541127
+GRC_2019,exklusionistisch geneigte und anti-pragmatische Populisten,Block 2: Systembezogene Einstellungen,gov_performance_overall_rev,Bewertung der Regierungsleistung,"Bewertung der Regierungsleistung
+Sehr schlechte Arbeit | Schlechte Arbeit
+Gute Arbeit | Sehr gute Arbeit",Sehr schlechte Arbeit,28.646719875463774,0.2864671987546378
+GRC_2019,exklusionistisch geneigte und anti-pragmatische Populisten,Block 2: Systembezogene Einstellungen,satisfaction_democracy_rev,Zufriedenheit mit der Demokratie,"Zufriedenheit mit der Demokratie
+Überhaupt nicht zufrieden | Wenig zufrieden
+Ziemlich zufrieden | Sehr zufrieden",Wenig zufrieden,49.85915412933471,0.4985915412933471
+GRC_2019,exklusionistisch geneigte und anti-pragmatische Populisten,Block 2: Systembezogene Einstellungen,satisfaction_democracy_rev,Zufriedenheit mit der Demokratie,"Zufriedenheit mit der Demokratie
+Überhaupt nicht zufrieden | Wenig zufrieden
+Ziemlich zufrieden | Sehr zufrieden",Ziemlich zufrieden,2.950965507473293,0.029509655074732927
+GRC_2019,exklusionistisch geneigte und anti-pragmatische Populisten,Block 2: Systembezogene Einstellungen,satisfaction_democracy_rev,Zufriedenheit mit der Demokratie,"Zufriedenheit mit der Demokratie
+Überhaupt nicht zufrieden | Wenig zufrieden
+Ziemlich zufrieden | Sehr zufrieden",Überhaupt nicht zufrieden,47.189880363191996,0.47189880363191994
+GRC_2019,exklusionistisch geneigte und anti-pragmatische Populisten,Block 2: Systembezogene Einstellungen,strong_leader_rules_rev,Starker Führer auch bei Regelbruch,"Starker Führer auch bei Regelbruch
+Stimme überhaupt nicht zu | Stimme eher nicht zu | Weder noch
+Stimme eher zu | Stimme voll und ganz zu",Stimme eher nicht zu,22.282774226968755,0.22282774226968755
+GRC_2019,exklusionistisch geneigte und anti-pragmatische Populisten,Block 2: Systembezogene Einstellungen,strong_leader_rules_rev,Starker Führer auch bei Regelbruch,"Starker Führer auch bei Regelbruch
+Stimme überhaupt nicht zu | Stimme eher nicht zu | Weder noch
+Stimme eher zu | Stimme voll und ganz zu",Stimme eher zu,32.11829452110816,0.3211829452110816
+GRC_2019,exklusionistisch geneigte und anti-pragmatische Populisten,Block 2: Systembezogene Einstellungen,strong_leader_rules_rev,Starker Führer auch bei Regelbruch,"Starker Führer auch bei Regelbruch
+Stimme überhaupt nicht zu | Stimme eher nicht zu | Weder noch
+Stimme eher zu | Stimme voll und ganz zu",Stimme voll und ganz zu,19.376239050590268,0.19376239050590266
+GRC_2019,exklusionistisch geneigte und anti-pragmatische Populisten,Block 2: Systembezogene Einstellungen,strong_leader_rules_rev,Starker Führer auch bei Regelbruch,"Starker Führer auch bei Regelbruch
+Stimme überhaupt nicht zu | Stimme eher nicht zu | Weder noch
+Stimme eher zu | Stimme voll und ganz zu",Stimme überhaupt nicht zu,4.728664960720391,0.04728664960720391
+GRC_2019,exklusionistisch geneigte und anti-pragmatische Populisten,Block 2: Systembezogene Einstellungen,strong_leader_rules_rev,Starker Führer auch bei Regelbruch,"Starker Führer auch bei Regelbruch
+Stimme überhaupt nicht zu | Stimme eher nicht zu | Weder noch
+Stimme eher zu | Stimme voll und ganz zu",Weder noch,21.49402724061242,0.2149402724061242
+GRC_2019,exklusionistisch geneigte und anti-pragmatische Populisten,Block 3: Policy-Einstellungen,economy_state_rev,Einschätzung der wirtschaftlichen Lage,"Einschätzung der wirtschaftlichen Lage
+Viel schlechter geworden | Etwas schlechter geworden | Etwa gleich geblieben
+Etwas besser geworden | Viel besser geworden",Etwa gleich geblieben,49.735872983391204,0.4973587298339121
+GRC_2019,exklusionistisch geneigte und anti-pragmatische Populisten,Block 3: Policy-Einstellungen,economy_state_rev,Einschätzung der wirtschaftlichen Lage,"Einschätzung der wirtschaftlichen Lage
+Viel schlechter geworden | Etwas schlechter geworden | Etwa gleich geblieben
+Etwas besser geworden | Viel besser geworden",Etwas besser geworden,22.990871243214666,0.22990871243214667
+GRC_2019,exklusionistisch geneigte und anti-pragmatische Populisten,Block 3: Policy-Einstellungen,economy_state_rev,Einschätzung der wirtschaftlichen Lage,"Einschätzung der wirtschaftlichen Lage
+Viel schlechter geworden | Etwas schlechter geworden | Etwa gleich geblieben
+Etwas besser geworden | Viel besser geworden",Etwas schlechter geworden,11.803163943232262,0.11803163943232262
+GRC_2019,exklusionistisch geneigte und anti-pragmatische Populisten,Block 3: Policy-Einstellungen,economy_state_rev,Einschätzung der wirtschaftlichen Lage,"Einschätzung der wirtschaftlichen Lage
+Viel schlechter geworden | Etwas schlechter geworden | Etwa gleich geblieben
+Etwas besser geworden | Viel besser geworden",Viel besser geworden,3.194406010701504,0.03194406010701504
+GRC_2019,exklusionistisch geneigte und anti-pragmatische Populisten,Block 3: Policy-Einstellungen,economy_state_rev,Einschätzung der wirtschaftlichen Lage,"Einschätzung der wirtschaftlichen Lage
+Viel schlechter geworden | Etwas schlechter geworden | Etwa gleich geblieben
+Etwas besser geworden | Viel besser geworden",Viel schlechter geworden,12.275685819460367,0.12275685819460366
+GRC_2019,exklusionistisch geneigte und anti-pragmatische Populisten,Block 3: Policy-Einstellungen,gov_decrease_income_diff_rev,Staatliche Verringerung von Einkommensunterschieden,"Staatliche Verringerung von Einkommensunterschieden
+Stimme überhaupt nicht zu | Stimme eher nicht zu | Weder noch
+Stimme eher zu | Stimme voll und ganz zu",Stimme eher zu,45.51958718673582,0.4551958718673582
+GRC_2019,exklusionistisch geneigte und anti-pragmatische Populisten,Block 3: Policy-Einstellungen,gov_decrease_income_diff_rev,Staatliche Verringerung von Einkommensunterschieden,"Staatliche Verringerung von Einkommensunterschieden
+Stimme überhaupt nicht zu | Stimme eher nicht zu | Weder noch
+Stimme eher zu | Stimme voll und ganz zu",Stimme voll und ganz zu,46.928983291922194,0.4692898329192219
+GRC_2019,exklusionistisch geneigte und anti-pragmatische Populisten,Block 3: Policy-Einstellungen,gov_decrease_income_diff_rev,Staatliche Verringerung von Einkommensunterschieden,"Staatliche Verringerung von Einkommensunterschieden
+Stimme überhaupt nicht zu | Stimme eher nicht zu | Weder noch
+Stimme eher zu | Stimme voll und ganz zu",Stimme überhaupt nicht zu,2.0894835309462403,0.020894835309462404
+GRC_2019,exklusionistisch geneigte und anti-pragmatische Populisten,Block 3: Policy-Einstellungen,gov_decrease_income_diff_rev,Staatliche Verringerung von Einkommensunterschieden,"Staatliche Verringerung von Einkommensunterschieden
+Stimme überhaupt nicht zu | Stimme eher nicht zu | Weder noch
+Stimme eher zu | Stimme voll und ganz zu",Weder noch,5.4619459903957575,0.05461945990395757
+GRC_2019,exklusionistisch geneigte und anti-pragmatische Populisten,Block 3: Policy-Einstellungen,immig_good_econ_rev,Einwanderung als gut für die Wirtschaft,"Einwanderung als gut für die Wirtschaft
+Stimme überhaupt nicht zu | Stimme eher nicht zu | Weder noch
+Stimme eher zu | Stimme voll und ganz zu",Stimme eher nicht zu,23.903133239363328,0.23903133239363328
+GRC_2019,exklusionistisch geneigte und anti-pragmatische Populisten,Block 3: Policy-Einstellungen,immig_good_econ_rev,Einwanderung als gut für die Wirtschaft,"Einwanderung als gut für die Wirtschaft
+Stimme überhaupt nicht zu | Stimme eher nicht zu | Weder noch
+Stimme eher zu | Stimme voll und ganz zu",Stimme eher zu,19.250220363531874,0.19250220363531875
+GRC_2019,exklusionistisch geneigte und anti-pragmatische Populisten,Block 3: Policy-Einstellungen,immig_good_econ_rev,Einwanderung als gut für die Wirtschaft,"Einwanderung als gut für die Wirtschaft
+Stimme überhaupt nicht zu | Stimme eher nicht zu | Weder noch
+Stimme eher zu | Stimme voll und ganz zu",Stimme voll und ganz zu,1.3704087694978042,0.013704087694978042
+GRC_2019,exklusionistisch geneigte und anti-pragmatische Populisten,Block 3: Policy-Einstellungen,immig_good_econ_rev,Einwanderung als gut für die Wirtschaft,"Einwanderung als gut für die Wirtschaft
+Stimme überhaupt nicht zu | Stimme eher nicht zu | Weder noch
+Stimme eher zu | Stimme voll und ganz zu",Stimme überhaupt nicht zu,37.02076271021904,0.3702076271021904
+GRC_2019,exklusionistisch geneigte und anti-pragmatische Populisten,Block 3: Policy-Einstellungen,immig_good_econ_rev,Einwanderung als gut für die Wirtschaft,"Einwanderung als gut für die Wirtschaft
+Stimme überhaupt nicht zu | Stimme eher nicht zu | Weder noch
+Stimme eher zu | Stimme voll und ganz zu",Weder noch,18.455474917387946,0.18455474917387946
+GRC_2019,exklusionistisch geneigte und anti-pragmatische Populisten,Block 4: Nativismus,grandparents_born_plot,Großeltern im Land geboren,"Großeltern im Land geboren
+Überhaupt nicht wichtig | Eher nicht wichtig
+Eher wichtig | Sehr wichtig",Eher nicht wichtig,17.02764220202975,0.17027642202029747
+GRC_2019,exklusionistisch geneigte und anti-pragmatische Populisten,Block 4: Nativismus,grandparents_born_plot,Großeltern im Land geboren,"Großeltern im Land geboren
+Überhaupt nicht wichtig | Eher nicht wichtig
+Eher wichtig | Sehr wichtig",Eher wichtig,33.98457350420507,0.3398457350420507
+GRC_2019,exklusionistisch geneigte und anti-pragmatische Populisten,Block 4: Nativismus,grandparents_born_plot,Großeltern im Land geboren,"Großeltern im Land geboren
+Überhaupt nicht wichtig | Eher nicht wichtig
+Eher wichtig | Sehr wichtig",Sehr wichtig,36.88649818055258,0.3688649818055258
+GRC_2019,exklusionistisch geneigte und anti-pragmatische Populisten,Block 4: Nativismus,grandparents_born_plot,Großeltern im Land geboren,"Großeltern im Land geboren
+Überhaupt nicht wichtig | Eher nicht wichtig
+Eher wichtig | Sehr wichtig",Überhaupt nicht wichtig,12.101286113212605,0.12101286113212605
+GRC_2019,exklusionistisch geneigte und anti-pragmatische Populisten,Block 4: Nativismus,immig_increase_crime_plot,Einwanderung erhöht Kriminalität,"Einwanderung erhöht Kriminalität
+Stimme überhaupt nicht zu | Stimme eher nicht zu | Weder noch
+Stimme eher zu | Stimme voll und ganz zu",Stimme eher nicht zu,29.83948202525253,0.2983948202525253
+GRC_2019,exklusionistisch geneigte und anti-pragmatische Populisten,Block 4: Nativismus,immig_increase_crime_plot,Einwanderung erhöht Kriminalität,"Einwanderung erhöht Kriminalität
+Stimme überhaupt nicht zu | Stimme eher nicht zu | Weder noch
+Stimme eher zu | Stimme voll und ganz zu",Stimme eher zu,28.91535430107341,0.2891535430107341
+GRC_2019,exklusionistisch geneigte und anti-pragmatische Populisten,Block 4: Nativismus,immig_increase_crime_plot,Einwanderung erhöht Kriminalität,"Einwanderung erhöht Kriminalität
+Stimme überhaupt nicht zu | Stimme eher nicht zu | Weder noch
+Stimme eher zu | Stimme voll und ganz zu",Stimme voll und ganz zu,8.622875982754248,0.08622875982754248
+GRC_2019,exklusionistisch geneigte und anti-pragmatische Populisten,Block 4: Nativismus,immig_increase_crime_plot,Einwanderung erhöht Kriminalität,"Einwanderung erhöht Kriminalität
+Stimme überhaupt nicht zu | Stimme eher nicht zu | Weder noch
+Stimme eher zu | Stimme voll und ganz zu",Stimme überhaupt nicht zu,10.330427773859693,0.10330427773859693
+GRC_2019,exklusionistisch geneigte und anti-pragmatische Populisten,Block 4: Nativismus,immig_increase_crime_plot,Einwanderung erhöht Kriminalität,"Einwanderung erhöht Kriminalität
+Stimme überhaupt nicht zu | Stimme eher nicht zu | Weder noch
+Stimme eher zu | Stimme voll und ganz zu",Weder noch,22.291859917060115,0.22291859917060117
+GRC_2019,exklusionistisch geneigte und anti-pragmatische Populisten,Block 4: Nativismus,speak_language_plot,"Landessprache sprechen, um wirklich dazuzugehören","Landessprache sprechen, um wirklich dazuzugehören
+Überhaupt nicht wichtig | Eher nicht wichtig
+Eher wichtig | Sehr wichtig",Eher nicht wichtig,13.267791578147735,0.13267791578147736
+GRC_2019,exklusionistisch geneigte und anti-pragmatische Populisten,Block 4: Nativismus,speak_language_plot,"Landessprache sprechen, um wirklich dazuzugehören","Landessprache sprechen, um wirklich dazuzugehören
+Überhaupt nicht wichtig | Eher nicht wichtig
+Eher wichtig | Sehr wichtig",Eher wichtig,31.51370557550174,0.3151370557550174
+GRC_2019,exklusionistisch geneigte und anti-pragmatische Populisten,Block 4: Nativismus,speak_language_plot,"Landessprache sprechen, um wirklich dazuzugehören","Landessprache sprechen, um wirklich dazuzugehören
+Überhaupt nicht wichtig | Eher nicht wichtig
+Eher wichtig | Sehr wichtig",Sehr wichtig,50.10765527545697,0.5010765527545697
+GRC_2019,exklusionistisch geneigte und anti-pragmatische Populisten,Block 4: Nativismus,speak_language_plot,"Landessprache sprechen, um wirklich dazuzugehören","Landessprache sprechen, um wirklich dazuzugehören
+Überhaupt nicht wichtig | Eher nicht wichtig
+Eher wichtig | Sehr wichtig",Überhaupt nicht wichtig,5.110847570893544,0.05110847570893543
+GRC_2019,populistisch geneigte Grauzone,Block 1: Politische Involviertheit und Aufmerksamkeit,internal_efficacy_rev,Interne politische Wirksamkeit,"Interne politische Wirksamkeit
+Stimme überhaupt nicht zu | Stimme eher nicht zu | Weder noch
+Stimme eher zu | Stimme voll und ganz zu",Stimme eher nicht zu,7.804064163467522,0.07804064163467521
+GRC_2019,populistisch geneigte Grauzone,Block 1: Politische Involviertheit und Aufmerksamkeit,internal_efficacy_rev,Interne politische Wirksamkeit,"Interne politische Wirksamkeit
+Stimme überhaupt nicht zu | Stimme eher nicht zu | Weder noch
+Stimme eher zu | Stimme voll und ganz zu",Stimme eher zu,49.0022088555038,0.490022088555038
+GRC_2019,populistisch geneigte Grauzone,Block 1: Politische Involviertheit und Aufmerksamkeit,internal_efficacy_rev,Interne politische Wirksamkeit,"Interne politische Wirksamkeit
+Stimme überhaupt nicht zu | Stimme eher nicht zu | Weder noch
+Stimme eher zu | Stimme voll und ganz zu",Stimme voll und ganz zu,15.89410218679962,0.1589410218679962
+GRC_2019,populistisch geneigte Grauzone,Block 1: Politische Involviertheit und Aufmerksamkeit,internal_efficacy_rev,Interne politische Wirksamkeit,"Interne politische Wirksamkeit
+Stimme überhaupt nicht zu | Stimme eher nicht zu | Weder noch
+Stimme eher zu | Stimme voll und ganz zu",Stimme überhaupt nicht zu,1.459225078441852,0.01459225078441852
+GRC_2019,populistisch geneigte Grauzone,Block 1: Politische Involviertheit und Aufmerksamkeit,internal_efficacy_rev,Interne politische Wirksamkeit,"Interne politische Wirksamkeit
+Stimme überhaupt nicht zu | Stimme eher nicht zu | Weder noch
+Stimme eher zu | Stimme voll und ganz zu",Weder noch,25.8403997157872,0.258403997157872
+GRC_2019,populistisch geneigte Grauzone,Block 1: Politische Involviertheit und Aufmerksamkeit,pol_interest_rev,Politisches Interesse,"Politisches Interesse
+Überhaupt nicht interessiert | Wenig interessiert
+Etwas interessiert | Sehr interessiert",Etwas interessiert,46.92766732884793,0.46927667328847933
+GRC_2019,populistisch geneigte Grauzone,Block 1: Politische Involviertheit und Aufmerksamkeit,pol_interest_rev,Politisches Interesse,"Politisches Interesse
+Überhaupt nicht interessiert | Wenig interessiert
+Etwas interessiert | Sehr interessiert",Sehr interessiert,26.077487476765032,0.2607748747676503
+GRC_2019,populistisch geneigte Grauzone,Block 1: Politische Involviertheit und Aufmerksamkeit,pol_interest_rev,Politisches Interesse,"Politisches Interesse
+Überhaupt nicht interessiert | Wenig interessiert
+Etwas interessiert | Sehr interessiert",Wenig interessiert,24.526844003786124,0.24526844003786125
+GRC_2019,populistisch geneigte Grauzone,Block 1: Politische Involviertheit und Aufmerksamkeit,pol_interest_rev,Politisches Interesse,"Politisches Interesse
+Überhaupt nicht interessiert | Wenig interessiert
+Etwas interessiert | Sehr interessiert",Überhaupt nicht interessiert,2.468001190600909,0.02468001190600909
+GRC_2019,populistisch geneigte Grauzone,Block 1: Politische Involviertheit und Aufmerksamkeit,pol_media_follow_rev,Politische Mediennutzung,"Politische Mediennutzung
+Überhaupt nicht | Nicht sehr aufmerksam
+Ziemlich aufmerksam | Sehr aufmerksam",Nicht sehr aufmerksam,24.09529992492563,0.24095299924925628
+GRC_2019,populistisch geneigte Grauzone,Block 1: Politische Involviertheit und Aufmerksamkeit,pol_media_follow_rev,Politische Mediennutzung,"Politische Mediennutzung
+Überhaupt nicht | Nicht sehr aufmerksam
+Ziemlich aufmerksam | Sehr aufmerksam",Sehr aufmerksam,21.04379273134585,0.2104379273134585
+GRC_2019,populistisch geneigte Grauzone,Block 1: Politische Involviertheit und Aufmerksamkeit,pol_media_follow_rev,Politische Mediennutzung,"Politische Mediennutzung
+Überhaupt nicht | Nicht sehr aufmerksam
+Ziemlich aufmerksam | Sehr aufmerksam",Ziemlich aufmerksam,51.81417979643512,0.5181417979643512
+GRC_2019,populistisch geneigte Grauzone,Block 1: Politische Involviertheit und Aufmerksamkeit,pol_media_follow_rev,Politische Mediennutzung,"Politische Mediennutzung
+Überhaupt nicht | Nicht sehr aufmerksam
+Ziemlich aufmerksam | Sehr aufmerksam",Überhaupt nicht,3.0467275472934,0.030467275472934
+GRC_2019,populistisch geneigte Grauzone,Block 2: Systembezogene Einstellungen,gov_performance_overall_rev,Bewertung der Regierungsleistung,"Bewertung der Regierungsleistung
+Sehr schlechte Arbeit | Schlechte Arbeit
+Gute Arbeit | Sehr gute Arbeit",Gute Arbeit,32.22198451058699,0.3222198451058699
+GRC_2019,populistisch geneigte Grauzone,Block 2: Systembezogene Einstellungen,gov_performance_overall_rev,Bewertung der Regierungsleistung,"Bewertung der Regierungsleistung
+Sehr schlechte Arbeit | Schlechte Arbeit
+Gute Arbeit | Sehr gute Arbeit",Schlechte Arbeit,33.00794313514481,0.33007943135144807
+GRC_2019,populistisch geneigte Grauzone,Block 2: Systembezogene Einstellungen,gov_performance_overall_rev,Bewertung der Regierungsleistung,"Bewertung der Regierungsleistung
+Sehr schlechte Arbeit | Schlechte Arbeit
+Gute Arbeit | Sehr gute Arbeit",Sehr gute Arbeit,10.325614940631903,0.10325614940631903
+GRC_2019,populistisch geneigte Grauzone,Block 2: Systembezogene Einstellungen,gov_performance_overall_rev,Bewertung der Regierungsleistung,"Bewertung der Regierungsleistung
+Sehr schlechte Arbeit | Schlechte Arbeit
+Gute Arbeit | Sehr gute Arbeit",Sehr schlechte Arbeit,24.444457413636304,0.24444457413636306
+GRC_2019,populistisch geneigte Grauzone,Block 2: Systembezogene Einstellungen,satisfaction_democracy_rev,Zufriedenheit mit der Demokratie,"Zufriedenheit mit der Demokratie
+Überhaupt nicht zufrieden | Wenig zufrieden
+Ziemlich zufrieden | Sehr zufrieden",Sehr zufrieden,0.2869395559127846,0.002869395559127846
+GRC_2019,populistisch geneigte Grauzone,Block 2: Systembezogene Einstellungen,satisfaction_democracy_rev,Zufriedenheit mit der Demokratie,"Zufriedenheit mit der Demokratie
+Überhaupt nicht zufrieden | Wenig zufrieden
+Ziemlich zufrieden | Sehr zufrieden",Wenig zufrieden,52.880412633327126,0.5288041263332712
+GRC_2019,populistisch geneigte Grauzone,Block 2: Systembezogene Einstellungen,satisfaction_democracy_rev,Zufriedenheit mit der Demokratie,"Zufriedenheit mit der Demokratie
+Überhaupt nicht zufrieden | Wenig zufrieden
+Ziemlich zufrieden | Sehr zufrieden",Ziemlich zufrieden,24.16738249327435,0.24167382493274348
+GRC_2019,populistisch geneigte Grauzone,Block 2: Systembezogene Einstellungen,satisfaction_democracy_rev,Zufriedenheit mit der Demokratie,"Zufriedenheit mit der Demokratie
+Überhaupt nicht zufrieden | Wenig zufrieden
+Ziemlich zufrieden | Sehr zufrieden",Überhaupt nicht zufrieden,22.66526531748575,0.2266526531748575
+GRC_2019,populistisch geneigte Grauzone,Block 2: Systembezogene Einstellungen,strong_leader_rules_rev,Starker Führer auch bei Regelbruch,"Starker Führer auch bei Regelbruch
+Stimme überhaupt nicht zu | Stimme eher nicht zu | Weder noch
+Stimme eher zu | Stimme voll und ganz zu",Stimme eher nicht zu,26.883538301404347,0.26883538301404347
+GRC_2019,populistisch geneigte Grauzone,Block 2: Systembezogene Einstellungen,strong_leader_rules_rev,Starker Führer auch bei Regelbruch,"Starker Führer auch bei Regelbruch
+Stimme überhaupt nicht zu | Stimme eher nicht zu | Weder noch
+Stimme eher zu | Stimme voll und ganz zu",Stimme eher zu,34.491499547511694,0.34491499547511695
+GRC_2019,populistisch geneigte Grauzone,Block 2: Systembezogene Einstellungen,strong_leader_rules_rev,Starker Führer auch bei Regelbruch,"Starker Führer auch bei Regelbruch
+Stimme überhaupt nicht zu | Stimme eher nicht zu | Weder noch
+Stimme eher zu | Stimme voll und ganz zu",Stimme voll und ganz zu,11.667828145324549,0.11667828145324549
+GRC_2019,populistisch geneigte Grauzone,Block 2: Systembezogene Einstellungen,strong_leader_rules_rev,Starker Führer auch bei Regelbruch,"Starker Führer auch bei Regelbruch
+Stimme überhaupt nicht zu | Stimme eher nicht zu | Weder noch
+Stimme eher zu | Stimme voll und ganz zu",Stimme überhaupt nicht zu,8.525550619448206,0.08525550619448205
+GRC_2019,populistisch geneigte Grauzone,Block 2: Systembezogene Einstellungen,strong_leader_rules_rev,Starker Führer auch bei Regelbruch,"Starker Führer auch bei Regelbruch
+Stimme überhaupt nicht zu | Stimme eher nicht zu | Weder noch
+Stimme eher zu | Stimme voll und ganz zu",Weder noch,18.431583386311193,0.18431583386311193
+GRC_2019,populistisch geneigte Grauzone,Block 3: Policy-Einstellungen,economy_state_rev,Einschätzung der wirtschaftlichen Lage,"Einschätzung der wirtschaftlichen Lage
+Viel schlechter geworden | Etwas schlechter geworden | Etwa gleich geblieben
+Etwas besser geworden | Viel besser geworden",Etwa gleich geblieben,34.97419722861903,0.3497419722861903
+GRC_2019,populistisch geneigte Grauzone,Block 3: Policy-Einstellungen,economy_state_rev,Einschätzung der wirtschaftlichen Lage,"Einschätzung der wirtschaftlichen Lage
+Viel schlechter geworden | Etwas schlechter geworden | Etwa gleich geblieben
+Etwas besser geworden | Viel besser geworden",Etwas besser geworden,36.00644973668865,0.3600644973668865
+GRC_2019,populistisch geneigte Grauzone,Block 3: Policy-Einstellungen,economy_state_rev,Einschätzung der wirtschaftlichen Lage,"Einschätzung der wirtschaftlichen Lage
+Viel schlechter geworden | Etwas schlechter geworden | Etwa gleich geblieben
+Etwas besser geworden | Viel besser geworden",Etwas schlechter geworden,15.081026127439662,0.15081026127439662
+GRC_2019,populistisch geneigte Grauzone,Block 3: Policy-Einstellungen,economy_state_rev,Einschätzung der wirtschaftlichen Lage,"Einschätzung der wirtschaftlichen Lage
+Viel schlechter geworden | Etwas schlechter geworden | Etwa gleich geblieben
+Etwas besser geworden | Viel besser geworden",Viel besser geworden,4.082151275874128,0.040821512758741275
+GRC_2019,populistisch geneigte Grauzone,Block 3: Policy-Einstellungen,economy_state_rev,Einschätzung der wirtschaftlichen Lage,"Einschätzung der wirtschaftlichen Lage
+Viel schlechter geworden | Etwas schlechter geworden | Etwa gleich geblieben
+Etwas besser geworden | Viel besser geworden",Viel schlechter geworden,9.856175631378537,0.09856175631378537
+GRC_2019,populistisch geneigte Grauzone,Block 3: Policy-Einstellungen,gov_decrease_income_diff_rev,Staatliche Verringerung von Einkommensunterschieden,"Staatliche Verringerung von Einkommensunterschieden
+Stimme überhaupt nicht zu | Stimme eher nicht zu | Weder noch
+Stimme eher zu | Stimme voll und ganz zu",Stimme eher nicht zu,1.598671247590392,0.015986712475903917
+GRC_2019,populistisch geneigte Grauzone,Block 3: Policy-Einstellungen,gov_decrease_income_diff_rev,Staatliche Verringerung von Einkommensunterschieden,"Staatliche Verringerung von Einkommensunterschieden
+Stimme überhaupt nicht zu | Stimme eher nicht zu | Weder noch
+Stimme eher zu | Stimme voll und ganz zu",Stimme eher zu,47.13931271917657,0.4713931271917657
+GRC_2019,populistisch geneigte Grauzone,Block 3: Policy-Einstellungen,gov_decrease_income_diff_rev,Staatliche Verringerung von Einkommensunterschieden,"Staatliche Verringerung von Einkommensunterschieden
+Stimme überhaupt nicht zu | Stimme eher nicht zu | Weder noch
+Stimme eher zu | Stimme voll und ganz zu",Stimme voll und ganz zu,43.21034548985296,0.43210345489852964
+GRC_2019,populistisch geneigte Grauzone,Block 3: Policy-Einstellungen,gov_decrease_income_diff_rev,Staatliche Verringerung von Einkommensunterschieden,"Staatliche Verringerung von Einkommensunterschieden
+Stimme überhaupt nicht zu | Stimme eher nicht zu | Weder noch
+Stimme eher zu | Stimme voll und ganz zu",Stimme überhaupt nicht zu,0.08015193871236212,8.015193871236211e-4
+GRC_2019,populistisch geneigte Grauzone,Block 3: Policy-Einstellungen,gov_decrease_income_diff_rev,Staatliche Verringerung von Einkommensunterschieden,"Staatliche Verringerung von Einkommensunterschieden
+Stimme überhaupt nicht zu | Stimme eher nicht zu | Weder noch
+Stimme eher zu | Stimme voll und ganz zu",Weder noch,7.971518604667708,0.07971518604667707
+GRC_2019,populistisch geneigte Grauzone,Block 3: Policy-Einstellungen,immig_good_econ_rev,Einwanderung als gut für die Wirtschaft,"Einwanderung als gut für die Wirtschaft
+Stimme überhaupt nicht zu | Stimme eher nicht zu | Weder noch
+Stimme eher zu | Stimme voll und ganz zu",Stimme eher nicht zu,29.44379017898122,0.2944379017898122
+GRC_2019,populistisch geneigte Grauzone,Block 3: Policy-Einstellungen,immig_good_econ_rev,Einwanderung als gut für die Wirtschaft,"Einwanderung als gut für die Wirtschaft
+Stimme überhaupt nicht zu | Stimme eher nicht zu | Weder noch
+Stimme eher zu | Stimme voll und ganz zu",Stimme eher zu,22.372232737287316,0.22372232737287318
+GRC_2019,populistisch geneigte Grauzone,Block 3: Policy-Einstellungen,immig_good_econ_rev,Einwanderung als gut für die Wirtschaft,"Einwanderung als gut für die Wirtschaft
+Stimme überhaupt nicht zu | Stimme eher nicht zu | Weder noch
+Stimme eher zu | Stimme voll und ganz zu",Stimme voll und ganz zu,3.4970406251325614,0.034970406251325616
+GRC_2019,populistisch geneigte Grauzone,Block 3: Policy-Einstellungen,immig_good_econ_rev,Einwanderung als gut für die Wirtschaft,"Einwanderung als gut für die Wirtschaft
+Stimme überhaupt nicht zu | Stimme eher nicht zu | Weder noch
+Stimme eher zu | Stimme voll und ganz zu",Stimme überhaupt nicht zu,15.207919511018968,0.1520791951101897
+GRC_2019,populistisch geneigte Grauzone,Block 3: Policy-Einstellungen,immig_good_econ_rev,Einwanderung als gut für die Wirtschaft,"Einwanderung als gut für die Wirtschaft
+Stimme überhaupt nicht zu | Stimme eher nicht zu | Weder noch
+Stimme eher zu | Stimme voll und ganz zu",Weder noch,29.47901694757993,0.29479016947579934
+GRC_2019,populistisch geneigte Grauzone,Block 4: Nativismus,grandparents_born_plot,Großeltern im Land geboren,"Großeltern im Land geboren
+Überhaupt nicht wichtig | Eher nicht wichtig
+Eher wichtig | Sehr wichtig",Eher nicht wichtig,25.79023871691771,0.2579023871691771
+GRC_2019,populistisch geneigte Grauzone,Block 4: Nativismus,grandparents_born_plot,Großeltern im Land geboren,"Großeltern im Land geboren
+Überhaupt nicht wichtig | Eher nicht wichtig
+Eher wichtig | Sehr wichtig",Eher wichtig,32.97699677988755,0.3297699677988755
+GRC_2019,populistisch geneigte Grauzone,Block 4: Nativismus,grandparents_born_plot,Großeltern im Land geboren,"Großeltern im Land geboren
+Überhaupt nicht wichtig | Eher nicht wichtig
+Eher wichtig | Sehr wichtig",Sehr wichtig,26.983752812663905,0.269837528126639
+GRC_2019,populistisch geneigte Grauzone,Block 4: Nativismus,grandparents_born_plot,Großeltern im Land geboren,"Großeltern im Land geboren
+Überhaupt nicht wichtig | Eher nicht wichtig
+Eher wichtig | Sehr wichtig",Überhaupt nicht wichtig,14.249011690530848,0.14249011690530847
+GRC_2019,populistisch geneigte Grauzone,Block 4: Nativismus,immig_increase_crime_plot,Einwanderung erhöht Kriminalität,"Einwanderung erhöht Kriminalität
+Stimme überhaupt nicht zu | Stimme eher nicht zu | Weder noch
+Stimme eher zu | Stimme voll und ganz zu",Stimme eher nicht zu,46.681926788459535,0.4668192678845953
+GRC_2019,populistisch geneigte Grauzone,Block 4: Nativismus,immig_increase_crime_plot,Einwanderung erhöht Kriminalität,"Einwanderung erhöht Kriminalität
+Stimme überhaupt nicht zu | Stimme eher nicht zu | Weder noch
+Stimme eher zu | Stimme voll und ganz zu",Stimme eher zu,16.238222353435763,0.16238222353435763
+GRC_2019,populistisch geneigte Grauzone,Block 4: Nativismus,immig_increase_crime_plot,Einwanderung erhöht Kriminalität,"Einwanderung erhöht Kriminalität
+Stimme überhaupt nicht zu | Stimme eher nicht zu | Weder noch
+Stimme eher zu | Stimme voll und ganz zu",Stimme voll und ganz zu,2.7191370514784254,0.027191370514784256
+GRC_2019,populistisch geneigte Grauzone,Block 4: Nativismus,immig_increase_crime_plot,Einwanderung erhöht Kriminalität,"Einwanderung erhöht Kriminalität
+Stimme überhaupt nicht zu | Stimme eher nicht zu | Weder noch
+Stimme eher zu | Stimme voll und ganz zu",Stimme überhaupt nicht zu,11.454562854059054,0.11454562854059053
+GRC_2019,populistisch geneigte Grauzone,Block 4: Nativismus,immig_increase_crime_plot,Einwanderung erhöht Kriminalität,"Einwanderung erhöht Kriminalität
+Stimme überhaupt nicht zu | Stimme eher nicht zu | Weder noch
+Stimme eher zu | Stimme voll und ganz zu",Weder noch,22.906150952567227,0.22906150952567225
+GRC_2019,populistisch geneigte Grauzone,Block 4: Nativismus,speak_language_plot,"Landessprache sprechen, um wirklich dazuzugehören","Landessprache sprechen, um wirklich dazuzugehören
+Überhaupt nicht wichtig | Eher nicht wichtig
+Eher wichtig | Sehr wichtig",Eher nicht wichtig,20.006429909839394,0.20006429909839393
+GRC_2019,populistisch geneigte Grauzone,Block 4: Nativismus,speak_language_plot,"Landessprache sprechen, um wirklich dazuzugehören","Landessprache sprechen, um wirklich dazuzugehören
+Überhaupt nicht wichtig | Eher nicht wichtig
+Eher wichtig | Sehr wichtig",Eher wichtig,33.189037242492866,0.33189037242492864
+GRC_2019,populistisch geneigte Grauzone,Block 4: Nativismus,speak_language_plot,"Landessprache sprechen, um wirklich dazuzugehören","Landessprache sprechen, um wirklich dazuzugehören
+Überhaupt nicht wichtig | Eher nicht wichtig
+Eher wichtig | Sehr wichtig",Sehr wichtig,40.81317151159484,0.40813171511594837
+GRC_2019,populistisch geneigte Grauzone,Block 4: Nativismus,speak_language_plot,"Landessprache sprechen, um wirklich dazuzugehören","Landessprache sprechen, um wirklich dazuzugehören
+Überhaupt nicht wichtig | Eher nicht wichtig
+Eher wichtig | Sehr wichtig",Überhaupt nicht wichtig,5.991361336072903,0.059913613360729034

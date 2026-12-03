@@ -1,0 +1,4 @@
+study,study_label,model,variance_structure,classes_total,n_complete,n_runs,n_success,n_converged,n_acceptable,selected_run_id,selected_seed,selected_BIC,selected_AIC,selected_SABIC,selected_Entropy,selected_min_class_pct,unique_BIC_values
+AUT_2017,Österreich 2017,3,Gleiche Varianzen / Gleiche Kovarianzen,4,1047,100,100,100,100,1,20262301,3429.061274374514,3310.172853313621,3352.8337839867813,0.716887613488111,8.500477554918815,1
+DEU_2021,Deutschland 2021,2,Freie Varianzen / Keine Kovarianzen,3,2748,100,100,100,100,76,20262376,6043.07685964202,5924.7042865751755,5979.530333781429,0.6607941895533498,21.797671033478892,100
+GRC_2019,Griechenland 2019,2,Freie Varianzen / Keine Kovarianzen,3,1108,100,100,100,100,1,20262301,2687.0209558871657,2586.814718541021,2623.49594782019,0.7211178867587893,15.162454873646208,1
