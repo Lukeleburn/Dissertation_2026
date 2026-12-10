@@ -1,4 +1,4 @@
-"""Erstellt das Tabellenheft und die 26 CSV-Dateien aus der vorbereiteten Laufkopie."""
+"""Erstellt das Tabellenheft und die 27 CSV-Dateien aus der vorbereiteten Laufkopie."""
 import json
 import os
 from pathlib import Path
@@ -44,8 +44,8 @@ def main():
         markdown = json.loads(cache.read_text())["result"]["markdown"]
         pattern = r"^:{3,} \{#(tbl-[-\w]+) [^\n]*\n.*?^:{3,}[ \t]*$"
         blocks = {match[1]: match[0] for match in re.finditer(pattern, markdown, re.MULTILINE | re.DOTALL)}
-        if len(blocks) != 26 or set(blocks) != {file.stem for file in csv_dir.glob("*.csv")}:
-            raise RuntimeError("Die erwarteten 26 Tabellen wurden nicht vollständig erstellt.")
+        if len(blocks) != 27 or set(blocks) != {file.stem for file in csv_dir.glob("*.csv")}:
+            raise RuntimeError("Die erwarteten 27 Tabellen wurden nicht vollständig erstellt.")
         (products / "tabellensatz.json").write_text(json.dumps(blocks, ensure_ascii=False, indent=2) + "\n")
         (stage / "tabellen.pdf").replace(products / "Drucktabellen.pdf")
         target.mkdir(parents=True, exist_ok=True)
@@ -54,7 +54,7 @@ def main():
             file.replace(target / "csv" / file.name)
         for name in ("tabellensatz.json", "Drucktabellen.pdf"):
             (products / name).replace(target / name)
-        print(f"26 Tabellen als PDF und CSV unter {target}")
+        print(f"27 Tabellen als PDF und CSV unter {target}")
 
 
 if __name__ == "__main__":

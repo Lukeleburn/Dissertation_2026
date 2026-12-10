@@ -2,6 +2,7 @@
 # Beschreibungen derselben, ungewichtet geschätzten Profile.
 rq2_profildaten <- function() {
   verzeichnis <- here::here("outputs", "tables", "tidylpa_scaled_midpoint", "plots")
+  landeskuerzel <- c(AUT_2017 = "AT", GRC_2019 = "GR", DEU_2021 = "DE")
 
   purrr::map_dfr(names(rq1_laender), function(studie) {
     lesen <- function(gewichtung) {
@@ -25,14 +26,12 @@ rq2_profildaten <- function() {
       dplyr::arrange(lpa_class) |>
       dplyr::mutate(
         Land = unname(rq1_laender[[studie]]),
-        Profil = dplyr::recode(class_label,
-          "exklusionistisch neigende Populisten" = "exklusionistisch geneigte Populisten")
+        Profil = paste0(landeskuerzel[[studie]], lpa_class)
       )
   })
 }
 
-render_rq2_profilanteile <- function() {
-  daten <- rq2_profildaten()
+render_rq2_profilanteile <- function(daten = rq2_profildaten()) {
   tab <- dplyr::transmute(
     daten, Land, Profil, N = as.integer(n),
     Ungewichtet = rq1_zahl(pct_u, 1), Gewichtet = rq1_zahl(pct_g, 1),
@@ -40,20 +39,19 @@ render_rq2_profilanteile <- function() {
   )
   rq1_vergleichstabelle(
     tab, titel = c("Land", "Profil", "N", "Ungewichtet", "Gewichtet", "in PP"),
-    breite = c(2.95, 5.10, 1.15, 1.85, 1.57, 1.40), links = 1:2,
+    breite = c(3.35, 1.35, 1.55, 2.50, 2.53, 2.73), links = 1:2,
     gruppen = c(" " = 3, "Anteil (%)" = 2, "Differenz" = 1),
     absatz = rep(FALSE, nrow(tab)), landlinie = !duplicated(tab$Land, fromLast = TRUE),
-    hinweis = paste(
+    hinweis = c(profilzuordnung_je_land(daten$Land, daten$Profil, daten$class_label), paste(
       "N bezeichnet die Zahl der Befragten, die dem jeweiligen Profil in der ungewichteten",
       "LPA modal zugeordnet wurden. Die Anteile beziehen sich auf die Befragten des jeweiligen Landes.",
       "Die Differenz in Prozentpunkten (PP) ergibt sich aus dem demografisch gewichteten",
       "abzüglich des ungewichteten Anteils."
-    )
+    ))
   )
 }
 
-render_rq2_profilwerte <- function() {
-  daten <- rq2_profildaten()
+render_rq2_profilwerte <- function(daten = rq2_profildaten()) {
   tab <- dplyr::select(daten, Land, Profil)
   for (dimension in c("POP", "PRG", "EXCL")) {
     for (gewichtung in c("u", "g")) {
@@ -64,15 +62,15 @@ render_rq2_profilwerte <- function() {
   }
   rq1_vergleichstabelle(
     tab, titel = c("Land", "Profil", rep(c("Ungew.", "Gew."), 3)),
-    breite = c(2.12, 3.45, rep(1.34, 6)), links = 1:2,
+    breite = c(3.0, 1.02, rep(1.60, 6)), links = 1:2,
     gruppen = c(" " = 2, "POPU / AE" = 2, "PRG / MPRG" = 2, "EXCL" = 2),
     absatz = rep(FALSE, nrow(tab)), landlinie = !duplicated(tab$Land, fromLast = TRUE),
-    hinweis = paste(
+    hinweis = c(profilzuordnung_je_land(daten$Land, daten$Profil, daten$class_label), paste(
       "Angegeben sind Mittelwerte und in Klammern die Standardabweichungen",
       "der modalen Profilgruppen, jeweils ungewichtet und demografisch gewichtet.",
       "In Griechenland und Deutschland stehen POPU und PRG für die populistische und die",
       "pragmatische Dimension, in Österreich AE und MPRG für die anti-elitäre und die",
       "minimal-pragmatische Dimension. EXCL bezeichnet in allen drei Ländern die exklusionistische Dimension."
-    )
+    ))
   )
 }

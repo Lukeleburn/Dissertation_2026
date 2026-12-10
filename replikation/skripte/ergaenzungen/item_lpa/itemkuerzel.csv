@@ -1,0 +1,15 @@
+"kuerzel","item","dimension","hoher_skalenwert","in_oesterreich"
+"EXCL1","majority_over_minority_rev","Exklusionistisch","Mehrheitswille soll Vorrang vor Minderheitenrechten haben",TRUE
+"EXCL2","minorities_adapt_rev","Exklusionistisch","Minderheiten sollen sich nationalen Gepflogenheiten anpassen",TRUE
+"EXCL3","follow_customs_rev","Exklusionistisch","Für nationale Zugehörigkeit ist es wichtig, den Bräuchen zu folgen",TRUE
+"EXCL4","immig_harm_culture_rev","Exklusionistisch","Zuwanderung schadet der nationalen Kultur",TRUE
+"EXCL5","born_country_rev","Exklusionistisch","Für nationale Zugehörigkeit ist es wichtig, im Land geboren zu sein",TRUE
+"POPU1","people_make_policy_rev","Populistisch","Das Volk soll die Politik direkt bestimmen",FALSE
+"POPU2","pol_no_care_rev","Populistisch","Politiker kümmern sich nicht um die Menschen",TRUE
+"POPU3","pol_for_rich_rev","Populistisch","Politiker dienen nur Reichen und Mächtigen",TRUE
+"POPU4","corruption_widespread_rev","Populistisch","Politische Korruption ist weit verbreitet",TRUE
+"POPU5","pol_main_problem_rev","Populistisch","Politiker sind das Hauptproblem",TRUE
+"PRG1","comp_sellout","Pragmatisch","Kompromisse sind kein Verrat an eigenen Prinzipien",FALSE
+"PRG2","power_makes_difference","Pragmatisch","Es macht einen Unterschied, wer politische Macht ausübt",TRUE
+"PRG3","voting_makes_difference","Pragmatisch","Es macht einen Unterschied, wen man wählt",TRUE
+"PRG4","pol_trustworthy_rev","Pragmatisch","Die meisten Politiker sind vertrauenswürdig",FALSE

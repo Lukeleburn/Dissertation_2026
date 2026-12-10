@@ -13,6 +13,7 @@
 #   01.17                 Profildimensionen länderübergreifend vergleichen (beide Wege)
 #   kontext-01            Profilgrafiken für Kapitel 8 (beide Wege)
 #   kontext-02            Ergänzende LPA-Grafiken (beide Wege)
+#   rq2-item-lpa           Konstrukt- und Einzelitem-LPA vergleichen (Archiv)
 #
 # Gesamten Baustein in der Laufkopie starten: Rscript --vanilla skripte/04_RQ2_Demokratieprofile.R
 # Einzelnen Abschnitt starten, z. B.: python3 replikation.py schritt 01.12
@@ -6929,6 +6930,13 @@ for (study in studies) {
 }
 
 message("Alle RQ2-Anhangsplots wurden aus den gespeicherten Tabellen aktualisiert.")
+# @ende
+
+# rq2-item-lpa  Konstrukt- und Einzelitem-LPA vergleichen ----
+# @schritt rq2-item-lpa
+status <- system2(file.path(R.home("bin"), "Rscript"),
+                  c("--vanilla", "skripte/ergaenzungen/item_lpa/erstellen.R", "--stabilitaet"))
+if (status != 0L) stop("Konstrukt- und Einzelitem-LPA vergleichen fehlgeschlagen (Status ", status, ").", call. = FALSE)
 # @ende
 
 

@@ -1,0 +1,5 @@
+"schritt","quelle","mclust_code","komponente","item","summe_zugehoerigkeitsgewichte","mittel","varianz"
+1,"mclust",1,2,"POPU4",270,0.935802469135803,0.0386770309404052
+2,"mclust",1,2,"POPU4",280.287174368082,0.970868004814743,0.0185726611929119
+3,"mclust",1,2,"POPU4",277.297563242153,0.999404808504634,0.000396440077327563
+4,"M-Schritt aus vorherigen Posterioren",-3,2,"POPU4",350.549774581631,1,1.14032953371131e-241

@@ -20,7 +20,9 @@ lpa-archiv	ja	–	skripte/04_RQ2_Demokratieprofile.R	Gespeicherte LPA-Fits und Z
 01.17	ja	ja	skripte/04_RQ2_Demokratieprofile.R	Die Profildimensionen länderübergreifend vergleichen	rq2
 kontext-01	ja	ja	skripte/04_RQ2_Demokratieprofile.R	Profilgrafiken und Ländervergleich für Kapitel 8 aus den RQ2-Ergebnistabellen setzen	rq2
 kontext-02	ja	ja	skripte/04_RQ2_Demokratieprofile.R	LPA-Diagnostik und ergänzende Profilgrafiken aus den RQ2-Ergebnistabellen setzen	rq2
+rq2-item-lpa	ja	–	skripte/04_RQ2_Demokratieprofile.R	Konstrukt- und Einzelitem-LPA vergleichen	rq2
 rq3-01	ja	ja	skripte/05_RQ3_Profile_und_externe_Variablen.R	LPA-Zuordnungen über die Befragten-ID mit den operationalisierten Daten verbinden. Erwerbsstatus, Einkommen, Parteien und Polarisierungsmaße vorbereiten.	rq3
+rq3-profilverteilung	ja	–	skripte/05_RQ3_Profile_und_externe_Variablen.R	Soziodemografische Verteilungen innerhalb der modal zugeordneten Profile berechnen	rq3
 rq3-02	ja	ja	skripte/05_RQ3_Profile_und_externe_Variablen.R	Verfügbarkeit und Verteilungen der Regressionsvariablen dokumentieren.	rq3
 rq3-03-bundles-neu	–	ja	skripte/05_RQ3_Profile_und_externe_Variablen.R	Nur im Neuschätzungsweg die neuen Fits, Fallreihenfolge und Zuordnungen prüfen und zugehörige Messmodell-Bundles erzeugen.	rq3
 lpa-abgleich	–	ja	skripte/05_RQ3_Profile_und_externe_Variablen.R	Neue LPA-Lösungen nach Profil- und ID-Abgleich mit den archivierten Fits und Messparametern vergleichen.	rq3
@@ -56,4 +58,4 @@ grafik-vdem-druck	ja	–	skripte/06_Kontextanalysen_und_Abbildungen.R	Die drei V
 grafik-kontext	ja	–	ablauf/kontextgrafiken_uebernehmen.py	Druckfertige Kontextgrafiken aus der Parteianalyse an die vier Manuskriptpfade übernehmen.	kontext
 grafik-online	ja	–	ablauf/online_grafiken.R	Die Online-Grafiken zu Profilen, Parteibewertungen und Parteikontrasten im jeweiligen Publikationslayout aus den aktuellen Ergebnistabellen zeichnen.	online
 online-pdf	ja	–	online_anhang/online_pdf_erstellen.py	Aktuellen Online-Anhang S1–S58 aus den Replikationsausgaben erzeugen.	online
-drucktabellen	ja	–	drucktabellen/erstellen.py	Alle 26 Tabellen der Druckfassung als PDF und einzelne CSV-Dateien ausgeben.	druck
+drucktabellen	ja	–	drucktabellen/erstellen.py	Alle 27 Tabellen der Druckfassung als PDF und einzelne CSV-Dateien ausgeben.	druck

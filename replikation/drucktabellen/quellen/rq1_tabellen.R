@@ -14,13 +14,26 @@ rq1_zahl <- function(x, stellen = 3L) {
   formatC(x, format = "f", digits = stellen, decimal.mark = ",")
 }
 
+profilzuordnung_je_land <- function(land, kuerzel, bezeichnung) {
+  vapply(unique(land), function(id) {
+    auswahl <- land == id
+    eintraege <- paste(kuerzel[auswahl], bezeichnung[auswahl], sep = "\u00a0")
+    paste0(paste(eintraege, collapse = " · "), ".")
+  }, character(1), USE.NAMES = FALSE)
+}
+
+tabellenhinweis_latex <- function(absaetze) {
+  paste(kableExtra::cell_spec(absaetze, format = "latex", escape = TRUE),
+        collapse = "\\par\\vspace{2pt}\n")
+}
+
 # Über Seiten hinweg bleiben Land sowie Spalten- und Gruppenüberschriften lesbar.
 rq1_vergleichstabelle <- function(dat, titel, breite, links, hinweis, absatz,
                                   gruppen = NULL, primaer = NULL, kreuz = NULL, landlinie = NULL) {
   numerisch <- setdiff(seq_along(dat), links)
   if (is_word_output()) {
     tab <- word_table(dat, widths = breite / 2.54, left_columns = links,
-                      font_size = 9, note = hinweis)
+                      font_size = 9, note = paste(hinweis, collapse = "\n"))
     tab <- flextable::set_header_labels(tab, values = stats::setNames(titel, names(dat)))
     if (!is.null(gruppen)) {
       tab <- flextable::add_header_row(tab, values = names(gruppen), colwidths = unname(gruppen))
@@ -52,7 +65,7 @@ rq1_vergleichstabelle <- function(dat, titel, breite, links, hinweis, absatz,
     }
     return(knitr::asis_output(paste(c(
       druck_kable(dat, format = "pipe", col.names = titel, align = align, escape = FALSE),
-      "", hinweis
+      "", paste(hinweis, collapse = "\n\n")
     ), collapse = "\n")))
   }
 
@@ -80,7 +93,7 @@ rq1_vergleichstabelle <- function(dat, titel, breite, links, hinweis, absatz,
   fuss <- paste0(
     "\\multicolumn{", ncol(dat),
     "}{@{}p{\\linewidth}@{}}{\\raggedright\\footnotesize\\vspace{2pt}",
-    kableExtra::cell_spec(hinweis, format = "latex", escape = TRUE), "}\\\\\n\\endlastfoot"
+    tabellenhinweis_latex(hinweis), "}\\\\\n\\endlastfoot"
   )
   tab <- sub("\\endlastfoot", fuss, as.character(tab), fixed = TRUE)
   knitr::asis_output(paste0("\\begingroup\n\\setstretch{1}\\setlength{\\tabcolsep}{3pt}\n",

@@ -1,6 +1,6 @@
 # Die vielen Gesichter der Demokratie
 
-Online-Anhang und Replikationsmaterialien zur Dissertation von Lukas Brenner. Untersucht werden Demokratievorstellungen in Österreich (2017), Griechenland (2019) und Deutschland (2021). Die Materialien gehören zur Druckfassung vom **3. Dezember 2026**.
+Online-Anhang und Replikationsmaterialien zur Dissertation von Lukas Brenner. Untersucht werden Demokratievorstellungen in Österreich (2017), Griechenland (2019) und Deutschland (2021). Die [Version 1.0](https://github.com/Lukeleburn/Dissertation_2026/releases/tag/v1.0) dokumentiert den Stand vom 3. Dezember 2026. Am 10. Dezember kamen zwei Auswertungen für den Druckanhang hinzu.
 
 **[Online-Anhang als PDF öffnen](online-anhang/Online-Anhang_Die-vielen-Gesichter-der-Demokratie.pdf)** · [PDF herunterladen](online-anhang/Online-Anhang_Die-vielen-Gesichter-der-Demokratie.pdf?raw=true)
 
@@ -16,7 +16,9 @@ Die S-Nummern entsprechen den Verweisen im Buch. Das verlinkte Inhaltsverzeichni
 
 ## Tabellen und Ergebnisse nachschlagen
 
-Alle 26 Tabellen der Druckfassung liegen mit ihren Anmerkungen in einem separaten Heft vor. Für die Weiterverwendung gibt es zu jeder Tabelle eine CSV-Datei. Die Ergebnisübersicht führt auch zu den Daten des Online-Anhangs. [Tabellenheft als PDF](ergebnisse/drucktabellen/Drucktabellen.pdf) · [Ergebnisdateien und Tabellenverzeichnis](ergebnisse/README.md)
+Alle 27 Tabellen der Druckfassung liegen mit ihren Anmerkungen in einem separaten Heft vor. Für die Weiterverwendung gibt es zu jeder Tabelle eine CSV-Datei. Die Ergebnisübersicht führt auch zu den Daten des Online-Anhangs. [Tabellenheft als PDF](ergebnisse/drucktabellen/Drucktabellen.pdf) · [Ergebnisdateien und Tabellenverzeichnis](ergebnisse/README.md)
+
+Der [Vergleich von Konstrukt- und Einzelitem-LPA](ergebnisse/anhang/item_lpa/) enthält die Informationskriterien und die Profildarstellungen für Österreich, Griechenland und Deutschland (A.2.5). [Tabelle A.8](ergebnisse/anhang/soziodemografie/tabelle.md) und die [zugehörige CSV](ergebnisse/anhang/soziodemografie/profilwerte_gesamt.csv) zeigen, wie sich die soziodemografischen Merkmale innerhalb der Profile verteilen. [Replikationsschritte](replikation/README.md#ergänzungen-zum-druckanhang-vom-10-dezember-2026)
 
 Für die 45 Hauptmodelle in Kapitel 9 sind Schätzungen und Intervallgrenzen den Ergebnissen des modalen Verfahrens gegenübergestellt. Die Spalte `unit` nennt die jeweilige Maßeinheit. [Ergebnisse zu RQ3 als CSV](replikation/referenz/ergebnisse/alle_schaetzungen.csv)
 

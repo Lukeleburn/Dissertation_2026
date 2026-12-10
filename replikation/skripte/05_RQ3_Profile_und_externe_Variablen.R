@@ -5,6 +5,7 @@
 #
 # Abschnitte in Ausführungsreihenfolge
 #   rq3-01                Regressionsdaten aus Befragung und Profilzuordnungen bilden (beide Wege)
+#   rq3-profilverteilung   Soziodemografische Verteilungen innerhalb der modal zugeordneten Profile berechnen (Archiv)
 #   rq3-02                Regressionsvariablen und Fallzahlen prüfen (beide Wege)
 #   rq3-03-bundles-neu    Neu geschätzte Messmodelle und Zuordnungen zusammenführen (Neuschätzung)
 #   lpa-abgleich          Neue LPA-Lösungen mit der Referenz vergleichen (Neuschätzung)
@@ -2084,6 +2085,13 @@ for (v in outcome_vars_all) {
 cat("\n============================================================\n")
 cat("\nDer gemeinsame Datensatz kann nun von allen Regressionsskripten eingelesen werden.\n")
 cat("============================================================\n")
+# @ende
+
+# rq3-profilverteilung  Soziodemografische Verteilungen innerhalb der modal zugeordneten Profile berechnen ----
+# @schritt rq3-profilverteilung
+status <- system2(file.path(R.home("bin"), "Rscript"),
+                  c("--vanilla", "skripte/ergaenzungen/soziodemografie/tabelle.R"))
+if (status != 0L) stop("Soziodemografische Verteilungen innerhalb der modal zugeordneten Profile berechnen fehlgeschlagen (Status ", status, ").", call. = FALSE)
 # @ende
 
 # rq3-02  Regressionsvariablen und Fallzahlen prüfen ----

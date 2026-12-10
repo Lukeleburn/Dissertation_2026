@@ -358,6 +358,7 @@ render_rq1_popvarianten()
 ```{r}
 #| label: tbl-rq2-profilanteile
 #| tbl-cap: "Ungewichtete und demografisch gewichtete Profilanteile nach Land"
+#| tbl-scap: "Ungewichtete und demografisch gewichtete Profilanteile nach Land"
 #| results: asis
 
 render_rq2_profilanteile()
@@ -366,9 +367,20 @@ render_rq2_profilanteile()
 ```{r}
 #| label: tbl-rq2-profilwerte
 #| tbl-cap: "Mittelwerte und Standardabweichungen der Demokratiedimensionen nach Land, Profil und Gewichtung"
+#| tbl-scap: "Mittelwerte und Standardabweichungen der Demokratiedimensionen nach Land, Profil und Gewichtung"
 #| results: asis
 
 render_rq2_profilwerte()
+```
+
+```{r}
+#| label: tbl-rq3-sozdem-modal
+#| tbl-cap: "Soziodemografische Zusammensetzung der Demokratieprofile"
+#| tbl-scap: "Soziodemografische Zusammensetzung der Demokratieprofile"
+#| results: asis
+
+source(here::here("drucktabellen", "quellen", "rq3_profilbeschreibung.R"), local = TRUE)
+render_rq3_soziodemografie(here::here("outputs", "ergaenzungen", "soziodemografie", "profilwerte_gesamt.csv"))
 ```
 
 ```{r}

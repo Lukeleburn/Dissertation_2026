@@ -2,6 +2,18 @@
 
 Der **Archivlauf** reproduziert die Berechnungen für die Druckfassung vom 3. Dezember 2026. Die Tabellen und ausgewählten Ergebnisdaten lassen sich auch direkt einsehen. [Materialübersicht](../README.md) · [Ergebnisdateien](../ergebnisse/README.md)
 
+## Ergänzungen zum Druckanhang vom 10. Dezember 2026
+
+Im Archivlauf berechnet der RQ2-Schritt `rq2-item-lpa` für alle drei Länder die Einzelitemmodelle und vergleicht sie mit den Konstruktprofilen aus Kapitel 8. Der RQ3-Schritt `rq3-profilverteilung` erstellt Tabelle A.8 mit der soziodemografischen Zusammensetzung dieser Profile. Beide Schritte sind Teil des Gesamtlaufs. In einer bereits vorbereiteten Archiv-Laufkopie mit den Ergebnissen der vorgelagerten Analysen können sie auch einzeln ausgeführt werden.
+
+```sh
+python3 replikation.py schritt rq2-item-lpa
+python3 replikation.py schritt rq3-profilverteilung
+python3 replikation.py schritt drucktabellen
+```
+
+Die Einzelschritte und ihre Eingaben sind bei den [Skripten zum Modellvergleich](skripte/ergaenzungen/item_lpa/) und zur [soziodemografischen Verteilung](skripte/ergaenzungen/soziodemografie/) dokumentiert. Die Prüfberichte mit Datum vom 3. Dezember beziehen sich auf Version 1.0.
+
 ## Umgebung einrichten
 
 Geprüft wurde unter macOS auf Apple Silicon mit R 4.5.2, Accelerate-BLAS und Python 3.12.16. Paketversionen, numerische Bibliotheken und Schriften können sich auf Schätzung und Grafikausgabe auswirken. Die beiden Sprachumgebungen sollten während eines Laufs gleich bleiben. Der Tabellensatz benötigt Quarto mit knitr, XeLaTeX und TeX Gyre Pagella. Für die Druckgrafiken werden außerdem Ghostscript und `pdfcrop` benötigt. [R-Pakete und Versionen](ablauf/R_paketversionen.tsv) · [Python-Pakete und Versionen](ablauf/requirements.txt)
@@ -62,7 +74,7 @@ python3 datenbezug/beziehen.py --gruppe cses
 python3 replikation.py gesamt
 ```
 
-## Woran lässt sich ein Lauf prüfen?
+## Prüfstand der Version 1.0 vom 3. Dezember 2026
 
 | Gegenstand | Vergleich mit der Druckfassung |
 |---|---|
