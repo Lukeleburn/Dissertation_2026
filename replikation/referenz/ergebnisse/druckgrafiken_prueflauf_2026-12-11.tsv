@@ -1,0 +1,8 @@
+Abbildung	PDF_Seite	Kennung	Befund	Byteidentische_PNG	Pixel_identisch	Vektorbefehle_identisch	Text_identisch	Groesse_Lauf	Laufdatei_SHA256	Laufpfad
+6	88	fig-rile-aut	Vektorbefehle, Text und Rasterung identisch		True	True	True	495×276 pt	b3b89b89276e92b25ab4fa5a1a9226527f8c8d16aa6e478c8ceef8bfed84908d	figures/manuscript/freigegeben/fig-rile-aut.pdf
+8	94	fig-rile-grc	Vektorbefehle, Text und Rasterung identisch		True	True	True	495×276 pt	f8e6d4ba0092514c2ac0392f9f37b5c34b7e9a23d6cc27556748597b4db7df32	figures/manuscript/freigegeben/fig-rile-grc.pdf
+10	102	fig-rile-ger	Vektorbefehle, Text und Rasterung identisch		True	True	True	495×276 pt	fd6b16d914e01cbe4c61f14dbc164152c0c630ae1b94ee3569225f197e0b2550	figures/manuscript/freigegeben/fig-rile-ger.pdf
+18	160	fig-profilmw-vgl	PNG byte- und im Buch pixelidentisch	True	True			4800×2430 px	53538b8cf4101a7ef746d70405c9c8ea680c3c61d5ee820e68ec180dfe32f49b	figures/manuscript/freigegeben/fig-profilmw-vgl.png
+22	174	fig-reg-ap-deu	Vektorbefehle, Text und Rasterung identisch		True	True	True	628×541 pt	402c0d1ca10412965de87a1907038517140b96339348bfea788db66ba695567c	figures/manuscript/freigegeben/fig-reg-ap-deu.pdf
+26	183	fig-reg-ap-aut	Vektorbefehle, Text und Rasterung identisch		True	True	True	628×607 pt	b8caeaa16124cde713687a3046930f61b609499b8e4595c11b844cf2c2286373	figures/manuscript/freigegeben/fig-reg-ap-aut.pdf
+30	192	fig-reg-ap-grc	Vektorbefehle, Text und Rasterung identisch		True	True	True	628×553 pt	c8ddd249030f49e43d99975289ae931486c8d2fc9cea1eeb158d7972d667a865	figures/manuscript/freigegeben/fig-reg-ap-grc.pdf

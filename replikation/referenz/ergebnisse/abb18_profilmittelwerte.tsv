@@ -1,0 +1,11 @@
+study	lpa_class	class_label	pct	AE_mean	MPRG_mean	EXCL_mean	POP_mean	PRG_mean
+AUT_2017	1	exklusionistisch und anti-elitär geneigte Grauzone	15.6	0.272	-0.233	0.214	NA	NA
+AUT_2017	2	anti-anti-elitäre Minimalpragmatiker	37.3	-0.466	0.848	-0.12	NA	NA
+AUT_2017	3	anti-exklusionistische Minimalpragmatiker	8.5	0.337	0.879	-0.418	NA	NA
+AUT_2017	4	anti-elitäre und exklusionistische Minimalpragmatiker	38.6	0.389	0.829	0.439	NA	NA
+DEU_2021	1	anti-populistische Pragmatiker	27.5	NA	NA	-0.199	-0.44	0.593
+DEU_2021	2	exklusionistisch neigende Populisten	21.8	NA	NA	0.26	0.502	-0.207
+DEU_2021	3	pragmatisch geneigte Grauzone	50.7	NA	NA	0.009	0.053	0.247
+GRC_2019	1	Pragmatisten	15.2	NA	NA	0.121	-0.192	0.547
+GRC_2019	2	populistisch geneigte Grauzone	65.2	NA	NA	0.072	0.366	0.125
+GRC_2019	3	exklusionistisch geneigte und anti-pragmatische Populisten	19.7	NA	NA	0.259	0.704	-0.521

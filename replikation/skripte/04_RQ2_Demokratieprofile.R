@@ -5695,79 +5695,12 @@ if (!mode %in% c("variants", "final", "labels-deu")) {
   stop("Modus muss 'variants', 'final' oder 'labels-deu' sein.", call. = FALSE)
 }
 
-studies <- c("AUT_2017", "DEU_2021", "GRC_2019")
-
-study_name_map <- c(
-  AUT_2017 = "Österreich 2017",
-  DEU_2021 = "Deutschland 2021",
-  GRC_2019 = "Griechenland 2019"
-)
+source("ablauf/druckgrafiken/abb18_profilvergleich.R", local = TRUE)
 
 model_labels <- c(
   AUT_2017 = "gleiche Varianzen, gleiche Kovarianzen",
   DEU_2021 = "freie Varianzen, keine Kovarianzen",
   GRC_2019 = "freie Varianzen, keine Kovarianzen"
-)
-
-study_config <- list(
-  AUT_2017 = list(
-    short = c("AE", "MPRG", "EXCL"),
-    top = c(
-      "Anti-elitäre\nDemokratie",
-      "Minimal-\npragmatische\nDemokratie",
-      "Exklusionistische\nDemokratie"
-    ),
-    bottom = c(
-      "Anti-anti-\nelitär",
-      "Anti-minimal-\npragmatisch",
-      "Anti-\nexklusionistisch"
-    ),
-    salient = 3,
-    salient_fill = "#E69F00"
-  ),
-  DEU_2021 = list(
-    short = c("POP", "PRG", "EXCL"),
-    top = c(
-      "Populistische\nDemokratie",
-      "Pragmatische\nDemokratie",
-      "Exklusionistische\nDemokratie"
-    ),
-    bottom = c(
-      "Anti-\npopulistisch",
-      "Anti-\npragmatisch",
-      "Anti-\nexklusionistisch"
-    ),
-    salient = 2,
-    salient_fill = "#009E73"
-  ),
-  GRC_2019 = list(
-    short = c("POP", "PRG", "EXCL"),
-    top = c(
-      "Populistische\nDemokratie",
-      "Pragmatische\nDemokratie",
-      "Exklusionistische\nDemokratie"
-    ),
-    bottom = c(
-      "Anti-\npopulistisch",
-      "Anti-\npragmatisch",
-      "Anti-\nexklusionistisch"
-    ),
-    salient = 1,
-    salient_fill = "#CC79A7"
-  )
-)
-
-class_colors <- c(
-  "exklusionistisch und anti-elitär geneigte Grauzone" = "#999999",
-  "anti-anti-elitäre Minimalpragmatiker" = "#56B4E9",
-  "anti-exklusionistische Minimalpragmatiker" = "#0072B2",
-  "anti-elitäre und exklusionistische Minimalpragmatiker" = "#E69F00",
-  "anti-populistische Pragmatiker" = "#009E73",
-  "exklusionistisch geneigte Populisten" = "#D55E00",
-  "pragmatisch geneigte Grauzone" = "#999999",
-  "Pragmatisten" = "#009E73",
-  "populistisch geneigte Grauzone" = "#999999",
-  "exklusionistisch geneigte und anti-pragmatische Populisten" = "#E69F00"
 )
 
 table_dir <- here(
@@ -5783,16 +5716,6 @@ preview_dir <- here(
 )
 
 dir.create(preview_dir, recursive = TRUE, showWarnings = FALSE)
-
-# Redaktionelle Bezeichnung nur für die Darstellung vereinheitlichen.
-# Gespeicherte Tabellen, Modelle und Klassenzuordnungen bleiben unverändert.
-display_profile_label <- function(x) {
-  stringr::str_replace_all(
-    x,
-    fixed("exklusionistisch neigende Populisten"),
-    "exklusionistisch geneigte Populisten"
-  )
-}
 
 read_summary <- function(study) {
   readr::read_csv(
@@ -5810,35 +5733,9 @@ read_assignment <- function(study) {
     mutate(lpa_class_label = display_profile_label(lpa_class_label))
 }
 
-palette_for <- function(means) {
-  labels <- means |> arrange(lpa_class) |> pull(class_label)
-  setNames(unname(class_colors[labels]), labels)
-}
-
 wrap_profiles <- function(x, study) {
   width <- if (study == "AUT_2017") 18 else 24
   stringr::str_wrap(x, width = width)
-}
-
-profile_long <- function(study, means) {
-  cfg <- study_config[[study]]
-
-  means |>
-    select(lpa_class, class_label, ends_with("_mean")) |>
-    pivot_longer(
-      cols = ends_with("_mean"),
-      names_to = "dimension",
-      values_to = "mean_value"
-    ) |>
-    mutate(
-      dimension = str_remove(dimension, "_mean"),
-      axis_id = match(dimension, cfg$short),
-      axis_label = factor(axis_id, levels = 1:3, labels = cfg$bottom),
-      class_label = factor(
-        class_label,
-        levels = means |> arrange(lpa_class) |> pull(class_label)
-      )
-    )
 }
 
 make_profile_panel <- function(study, means, line_width, point_size) {
@@ -6122,134 +6019,6 @@ make_uncertainty <- function(study) {
     )
 }
 
-make_cross_case <- function(line_width, point_size) {
-  all_means <- map_dfr(studies, read_summary)
-
-  make_panel <- function(study) {
-    means <- all_means |> filter(.data$study == .env$study)
-    cfg <- study_config[[study]]
-    pal <- palette_for(means)
-
-    dat <- profile_long(study, means) |>
-      left_join(
-        means |> select(lpa_class, pct),
-        by = "lpa_class"
-      ) |>
-      mutate(profile_label_plot = paste0(
-        stringr::str_wrap(as.character(class_label), width = 38), " (",
-        formatC(
-          pct,
-          format = "f",
-          digits = 1,
-          decimal.mark = ","
-        ),
-        " %)"
-      ))
-
-    pal_plot <- dat |>
-      distinct(profile_label_plot, class_label) |>
-      transmute(
-        profile_label_plot,
-        colour = unname(pal[as.character(class_label)])
-      ) |>
-      tibble::deframe()
-
-    rect <- tibble(
-      xmin = cfg$salient - 0.45,
-      xmax = cfg$salient + 0.45,
-      ymin = -1,
-      ymax = 1
-    )
-
-    ggplot(dat, aes(x = axis_id, y = mean_value)) +
-      geom_rect(
-        data = rect,
-        aes(xmin = xmin, xmax = xmax, ymin = ymin, ymax = ymax),
-        inherit.aes = FALSE,
-        fill = cfg$salient_fill,
-        alpha = 0.13
-      ) +
-      geom_hline(yintercept = 0, linewidth = 0.55, colour = "grey35") +
-      geom_line(
-        aes(group = lpa_class, colour = profile_label_plot),
-        linewidth = line_width,
-        lineend = "round"
-      ) +
-      geom_point(
-        aes(colour = profile_label_plot, size = pct),
-        alpha = 0.98
-      ) +
-      scale_colour_manual(values = pal_plot, drop = FALSE) +
-      scale_size_continuous(range = c(point_size - 1.5, point_size + 2.5)) +
-      scale_x_continuous(
-        breaks = 1:3,
-        labels = str_replace_all(cfg$top, "Demokratie", "Dimension"),
-        expand = expansion(mult = 0)
-      ) +
-      scale_y_continuous(
-        breaks = seq(-1, 1, 0.25),
-        labels = label_number(decimal.mark = ",", accuracy = 0.01)
-      ) +
-      coord_cartesian(
-        xlim = c(0.55, 3.45),
-        ylim = c(-1, 1),
-        clip = "off"
-      ) +
-      labs(
-        title = study_name_map[[study]],
-        x = NULL,
-        y = if (study == studies[[1]]) "Profilmittelwert" else NULL,
-        colour = NULL
-      ) +
-      theme_minimal(base_size = 18) +
-      theme(
-        panel.grid.minor = element_blank(),
-        panel.grid.major.x = element_blank(),
-        plot.title = element_text(face = "bold", hjust = 0.5, size = 16),
-        axis.text.x = element_text(face = "bold", size = 12, lineheight = 0.9),
-        axis.text.y = element_text(size = 12),
-        axis.title.y = element_text(size = 15),
-        legend.position = "bottom",
-        legend.box = "vertical",
-        legend.text = element_text(size = 10.5, lineheight = 0.9),
-        plot.margin = margin(8, 22, 8, 22)
-      ) +
-      guides(
-        colour = guide_legend(
-          ncol = 1,
-          override.aes = list(linewidth = line_width, size = point_size)
-        ),
-        size = "none"
-      )
-  }
-
-  panels <- map(studies, make_panel)
-  grid <- plot_grid(plotlist = panels, nrow = 1, align = "hv", axis = "tb")
-
-  ggdraw() +
-    draw_plot(grid, x = 0, y = 0, width = 1, height = 0.90) +
-    draw_label(
-      "Profilmittelwerte im Fallvergleich",
-      x = 0.02,
-      y = 0.992,
-      hjust = 0,
-      vjust = 1,
-      fontface = "bold",
-      size = 18
-    ) +
-    draw_label(
-      paste(
-        "Die Linien verbinden die drei Profilmittelwerte;",
-        "die Hinterlegung markiert die jeweils hypothesenrelevante Dimension."
-      ),
-      x = 0.02,
-      y = 0.952,
-      hjust = 0,
-      vjust = 1,
-      size = 14
-    )
-}
-
 variants <- tribble(
   ~variant, ~line_width, ~point_size, ~percent_size,
   "A_ausgangsnah", 1.35, 4.4, 3.4,
@@ -6314,9 +6083,10 @@ if (mode %in% c("final", "labels-deu")) {
   # Die drei separaten Panel-Legenden erzeugen beim Zusammenbau mit cowplot
   # Warnungen für verworfene Hilfs-Layer. Die zugrunde liegenden Paneldaten
   # wurden zuvor vollständig auf fehlende Werte geprüft.
+  alle_profilmittel <- map_dfr(studies, read_summary)
   suppressWarnings(
     save_png(
-      make_cross_case(line_width, point_size),
+      make_cross_case(alle_profilmittel, line_width, point_size),
       file.path(
         manuscript_dir,
         "cross_case_hypotheses",
@@ -6326,6 +6096,7 @@ if (mode %in% c("final", "labels-deu")) {
       height = 8.1
     )
   )
+  abb18_schreiben(alle_profilmittel, here("figures", "manuscript", "freigegeben"))
   message("  ✓ Fallvergleich")
 
   message("Finale Kapitel-08-Abbildungen gespeichert unter: ", manuscript_dir)

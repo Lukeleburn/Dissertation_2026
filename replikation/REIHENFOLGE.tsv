@@ -37,6 +37,7 @@ rq3-10	ja	–	skripte/05_RQ3_Profile_und_externe_Variablen.R	Parteigrafiken für
 rq3-11	ja	–	skripte/05_RQ3_Profile_und_externe_Variablen.R	HC1-Kovarianzen, Simulationen und Modelltabellen aus den historischen v2-Parametern für die neun demografisch gewichteten Maß-Land-Kombinationen erstellen.	rq3
 rq3-12	ja	–	skripte/05_RQ3_Profile_und_externe_Variablen.R	AP-Kontrollvarianten S0–S4 schätzen. S1 bildet die Hauptspezifikation, S1–S3 ergeben den Einkommensvergleich im Anhang.	rq3
 rq3-13	ja	–	skripte/05_RQ3_Profile_und_externe_Variablen.R	AP-Hauptmodell S1 in beiden Richtungen je Maß übernehmen und prüfen (07_03). Die drei AP-Hauptgrafiken und drei Einkommensgrafiken (07_04) erzeugen.	rq3
+rq3-druck-ap	ja	–	ablauf/druckgrafiken/ap_abbildungen.py	Abbildungen 22, 26 und 30 aus den Ergebnissen der AP-Hauptmodelle zeichnen	rq3
 rq3-14	ja	–	skripte/05_RQ3_Profile_und_externe_Variablen.R	15 modale Vergleichsmodelle zu Soziodemografie und Einstellungen mit den Fallmengen der Hauptanalyse berechnen.	rq3
 rq3-15	ja	–	skripte/05_RQ3_Profile_und_externe_Variablen.R	12 modale Vergleichsmodelle für die vier Parteivariablen berechnen.	rq3
 rq3-16	ja	–	skripte/05_RQ3_Profile_und_externe_Variablen.R	18 modale AP-Vergleichsmodelle berechnen.	rq3

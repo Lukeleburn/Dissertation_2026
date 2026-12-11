@@ -1,6 +1,6 @@
 # Die vielen Gesichter der Demokratie
 
-Online-Anhang und Replikationsmaterialien zur Dissertation von Lukas Brenner. Untersucht werden Demokratievorstellungen in Österreich (2017), Griechenland (2019) und Deutschland (2021). Die [Version 1.0](https://github.com/Lukeleburn/Dissertation_2026/releases/tag/v1.0) dokumentiert den Stand vom 3. Dezember 2026. Am 10. Dezember kamen zwei Auswertungen für den Druckanhang hinzu.
+Online-Anhang und Replikationsmaterialien zur Dissertation von Lukas Brenner. Untersucht werden Demokratievorstellungen in Österreich (2017), Griechenland (2019) und Deutschland (2021). Die [Version 1.0](https://github.com/Lukeleburn/Dissertation_2026/releases/tag/v1.0) dokumentiert den Stand vom 3. Dezember 2026. Am 10. Dezember kamen zwei Auswertungen für den Druckanhang hinzu. Der Stand vom 11. Dezember ergänzt die Replikation von sieben überarbeiteten Druckgrafiken.
 
 **[Online-Anhang als PDF öffnen](online-anhang/Online-Anhang_Die-vielen-Gesichter-der-Demokratie.pdf)** · [PDF herunterladen](online-anhang/Online-Anhang_Die-vielen-Gesichter-der-Demokratie.pdf?raw=true)
 
@@ -22,8 +22,12 @@ Der [Vergleich von Konstrukt- und Einzelitem-LPA](ergebnisse/anhang/item_lpa/) e
 
 Für die 45 Hauptmodelle in Kapitel 9 sind Schätzungen und Intervallgrenzen den Ergebnissen des modalen Verfahrens gegenübergestellt. Die Spalte `unit` nennt die jeweilige Maßeinheit. [Ergebnisse zu RQ3 als CSV](replikation/referenz/ergebnisse/alle_schaetzungen.csv)
 
+## Abbildungen der aktuellen Druckfassung nachzeichnen
+
+Ein eigener Grafiklauf erstellt die RILE-Verläufe der Parteien (Abb. 6, 8 und 10), die Profilmittelwerte im Ländervergleich (Abb. 18) und die drei Abbildungen zur affektiven Polarisierung (Abb. 22, 26 und 30). Dazu werden die Manifesto-Daten 2025a und die mitgelieferten aggregierten Ergebniswerte verwendet. Der Prüflauf der regulären Analyseschritte vom 11. Dezember bestätigte bei den sechs PDFs identische Zeichenbefehle, Texte, Maße und Bildpunkte bei 144 dpi. Für Abbildung 18 stimmen die PNG-Datei und die im Buch eingebetteten Bildpunkte überein. [Aufruf, Voraussetzungen und Datengrundlagen](replikation/README.md#sieben-druckgrafiken-vom-11-dezember-2026) · [Prüfbericht zu den sieben Abbildungen](replikation/referenz/ergebnisse/druckgrafiken_prueflauf_2026-12-11.tsv)
+
 ## Analysen replizieren
 
 Sechs R-Skripte führen vom Import der Befragungsdaten über die drei Forschungsfragen bis zu den Kontextanalysen. Der empfohlene Archivlauf verwendet die in der Arbeit ausgewählten LPA-Lösungen. Die drei Messmodelle sind mit ihren ungerundeten Parametern enthalten. Personenbezogene Analyseobjekte werden beim Lauf auf dem eigenen Rechner erzeugt. [Anleitung für die Replikation](replikation/README.md) · [Datensätze und Bezugsquellen](replikation/datenbezug/README.md) · [LPA-Messmodelle](replikation/modelle/README.md)
 
-Der Prüfstand nennt die verwendeten Datenversionen und die Ergebnisse des Vergleichs mit der Druckfassung. Die SHA-256-Liste ermöglicht einen Integritätscheck aller ausgelieferten Dateien. [Prüfstand der Druckfassung](replikation/referenz/druckfassung.json) · [Prüfsummen](PRUEFSUMMEN.sha256)
+Der Prüfstand vom 3. Dezember nennt die damaligen Datenversionen und die Ergebnisse des vollständigen Vergleichs für Version 1.0. Die SHA-256-Liste ermöglicht einen Integritätscheck aller ausgelieferten Dateien. [Prüfstand der Druckfassung](replikation/referenz/druckfassung.json) · [Prüfsummen](PRUEFSUMMEN.sha256)

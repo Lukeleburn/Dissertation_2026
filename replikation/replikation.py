@@ -147,9 +147,50 @@ def select_step(rows, step_id):
     sys.exit(f"Schritt in dieser Auswahl nicht vorhanden: {step_id}")
 
 
+def draw_and_check_figures(destination, manifesto=None, fonts=None):
+    """Zeichnet die sieben freigegebenen Druckgrafiken und prüft diesen Lauf."""
+    target = Path(destination).expanduser().resolve()
+    target.mkdir(parents=True, exist_ok=True)
+    scripts = ROOT / "ablauf" / "druckgrafiken"
+    references = ROOT / "referenz" / "ergebnisse" / "druckgrafiken_2026-12-11.tsv"
+    images = Path("figures/manuscript/freigegeben")
+    report = Path("pruefbericht.tsv")
+    with tempfile.TemporaryDirectory(prefix=".grafiklauf-", dir=target) as temp:
+        run = Path(temp)
+        output = run / images
+        output.mkdir(parents=True)
+        rile = ["Rscript", "--vanilla", str(scripts / "rile.R"), str(output)]
+        if manifesto:
+            rile.append(str(Path(manifesto).expanduser().resolve()))
+        subprocess.run(rile, cwd=ROOT, check=True)
+        subprocess.run(["Rscript", "--vanilla", str(scripts / "abb18_profilvergleich.R"),
+                        str(output)], cwd=ROOT, check=True)
+        ap = [sys.executable, str(scripts / "ap_abbildungen.py"),
+              "--daten", "referenz", "--ausgabe", str(output)]
+        if fonts:
+            ap.extend(["--schriftordner", str(Path(fonts).expanduser().resolve())])
+        subprocess.run(ap, cwd=ROOT, check=True)
+        test = subprocess.run([sys.executable, str(ROOT / "ablauf" / "druckabbildungen_pruefen.py"),
+                               "--lauf", str(run), "--referenz", str(references),
+                               "--ergebnis", str(run / report)], cwd=ROOT)
+        if not (run / report).is_file():
+            raise SystemExit(test.returncode or 1)
+        (target / images).mkdir(parents=True, exist_ok=True)
+        for figure in output.iterdir():
+            figure.replace(target / images / figure.name)
+        (run / report).replace(target / report)
+        print(f"Abbildungen: {target / images}\nPrüfbericht: {target / report}", flush=True)
+        if test.returncode:
+            raise SystemExit(test.returncode)
+
+
 def main():
     parser = argparse.ArgumentParser(description=__doc__)
     commands = parser.add_subparsers(dest="command", required=True)
+    graphics = commands.add_parser("druckgrafiken", help="Sieben Grafiken der Druckfassung zeichnen und vergleichen")
+    graphics.add_argument("--ziel", required=True, help="Ausgabeordner für die sieben Grafiken und den Prüfbericht")
+    graphics.add_argument("--manifesto", help="Separat bezogene CSV 2025a; sonst Eingabe aus dem Paketpfad")
+    graphics.add_argument("--schriftordner", help="Ordner mit den installierten Arial-TTF-Dateien für die AP-Grafiken")
     commands.add_parser("pruefen", help="Prüfsummen und Syntax überprüfen")
     plan = commands.add_parser("plan", help="Schritte in der vorgesehenen Reihenfolge anzeigen")
     plan.add_argument("modus", choices=MODES)
@@ -166,7 +207,9 @@ def main():
     source = commands.add_parser("quelltext", help="Quelltext eines einzelnen R-Abschnitts ausgeben")
     source.add_argument("id")
     args = parser.parse_args()
-    if args.command == "pruefen":
+    if args.command == "druckgrafiken":
+        draw_and_check_figures(args.ziel, args.manifesto, args.schriftordner)
+    elif args.command == "pruefen":
         check_package()
     elif args.command == "plan":
         rows = steps(args.modus, args.baustein)

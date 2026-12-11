@@ -1,6 +1,29 @@
 # Analysen replizieren
 
-Der **Archivlauf** reproduziert die Berechnungen für die Druckfassung vom 3. Dezember 2026. Die Tabellen und ausgewählten Ergebnisdaten lassen sich auch direkt einsehen. [Materialübersicht](../README.md) · [Ergebnisdateien](../ergebnisse/README.md)
+Der **Archivlauf** reproduziert die Analysen aus den Rohdaten. Der Gesamtvergleich vom 3. Dezember 2026 dokumentiert Version 1.0. Die später ergänzten Anhangsanalysen und überarbeiteten Druckgrafiken sind unten mit Datum aufgeführt. Die Tabellen und ausgewählten Ergebnisdaten lassen sich auch direkt einsehen. [Materialübersicht](../README.md) · [Ergebnisdateien](../ergebnisse/README.md)
+
+## Sieben Druckgrafiken vom 11. Dezember 2026
+
+Der folgende Aufruf zeichnet ausschließlich die sieben überarbeiteten Abbildungen und prüft sie gemeinsam. Im Paketordner ausführen und den Beispielpfad durch den Speicherort der **Manifesto-Originaldatei 2025a** ersetzen. Liegt sie bereits unter `data/raw/CMP/MPDataset_MPDS2025a.csv` oder gibt es in der Arbeitskopie schon `data/processed/marpor/marpor_merged.rds`, kann `--manifesto` entfallen.
+
+```sh
+python3 -m pip install -r ablauf/requirements.txt
+python3 replikation.py druckgrafiken --ziel ../Druckgrafiken_2026-12-11 --manifesto /pfad/zu/MPDataset_MPDS2025a.csv
+```
+
+Der Aufruf benötigt weder das Manuskript noch die CSES-Befragungsdaten. Im Zielordner liegen die sechs PDFs und die PNG-Datei unter `figures/manuscript/freigegeben/`. Die Datei `pruefbericht.tsv` im Zielordner nennt das Vergleichsergebnis für jede Abbildung.
+
+| Abbildungen | Daten im separaten Grafiklauf | Herkunft im regulären Archivlauf |
+|---|---|---|
+| 6, 8, 10 · Links-Rechts-Positionen der Parteien in Österreich, Griechenland und Deutschland | Manifesto 2025a. Für jede Wahl werden die RILE-Werte der Parteien aus den Programmdaten gezeichnet. | `kontext-08` verwendet die aufbereiteten Manifesto-Daten. |
+| 18 · Profilmittelwerte im Ländervergleich | Zehn aggregierte Profilzeilen aus den drei Ländertabellen. [Profilmittelwerte](referenz/ergebnisse/abb18_profilmittelwerte.tsv) | `kontext-01` zeichnet aus den Profilmittelwerten, die Schritt `01.16` erzeugt. |
+| 22, 26, 30 · Affektive Polarisierung in Deutschland, Österreich und Griechenland | 51 aggregierte Punktschätzer mit 50- und 95-Prozent-Intervallen, Fallzahlen und Referenzprofilen. [AP-Schätzwerte](ablauf/druckgrafiken/ap_schaetzwerte.csv) | `rq3-druck-ap` liest die Schätzer und Diagnostik beider Modellrichtungen aus den von `rq3-13` erzeugten Dateien. |
+
+In einer vorbereiteten Archiv-Arbeitskopie lassen sich diese regulären Schritte mit `python3 replikation.py schritt kontext-08`, `python3 replikation.py schritt kontext-01` oder `python3 replikation.py schritt rq3-druck-ap` einzeln ausführen, sobald die jeweiligen Eingaben vorliegen.
+
+**System und Schriften.** Der Grafiklauf benötigt Python mit den Paketversionen aus `ablauf/requirements.txt` sowie R mit den dokumentierten Grafikpaketen, darunter tidyverse, cowplot, scales und ragg. Die RILE-Referenz wurde unter macOS mit Quartz und Helvetica erzeugt. Auf anderen Systemen verwendet der Code das PDF-Gerät von R mit Helvetica. Die AP-Referenz verwendet Arial in Regular, Bold und Italic. Einen lokalen TTF-Ordner kann man mit `--schriftordner` angeben. Ohne Arial kann der AP-Erzeuger eine installierte Liberation Sans verwenden. Andere Schriftdateien oder Grafikgeräte können zu abweichenden Buchstabenformen und Bildpunkten führen. [R-Paketversionen](ablauf/R_paketversionen.tsv) · [Python-Paketversionen](ablauf/requirements.txt)
+
+**Ergebnis der Prüfung.** Der verlinkte Bericht dokumentiert die sieben Ausgaben der regulären Analyseschritte. Der separate Grafiklauf mit den mitgelieferten Profil- und AP-Werten bestand dieselben sieben Vergleiche. Bei den sechs PDF-Grafiken stimmen Zeichenbefehle, Text, Seitengröße und sämtliche Bildpunkte bei 144 dpi mit der jeweiligen Abbildung in der aktuellen Druckfassung überein. Das PNG für Abbildung 18 ist zudem bytegleich mit der Quelldatei. Alle 4.800 × 2.430 Bildpunkte entsprechen dem Bild im Buch. Die Prüfung umfasst diese sieben Abbildungen. Der Bericht vom 3. Dezember dokumentiert den damaligen Gesamtbuchsatz separat. [Prüflauf vom 11. Dezember](referenz/ergebnisse/druckgrafiken_prueflauf_2026-12-11.tsv) · [Referenzwerte der Druckfassung](referenz/ergebnisse/druckgrafiken_2026-12-11.tsv)
 
 ## Ergänzungen zum Druckanhang vom 10. Dezember 2026
 
@@ -85,4 +108,4 @@ python3 replikation.py gesamt
 
 In einer separaten Probe der öffentlichen Fassung wurden die Analysedaten aus dem offiziellen CSES-Datensatz und der mitgelieferten Parteienzuordnung neu aufgebaut. Alle drei Fitdateien und Zuordnungsdateien waren bytegleich mit ihren Vorlagen. Auch die 45 neu geschätzten modalen Modelle reproduzierten ihre Ergebniswerte und Fallzahlen. Als Vergleich dienten die Hauptmodelle aus dem vollständigen Archivlauf. [Einzelheiten zur Folgeprüfung](referenz/oeffentliche_folgeprobe.json) · [Vergleich der Eingabedaten und Modelle](referenz/oeffentlicher_einstieg.tsv)
 
-Nach einem Archivlauf vergleicht `python3 ablauf/druckabbildungen_pruefen.py` die 40 erzeugten Druckabbildungen mit ihren Referenzen. Dieser zusätzliche Test benötigt `pypdfium2==5.13.0`. Die Seitenangaben in den beiden Verzeichnissen bezeichnen die physischen PDF-Seiten. [Druckabbildungen](referenz/ergebnisse/druckabbildungen.tsv) · [Drucktabellen](referenz/ergebnisse/drucktabellen.tsv)
+Für den historischen Vergleich mit Version 1.0 prüft `python3 ablauf/druckabbildungen_pruefen.py` ohne weitere Argumente die 40 damals berücksichtigten Druckabbildungen gegen die Referenzen vom 3. Dezember. Die Seitenangaben in den beiden Verzeichnissen bezeichnen die physischen PDF-Seiten. [Druckabbildungen](referenz/ergebnisse/druckabbildungen.tsv) · [Drucktabellen](referenz/ergebnisse/drucktabellen.tsv)
