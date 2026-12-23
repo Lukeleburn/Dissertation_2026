@@ -21,7 +21,9 @@ Für die **Swissplots** gibt `pct` den demografisch gewichteten Anteil einer Ant
 
 [Swissplots neu zeichnen und prüfen](../../replikation/README.md#swissplots-im-online-anhang)
 
-Bei den **Parteibewertungen** ist `mean` der profilbezogene Mittelwert auf der Skala von 0 bis 10. Das demografische Gewicht einer Person und ihre posteriore Wahrscheinlichkeit für das jeweilige Profil gehen gemeinsam in die Berechnung ein.
+Bei den **Parteibewertungen** ist `mean` der profilbezogene Mittelwert auf der Skala von 0 bis 10. Die Spalte `assignment_method` unterscheidet zwei Berechnungen. Bei `hard` zählt eine Person mit ihrem demografischen Gewicht nur im wahrscheinlichsten Profil. Bei `posterior` wird dieses Gewicht mit der jeweiligen Profilwahrscheinlichkeit multipliziert. Die Zahl gültiger Bewertungen je Partei im Land ergibt sich aus der Summe von `n_unweighted` über die Profile für `hard`. Bei `posterior` kann jede Person zu mehreren Profilen beitragen. Die in den CSV-Dateien enthaltenen Intervallgrenzen werden in der deskriptiven Grafik nicht dargestellt.
+
+[Deutschland S11](parteibewertungen/S11.png) · [Österreich S17](parteibewertungen/S17.png) · [Griechenland S23](parteibewertungen/S23.png) · [Anleitung und Prüfung](../../replikation/README.md#parteibewertungen-im-online-anhang)
 
 Bei den **Fließdiagrammen** enthält jede Länderdatei die vier Teilbilder untereinander. Die Spalte `variable` unterscheidet sie. `weighted_count` gibt die gewichtete Häufigkeit für die Kombination aus Profil und Antwort an. Wer den Anteil eines Profils an einer Antwortkategorie berechnen möchte, teilt diesen Wert durch die Summe derselben Kategorie über alle Profile. Bei der Stärke der Parteinähe stammen die Häufigkeiten aus der modalen Zuordnung. Für die drei anderen Teilbilder werden die posterioren Wahrscheinlichkeiten verwendet. Dort wiederholt sich die Zahl der beitragenden Befragten (`n_contributing`) je Antwortkategorie über die Profile hinweg.
 

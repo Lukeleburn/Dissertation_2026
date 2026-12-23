@@ -2,6 +2,30 @@
 
 Der **Archivlauf** reproduziert die Analysen aus den Rohdaten. Der Gesamtvergleich vom 3. Dezember 2026 dokumentiert Version 1.0. Die später ergänzten Anhangsanalysen und überarbeiteten Druckgrafiken sind unten mit Datum aufgeführt. Die Tabellen und ausgewählten Ergebnisdaten lassen sich auch direkt einsehen. [Materialübersicht](../README.md) · [Ergebnisdateien](../ergebnisse/README.md)
 
+## Parteibewertungen im Online-Anhang
+
+S11 (Deutschland), S17 (Österreich) und S23 (Griechenland) vergleichen je Partei und Demokratieprofil zwei Mittelwerte von 0 bis 10. Der ausgefüllte Kreis steht für die harte Zuordnung zum wahrscheinlichsten Profil. Bei der offenen Raute zählt die Bewertung für jedes Profil anteilig gemäß der posterioren Zugehörigkeitswahrscheinlichkeit. Demografisches Gewicht und gültige Bewertungen je Partei sind in beiden Rechnungen dieselben. Die Fallzahl neben der Partei gibt die ungewichtete Zahl gültiger Angaben im Land an. Die Gegenüberstellung ist deskriptiv und zeigt keine Konfidenzintervalle.
+
+**Prüfung mit den mitgelieferten Länderdateien.** Im Paketordner die folgenden Befehle ausführen. Für den Export der PNGs wird zusätzlich `pdftoppm` aus Poppler benötigt. Die Referenz verwendet Arial unter macOS. Andere Schriften oder Grafikversionen können die Rasterung verändern.
+
+```sh
+python3 -m pip install -r ablauf/requirements.txt
+python3 online_anhang/parteibewertungen_pruefen.py --daten referenz --ziel ../Parteibewertungen --pdf ../online-anhang/Online-Anhang_Die-vielen-Gesichter-der-Demokratie.pdf
+```
+
+**Prüfung aus den Befragungsdaten.** In einer vorbereiteten Archivkopie die unten beschriebenen Schritte für die Swissplots bis einschließlich `rq3-01` ausführen. Danach genügen für die Parteibewertungen die folgenden zwei Aufrufe.
+
+```sh
+python3 replikation.py schritt rq3-05
+python3 online_anhang/parteibewertungen_pruefen.py
+```
+
+Das Skript liest pro Land die Tabelle `03_party_likes_all_assignment_methods.csv` aus `demographic_weighted/tables/`. Die Einzelgrafiken und der Prüfbericht entstehen unter `outputs/online_anhang/parteibewertungen/`. Im vollständigen Archivlauf zeichnet `online-pdf` die Grafiken unmittelbar als Vektorgrafiken. Mit `--pdf` lässt sich zusätzlich das Gesamtdokument prüfen.
+
+Am 24. Dezember 2026 ergab der erneute Lauf von `rq3-05` mit den archivierten Messmodellen dieselben 126 Mittelwerte für die 63 Kombinationen aus Profil und Partei. Die drei PNG-Dateien stimmten byteweise überein. Auf den Seiten 12, 21 und 30 des erzeugten Online-Anhangs stimmten Text, Format und alle Bildpunkte bei 144 dpi mit der freigegebenen Fassung überein.
+
+[Referenzwerte der Parteibewertungen](referenz/ergebnisse/parteibewertungen_referenz.tsv) · [Prüfbericht](referenz/ergebnisse/parteibewertungen_prueflauf.tsv)
+
 ## Swissplots im Online-Anhang
 
 Die zwölf Abbildungen S7–S10, S13–S16 und S19–S22 enthalten jeweils drei Fragen zu politischen Einstellungen. Das Paket zeichnet sie mit Python nach [Paul Musgraves *swissplot* 0.7.1](https://github.com/profmusgrave/swissplot). Die stärksten Ausprägungen stehen an der gemeinsamen Linie. Die farbigen Prozentwerte fassen jeweils zwei Antwortstufen zusammen. Bei fünfstufigen Fragen zählt die separat dargestellte mittlere Kategorie zur Prozentbasis. *n* gibt die ungewichtete Zahl gültiger Antworten pro Frage und Profil an.

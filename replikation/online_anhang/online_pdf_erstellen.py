@@ -23,6 +23,7 @@ from reportlab.pdfbase.ttfonts import TTFont
 from reportlab.pdfgen.canvas import Canvas
 
 from flussdiagramme import FLOW_PARTS, draw_flow
+from parteibewertungen import NUMBERS as RATINGS, draw_ratings
 from verteilungsbalken import BAR_BLOCKS, draw_bars
 
 HERE = Path(__file__).resolve().parent
@@ -63,8 +64,8 @@ def figures():
     for r in legacy["figures"]:
         n = int(r["number"][1:])
         # S1–S6 kommen aus den neu gezeichneten archivierten LPA-Lösungen,
-        # Parteibewertungen aus RQ3. Balken und Flüsse zeichnen ihre Tabellen direkt.
-        path = None if n in BAR_BLOCKS or n in FLOW_NUMBERS else ROOT/f"outputs/online_anhang/grafiken/S{n}.png"
+        # Die deskriptiven Grafiken aus Kapitel 9 entstehen direkt aus den Tabellen.
+        path = None if n in BAR_BLOCKS or n in FLOW_NUMBERS or n in RATINGS else ROOT/f"outputs/online_anhang/grafiken/S{n}.png"
         result.append(Figure(n, 0 if n <= 6 else 1, r["study"], r["caption"], path))
     assert [r.num for r in result] == list(range(1,25))
     for study, land in COUNTRIES.items():
@@ -123,7 +124,7 @@ def rule(c, x, y, end):
 
 def paragraph(c, x, y, value, width, size=10.5, leading=15, font="Sans", color=INK):
     line = ""
-    for word in value.split():
+    for word in value.replace(" %", "\u00a0%").split(" "):
         candidate = (line + " " + word).strip()
         if line and stringWidth(candidate, font, size) > width:
             text(c, x, y, line, size, font, color)
@@ -185,12 +186,14 @@ def cover(c, items, starts, notes_start, links):
             xpos = link_row(xpos, y, land+" "+range_text(group), starts[group[0].num], size=9)
         assert xpos-15 <= w-x
         if g == 1:
-            y -= 18
-            text(c, x+77, y, "Fließdiagramme", 9, color=SUB)
-            xpos = x+161
-            for num in FLOW_NUMBERS:
-                land = COUNTRIES[next(r.study for r in subset if r.num == num)].split()[0]
-                xpos = link_row(xpos, y, f"{land} S{num}", starts[num], size=9)
+            for label, numbers in (("Parteibewertungen", RATINGS), ("Fließdiagramme", FLOW_NUMBERS)):
+                y -= 18
+                text(c, x+77, y, label, 9, color=SUB)
+                xpos = x+178
+                for num in numbers:
+                    land = COUNTRIES[next(r.study for r in subset if r.num == num)].split()[0]
+                    xpos = link_row(xpos, y, f"{land} S{num}", starts[num], size=9)
+                assert xpos-15 <= w-x
         y -= 21
 
     rule(c, x, y+5, w-x)
@@ -273,6 +276,11 @@ def draw_figure(c, r, page, part, starts, links, *, aggregates=None):
         size = landscape(A4)
         c.setPageSize(size)
         for rect, target in draw_bars(c, r.study, BAR_BLOCKS[r.num], aggregates=aggregates):
+            links.append((page, rect, starts[target]))
+    elif r.num in RATINGS:
+        size = landscape(A4)
+        assert RATINGS[r.num] == r.study
+        for rect, target in draw_ratings(c, r.study, aggregates=aggregates):
             links.append((page, rect, starts[target]))
     elif r.num in FLOW_NUMBERS or r.num == 55:
         size = landscape(A4) if r.num in FLOW_NUMBERS else A4

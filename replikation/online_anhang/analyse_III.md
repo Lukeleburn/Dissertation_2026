@@ -2,7 +2,7 @@
 
 [Zur Übersicht](../../README.md)
 
-Die folgenden Abbildungen ergänzen die modellbasierten Ergebnisse aus Analyse III (Kapitel 9) um deskriptive Verteilungen. Die Prozentwerte sind demografisch gewichtet.
+Die folgenden Abbildungen ergänzen die modellbasierten Ergebnisse aus Analyse III (Kapitel 9) um deskriptive Verteilungen. Die Prozentwerte und Mittelwerte sind demografisch gewichtet. Die Abbildungen S11, S17 und S23 vergleichen die mittleren Parteibewertungen auf einer Skala von 0 bis 10. Bei harter Zuordnung zählt jede gültige Bewertung nur für das wahrscheinlichste Profil der befragten Person. Bei posteriorer Gewichtung geht sie entsprechend den Zugehörigkeitswahrscheinlichkeiten anteilig in alle Profile ein.
 
 Die Abbildungen S7–S10, S13–S16 und S19–S22 zeigen für jede Frage, wie sich die gültigen Antworten innerhalb der Demokratieprofile verteilen. Jede Person zählt zu dem Profil, dem sie mit der höchsten Wahrscheinlichkeit angehört. Die Spalte *n* gibt die ungewichtete Zahl der gültigen Antworten je Frage und Profil an. Die Fragen und Aussagen sind sinngemäß wiedergegeben.
 
@@ -14,7 +14,7 @@ Die Alluvialdiagramme ergänzen diese Perspektive um die Verteilung parteibezoge
 
 ### Politische Einstellungen
 
-Die vier folgenden Abbildungen dokumentieren die Antwortverteilungen für politische Involviertheit, systembezogene Einstellungen, Policy-Einstellungen und Nativismus. Die Verteilungen zeigen einen konsistenten Gegensatz zwischen den anti-populistischen Pragmatikern und den exklusionistisch neigenden Populisten. Erstere weisen häufiger ein hohes politisches Interesse (94,3 % gegenüber 76,5 %), eine aufmerksame politische Mediennutzung (88,3 % gegenüber 65,8 %) und interne politische Wirksamkeit (56,1 % gegenüber 30,0 %) auf. Besonders deutlich sind die Abstände bei der Zufriedenheit mit der Demokratie (93,2 % gegenüber 30,4 %) und der positiven Bewertung der Regierungsleistung (82,2 % gegenüber 32,3 %). Umgekehrt stimmen exklusionistisch neigende Populisten häufiger der Aussage zu, Einwanderung erhöhe die Kriminalität (58,4 % gegenüber 13,8 %), und bewerten im Land geborene Großeltern häufiger als wichtig für nationale Zugehörigkeit (31,7 % gegenüber 10,8 %). Die Beherrschung der Landessprache wird dagegen profilübergreifend von mehr als 94 % als wichtig eingestuft und differenziert die Profile kaum.
+Die vier folgenden Abbildungen dokumentieren die Antwortverteilungen für politische Involviertheit, systembezogene Einstellungen, Policy-Einstellungen und Nativismus. Die Verteilungen zeigen einen konsistenten Gegensatz zwischen den anti-populistischen Pragmatikern und den exklusionistisch geneigten Populisten. Erstere weisen häufiger ein hohes politisches Interesse (94,3 % gegenüber 76,5 %), eine aufmerksame politische Mediennutzung (88,3 % gegenüber 65,8 %) und interne politische Wirksamkeit (56,1 % gegenüber 30,0 %) auf. Besonders deutlich sind die Abstände bei der Zufriedenheit mit der Demokratie (93,2 % gegenüber 30,4 %) und der positiven Bewertung der Regierungsleistung (82,2 % gegenüber 32,3 %). Umgekehrt stimmen exklusionistisch geneigte Populisten häufiger der Aussage zu, Einwanderung erhöhe die Kriminalität (58,4 % gegenüber 13,8 %), und bewerten im Land geborene Großeltern häufiger als wichtig für nationale Zugehörigkeit (31,7 % gegenüber 10,8 %). Die Beherrschung der Landessprache wird dagegen profilübergreifend von mehr als 94 % als wichtig eingestuft und differenziert die Profile kaum.
 
 <a id="s7"></a>
 
@@ -34,7 +34,7 @@ Die vier folgenden Abbildungen dokumentieren die Antwortverteilungen für politi
 
 ### Parteibewertungen, Parteibindung und Wahlverhalten
 
-[Online-Abbildung S11](#s11) zeigt die posterior gewichteten mittleren Parteibewertungen auf der Skala von 0 bis 10. Die anti-populistischen Pragmatiker bewerten insbesondere SPD, Grüne und CDU positiver, während die exklusionistisch neigenden Populisten diese Parteien zurückhaltender beurteilen. Die AfD erreicht auch bei Letzteren nur einen niedrigen Mittelwert, wird von ihnen aber klar besser bewertet als von den beiden anderen Profilen.
+Die anti-populistischen Pragmatiker bewerten SPD und Grüne nahezu gleich positiv ([Online-Abbildung S11](#s11)). Bei harter Zuordnung liegen die Grünen knapp vorn, bei posteriorer Gewichtung die SPD. Die exklusionistisch geneigten Populisten bewerten die AfD positiver als die beiden anderen Gruppen. Der Mittelwert bleibt mit 2,97 Punkten bei harter Zuordnung und 2,76 Punkten bei posteriorer Gewichtung niedrig.
 
 <a id="s11"></a>
 
@@ -44,7 +44,7 @@ Die vier folgenden Abbildungen dokumentieren die Antwortverteilungen für politi
 
 #### Online-Abbildung S12: Deskriptive Verteilungen von Parteinähe, Stärke der Parteinähe, Wahlbeteiligung und Parteiwechsel nach Demokratieprofilen in Deutschland (2021), demographisch gewichtet
 
-Die folgenden Abbildungen zeigen die deskriptiven Verteilungen der Profile hinsichtlich wichtiger Variablen des politischen Verhaltens. Es zeigt sich, dass 61,6 % keiner Partei nahestehen und 38,4 % mindestens eine Parteinähe angeben. Unter den Personen mit Parteinähe bezeichnet sich die Mehrheit als »ziemlich nahe« (55,9 %), 37,9 % als »sehr nahe« und 6,2 % als »nicht sehr nahe«. Die selbst berichtete Wahlbeteiligung liegt bei 93,9 %; unter den wenigen Nichtwählenden sind die exklusionistisch neigenden Populisten mit 53,1 % deutlich überrepräsentiert. Bei gültigen Angaben zur aktuellen und vorherigen Wahl berichten 56,4 % eine Wahl derselben Partei und 43,6 % einen Parteiwechsel. Die Profilzusammensetzung unterscheidet sich zwischen beiden Gruppen nur geringfügig.
+Die folgenden Abbildungen zeigen die deskriptiven Verteilungen der Profile hinsichtlich wichtiger Variablen des politischen Verhaltens. Es zeigt sich, dass 61,6 % keiner Partei nahestehen und 38,4 % mindestens eine Parteinähe angeben. Unter den Personen mit Parteinähe bezeichnet sich die Mehrheit als »ziemlich nahe« (55,9 %), 37,9 % als »sehr nahe« und 6,2 % als »nicht sehr nahe«. Die selbst berichtete Wahlbeteiligung liegt bei 93,9 %; unter den wenigen Nichtwählenden sind die exklusionistisch geneigten Populisten mit 53,1 % deutlich überrepräsentiert. Bei gültigen Angaben zur aktuellen und vorherigen Wahl berichten 56,4 % eine Wahl derselben Partei und 43,6 % einen Parteiwechsel. Die Profilzusammensetzung unterscheidet sich zwischen beiden Gruppen nur geringfügig.
 
 ## Österreich 2017
 
@@ -70,7 +70,7 @@ Die vier folgenden Abbildungen berichten wiederum die prozentualen Antwortvertei
 
 ### Parteibewertungen, Parteibindung und Wahlverhalten
 
-[Online-Abbildung S17](#s17) zeigt, dass die anti-elitären und exklusionistischen Minimalpragmatiker ÖVP und FPÖ besonders positiv und die Grünen besonders negativ bewerten. Die anti-anti-elitären Minimalpragmatiker weisen demgegenüber hohe Bewertungen für ÖVP und SPÖ auf, während die anti-exklusionistischen Minimalpragmatiker SPÖ, Grüne und Liste Pilz vergleichsweise positiv beurteilen.
+Die anti-elitären und exklusionistischen Minimalpragmatiker bewerten ÖVP und FPÖ in beiden Auswertungen am besten ([Online-Abbildung S17](#s17)). Die anti-exklusionistischen Minimalpragmatiker bewerten die SPÖ am besten und die FPÖ am schlechtesten. Bei der FPÖ fällt der Unterschied zwischen den Verfahren besonders deutlich aus. Sie erhält in diesem Profil bei harter Zuordnung 1,06 Punkte, bei posteriorer Gewichtung 1,84.
 
 <a id="s17"></a>
 
@@ -106,7 +106,7 @@ Die vier folgenden Abbildungen zeigen die prozentualen Antwortverteilungen inner
 
 ### Parteibewertungen, Parteibindung und Wahlverhalten
 
-Bei den Parteibewertungen heben sich die Pragmatisten durch eine besonders positive Bewertung der ND und eine deutliche Distanz zu den radikalen Parteien ab. Die populistisch geneigte Grauzone beurteilt ND und SYRIZA ähnlich, während die exklusionistisch geneigten und anti-pragmatischen Populisten alle Parteien vergleichsweise niedrig bewerten. Ihre relativ höchsten Werte entfallen auf SYRIZA und ND; zugleich fällt ihre Bewertung der KKE höher aus als bei den Pragmatisten.
+Die Pragmatisten bewerten die ND in beiden Auswertungen mit Abstand am besten ([Online-Abbildung S23](#s23)). Bei harter Zuordnung erhält sie im Mittel 6,71 Punkte, bei posteriorer Gewichtung 6,54. In der populistisch geneigten Grauzone liegen ND und SYRIZA nahe beieinander. Die exklusionistisch geneigten und anti-pragmatischen Populisten bewerten alle Parteien eher negativ. Die höchsten Mittelwerte erreichen hier SYRIZA und ND.
 
 <a id="s23"></a>
 

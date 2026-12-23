@@ -57,6 +57,6 @@ grafik-theorie	ja	–	skripte/06_Kontextanalysen_und_Abbildungen.R	Theoriegrafik
 grafik-druckanhang	ja	–	skripte/06_Kontextanalysen_und_Abbildungen.R	Die sechs analytischen Vektorabbildungen im gedruckten Anhang aus den Ergebnistabellen von RQ1 und RQ2 setzen.	kontext
 grafik-vdem-druck	ja	–	skripte/06_Kontextanalysen_und_Abbildungen.R	Die drei V-Dem-Übersichten von Kapitel 4 im ursprünglichen Druckexport setzen.	kontext
 grafik-kontext	ja	–	ablauf/kontextgrafiken_uebernehmen.py	Druckfertige Kontextgrafiken aus der Parteianalyse an die vier Manuskriptpfade übernehmen.	kontext
-grafik-online	ja	–	ablauf/online_grafiken.R	Die Online-Grafiken zu Profilen, Parteibewertungen und Parteikontrasten im jeweiligen Publikationslayout aus den aktuellen Ergebnistabellen zeichnen.	online
-online-pdf	ja	–	online_anhang/online_pdf_erstellen.py	Aktuellen Online-Anhang S1–S58 aus den Replikationsausgaben erzeugen.	online
+grafik-online	ja	–	ablauf/online_grafiken.R	Die Online-Grafiken zu Profilen und Parteikontrasten im jeweiligen Publikationslayout aus den aktuellen Ergebnistabellen zeichnen.	online
+online-pdf	ja	–	online_anhang/online_pdf_erstellen.py	Online-Anhang S1–S58 aus den Replikationsausgaben erzeugen, einschließlich der Parteibewertungen aus rq3-05.	online
 drucktabellen	ja	–	drucktabellen/erstellen.py	Alle 27 Tabellen der Druckfassung als PDF und einzelne CSV-Dateien ausgeben.	druck
