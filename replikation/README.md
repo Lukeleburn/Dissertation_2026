@@ -2,6 +2,50 @@
 
 Der **Archivlauf** reproduziert die Analysen aus den Rohdaten. Der Gesamtvergleich vom 3. Dezember 2026 dokumentiert Version 1.0. Die später ergänzten Anhangsanalysen und überarbeiteten Druckgrafiken sind unten mit Datum aufgeführt. Die Tabellen und ausgewählten Ergebnisdaten lassen sich auch direkt einsehen. [Materialübersicht](../README.md) · [Ergebnisdateien](../ergebnisse/README.md)
 
+## Swissplots im Online-Anhang
+
+Die zwölf Abbildungen S7–S10, S13–S16 und S19–S22 enthalten jeweils drei Fragen zu politischen Einstellungen. Das Paket zeichnet sie mit Python nach [Paul Musgraves *swissplot* 0.7.1](https://github.com/profmusgrave/swissplot). Die stärksten Ausprägungen stehen an der gemeinsamen Linie. Die farbigen Prozentwerte fassen jeweils zwei Antwortstufen zusammen. Bei fünfstufigen Fragen zählt die separat dargestellte mittlere Kategorie zur Prozentbasis. *n* gibt die ungewichtete Zahl gültiger Antworten pro Frage und Profil an.
+
+### Grafikprobe aus den Länderdateien
+
+Im Paketordner ausführen. Für die reine Grafikprobe genügen die Python-Pakete, die drei aggregierten Länderdateien und `pdftoppm` aus Poppler. Die Prüfung umfasst die zwölf vollständigen Abbildungsseiten samt Überschrift und Seitenzahl sowie die einzeln erzeugten PNGs.
+
+```sh
+python3 -m pip install -r ablauf/requirements.txt
+python3 online_anhang/swissplots.py --daten referenz --ziel ../Swissplots
+```
+
+Der Zielordner enthält zwölf PNGs und `pruefbericht.tsv`. Das Programm prüft Seitentext, Seitenformat und sämtliche Bildpunkte bei 144 dpi. Bei den Einzelgrafiken vergleicht es zusätzlich die RGB-Bildpunkte bei 300 dpi und den SHA-256-Wert der PNG-Datei. Die Referenzen wurden unabhängig aus dem veröffentlichten Online-Anhang und den freigegebenen Einzelgrafiken gewonnen. Bei einer Abweichung gibt das Programm einen Fehler zurück. Der Bericht weist getrennt aus, ob sich die Bildpunkte oder nur die Dateibytes unterscheiden.
+
+Die PDF-Ausgabe verwendet Arial in den Schnitten Regular, Bold und Italic aus dem macOS- oder Windows-Schriftordner. Auf Systemen ohne diese Dateien greift sie auf Helvetica zurück, wodurch sich das Schriftbild ändern kann. Geprüft wurde mit Arial unter macOS, Poppler 26.11.0, pypdfium2 5.13.0 und ReportLab 4.4.9 sowie 4.4.10. Für die Erzeugung des vollständigen PDFs ist der PNG-Export optional.
+
+### Prüfung ab den Befragungsdaten
+
+Die folgenden Schritte bilden die Profile gemäß dem Archivlauf und erzeugen die gewichteten Anteile und ungewichteten Fallzahlen neu. Für diesen Ausschnitt genügen die CSES-Eingaben. Die vollständige R-Umgebung ist weiter unten dokumentiert.
+
+```sh
+python3 replikation.py arbeitskopie archiv ../../Lauf_Swissplots
+cd ../../Lauf_Swissplots
+python3 datenbezug/beziehen.py --gruppe cses
+python3 datenbezug/beziehen.py --pruefen --gruppe cses
+python3 replikation.py schritt 01.01
+python3 replikation.py schritt 01.02
+python3 replikation.py schritt 01.05
+python3 replikation.py schritt lpa-rekonstruieren
+python3 replikation.py schritt lpa-archiv
+python3 replikation.py schritt rq3-01
+python3 replikation.py schritt rq3-04 nur-tabellen
+python3 online_anhang/swissplots.py
+```
+
+Die Option `nur-tabellen` überspringt die älteren R-Grafiken. Die Swissplots entstehen aus den Tabellen desselben Schritts und liegen unter `outputs/online_anhang/swissplots/`. Im vollständigen Archivlauf zeichnet `online-pdf` die Swissplots direkt als Vektorgrafiken. Wer die zwölf Seiten des vollständigen Laufs prüfen möchte, führt danach `python3 online_anhang/swissplots.py --pdf online_anhang/Online-Anhang_Die-vielen-Gesichter-der-Demokratie.pdf` aus.
+
+**Ergebnis der Swissplot-Prüfung vom 24. Dezember 2026.** Für alle 4.903 Personen in den drei Profillösungen wurden die Zuordnungen aus den aufbereiteten CSES-Daten rekonstruiert. Die drei Zuordnungsdateien und die sechs Tabellen zu den gewichteten und ungewichteten Anteilen sind bytegleich mit den Eingaben des freigegebenen Anhangs. Alle 120 Fallzahlen je Frage und Profil stimmen überein. Sowohl der Datenlauf als auch die Grafikprobe aus den aggregierten Dateien reproduzierten alle zwölf PNGs bytegenau.
+
+Der zusätzliche Test im 74-seitigen Anhang ergab identische Seitenformate, PDF-Zeichenbefehle, Texte und Bildpunkte bei 144 dpi für die zwölf Swissplot-Seiten 8–11, 17–20 und 26–29. Für die übrigen Seiten wurden vorhandene Ergebnisse des Archivlaufs verwendet. Auf Seite 35 (S25, deutsche Parteikontraste) bleibt die bekannte grafische Abweichung gegenüber dem freigegebenen PDF bestehen.
+
+[Referenzwerte der Swissplots](referenz/ergebnisse/swissplots_referenz.tsv) · [Prüfung aus den Befragungsdaten](referenz/ergebnisse/swissplots_prueflauf.tsv)
+
 ## Sieben Druckgrafiken vom 11. Dezember 2026
 
 Der folgende Aufruf zeichnet ausschließlich die sieben überarbeiteten Abbildungen und prüft sie gemeinsam. Im Paketordner ausführen und den Beispielpfad durch den Speicherort der **Manifesto-Originaldatei 2025a** ersetzen. Liegt sie bereits unter `data/raw/CMP/MPDataset_MPDS2025a.csv` oder gibt es in der Arbeitskopie schon `data/processed/marpor/marpor_merged.rds`, kann `--manifesto` entfallen.
@@ -104,7 +148,7 @@ python3 replikation.py gesamt
 | Drucktabellen und Abbildungen | Alle 26 Tabellen und 40 Abbildungen stimmen überein. Ein erneuter Buchsatz mit den geprüften Ergebnissen ergab auf allen 297 Seiten identische Texte, Zeichenbefehle und Rasterungen bei 144 dpi. [Prüfprotokoll](referenz/druckfassung.json) |
 | RQ3 | 835 Ergebniszeilen für 45 Hauptmodelle und ihre 45 modalen Vergleiche. Im vollständigen Archivlauf stimmten alle 5.010 Schätzwerte und Intervallgrenzen überein. Der Schritt `rq3-abgleich` schreibt den eigenen Vergleich nach `outputs/pruefung/rq3_abweichungen.tsv`. [Referenzwerte](referenz/ergebnisse/alle_schaetzungen.csv) |
 | Affektive Polarisierung | Die HC1-Berechnung der Hauptmodelle setzt an den archivierten 18 Parametervektoren an. Die Parameter und ihre Herkunft stehen als Eingabe zur Verfügung. [AP-Parameter](referenz/ap_v2_parameter.tsv) |
-| Online-Anhang | Für alle 58 Einträge stimmen die zugrunde liegenden Daten. Bei 144 dpi stimmen 73 von 74 Seiten pixelgenau überein. In S25 zur Parteinähe und Repräsentation in Deutschland weichen 0,415 % der Pixel der Ausgangsgrafik ab. Alle 32 Kontraste, ihre Intervalle und die Beschriftungen stimmen überein. [Vergleichs-PDF](../online-anhang/Online-Anhang_Die-vielen-Gesichter-der-Demokratie.pdf) |
+| Online-Anhang | Für alle 58 Einträge stimmen die zugrunde liegenden Daten. Bei 144 dpi stimmen 73 von 74 Seiten pixelgenau überein. In S25 zur Parteinähe und Repräsentation in Deutschland weichen 0,415 % der Pixel der Ausgangsgrafik ab. Alle 32 Kontraste, ihre Intervalle und die Beschriftungen stimmen überein. [Vergleichs-PDF vom 3. Dezember](https://github.com/Lukeleburn/Dissertation_2026/blob/v1.0/online-anhang/Online-Anhang_Die-vielen-Gesichter-der-Demokratie.pdf) |
 
 In einer separaten Probe der öffentlichen Fassung wurden die Analysedaten aus dem offiziellen CSES-Datensatz und der mitgelieferten Parteienzuordnung neu aufgebaut. Alle drei Fitdateien und Zuordnungsdateien waren bytegleich mit ihren Vorlagen. Auch die 45 neu geschätzten modalen Modelle reproduzierten ihre Ergebniswerte und Fallzahlen. Als Vergleich dienten die Hauptmodelle aus dem vollständigen Archivlauf. [Einzelheiten zur Folgeprüfung](referenz/oeffentliche_folgeprobe.json) · [Vergleich der Eingabedaten und Modelle](referenz/oeffentlicher_einstieg.tsv)
 

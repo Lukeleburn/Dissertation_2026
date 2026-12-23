@@ -23,7 +23,7 @@ from reportlab.pdfbase.ttfonts import TTFont
 from reportlab.pdfgen.canvas import Canvas
 
 from flussdiagramme import FLOW_PARTS, draw_flow
-from verteilungsbalken import draw_bars
+from verteilungsbalken import BAR_BLOCKS, draw_bars
 
 HERE = Path(__file__).resolve().parent
 ROOT = HERE.parent
@@ -38,7 +38,6 @@ GROUPS = ["Profilwahrscheinlichkeiten und Profilräume", "Deskriptive Verteilung
 GROUPS.append("Affektive Polarisierung und Haushaltseinkommen")
 AP_DIR = ROOT / "figures/manuscript/plots/07_01_affective_polarization_all_cases_v4_EDU3_HC1/income_robustness"
 SAMPLES = ROOT / "outputs/sensitivity/ap_income_2026-11-11/samples.csv"
-BAR_BLOCKS = {start+i: i+1 for start in (7, 13, 19) for i in range(4)}
 FLOW_NUMBERS = (12, 18, 24)
 NOTES = "Erläuterungen zu den Abbildungen S1–S24"
 INK, SUB, LINK, RULE = "#182b36", "#445b63", "#175e63", "#b9c8c8"
@@ -269,8 +268,13 @@ def draw_samples(c, r, top):
     paragraph(c, x, y, "Quelle: CSES Modul 5, eigene Berechnung.", w-2*x, 9, 14, color=SUB)
 
 
-def draw_figure(c, r, page, part, starts, links):
-    if r.num in FLOW_NUMBERS or r.num in BAR_BLOCKS or r.num == 55:
+def draw_figure(c, r, page, part, starts, links, *, aggregates=None):
+    if r.num in BAR_BLOCKS:
+        size = landscape(A4)
+        c.setPageSize(size)
+        for rect, target in draw_bars(c, r.study, BAR_BLOCKS[r.num], aggregates=aggregates):
+            links.append((page, rect, starts[target]))
+    elif r.num in FLOW_NUMBERS or r.num == 55:
         size = landscape(A4) if r.num in FLOW_NUMBERS else A4
         w, h = size
         c.setPageSize(size)
@@ -294,10 +298,7 @@ def draw_figure(c, r, page, part, starts, links):
                 xpos -= 18
         else:
             end = paragraph(c, 28, h-58, r.caption, w-56, 14, 18, "SansBold")
-            if r.num == 55:
-                draw_samples(c, r, end)
-            else:
-                draw_bars(c, r.study, BAR_BLOCKS[r.num], 28, 40, w-28, end-4)
+            draw_samples(c, r, end)
     elif r.source_page is None:
         with Image.open(r.file) as img:
             iw,ih=img.size

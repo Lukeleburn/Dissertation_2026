@@ -2,7 +2,13 @@
 
 [Zur Übersicht](../../README.md)
 
-Die folgenden Abbildungen ergänzen die modellbasierten Ergebnisse aus Analyse III (Kapitel 9) um deskriptive Verteilungen. Berichtet werden ausschließlich demographisch gewichtete Ergebnisse. In den gestapelten Balkendiagrammen summieren sich die Antwortkategorien innerhalb jedes Demokratieprofils und jedes Items auf 100 %. Sie zeigen damit, wie sich die Antworten innerhalb der Profile verteilen; Unterschiede in der Größe der Profile werden dabei nicht als Unterschiede in der Balkenlänge dargestellt. Die Alluvialdiagramme ergänzen diese Perspektive um die Verteilung parteibezogener Merkmale und zeigen für jede Antwortkategorie, wie sich die Befragten auf die Profile verteilen. Die vier Teilabbildungen je Land stehen im PDF auf eigenen Seiten. Die hier eingebetteten Originalgrafiken zeigen sie als Übersicht. Sämtliche Befunde in diesem Abschnitt sind deskriptiv und werden nicht als eigenständige Signifikanztests interpretiert.
+Die folgenden Abbildungen ergänzen die modellbasierten Ergebnisse aus Analyse III (Kapitel 9) um deskriptive Verteilungen. Die Prozentwerte sind demografisch gewichtet.
+
+Die Abbildungen S7–S10, S13–S16 und S19–S22 zeigen für jede Frage, wie sich die gültigen Antworten innerhalb der Demokratieprofile verteilen. Jede Person zählt zu dem Profil, dem sie mit der höchsten Wahrscheinlichkeit angehört. Die Spalte *n* gibt die ungewichtete Zahl der gültigen Antworten je Frage und Profil an. Die Fragen und Aussagen sind sinngemäß wiedergegeben.
+
+Die Darstellung folgt [Paul Musgraves *swissplot*](https://github.com/profmusgrave/swissplot). An der senkrechten Linie liegen die beiden stärksten Ausprägungen, etwa vollständige Ablehnung und vollständige Zustimmung. Die farbigen Prozentwerte an den Balkenenden fassen jeweils zwei Antwortstufen zusammen. Bei fünf Antwortstufen zeigt ein eigener grauer Balken die mittlere Antwort. Zusammen ergeben die Anteile je Zeile rund 100 Prozent.
+
+Die Alluvialdiagramme ergänzen diese Perspektive um die Verteilung parteibezogener Merkmale und zeigen für jede Antwortkategorie, wie sich die Befragten auf die Profile verteilen. Die vier Teilabbildungen je Land stehen im PDF auf eigenen Seiten. Sämtliche Befunde in diesem Abschnitt sind deskriptiv und werden nicht als eigenständige Signifikanztests interpretiert.
 
 ## Deutschland 2021
 

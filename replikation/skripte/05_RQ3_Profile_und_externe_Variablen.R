@@ -4898,6 +4898,13 @@ for (study in studies) {
 
   cat(sprintf("--- %s ---\n", study))
 
+  # Die Gesamtgröße dient nur der Kontrolle von n je Frage. So ist für eine
+  # einzelne Grafikprobe kein erneuter Vergleich aller LPA-Kandidaten nötig.
+  profile_n <- df %>%
+    filter(election_study_id == study, !is.na(lpa_class_label)) %>%
+    count(class_label = lpa_class_label, name = "n")
+  write_csv(profile_n, file.path(TAB_ROOT, study, paste0("DESCRIPTIVES_", study, "_profil_n.csv")))
+
   for (wcfg in weight_config[[study]]) {
 
     w_key   <- wcfg$key
@@ -4927,6 +4934,8 @@ for (study in studies) {
       )
     )
     write_csv(pct_tbl, path_csv)
+    # Für die Swissplots genügen die Anteils- und Fallzahlentabellen.
+    if ("nur-tabellen" %in% commandArgs(trailingOnly = TRUE)) next
     cat(sprintf(
       "    ✓ CSV: %s\n",
       basename(path_csv)

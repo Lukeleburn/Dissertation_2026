@@ -4,7 +4,7 @@ Online-Anhang und Replikationsmaterialien zur Dissertation von Lukas Brenner. Un
 
 **[Online-Anhang als PDF öffnen](online-anhang/Online-Anhang_Die-vielen-Gesichter-der-Demokratie.pdf)** · [PDF herunterladen](online-anhang/Online-Anhang_Die-vielen-Gesichter-der-Demokratie.pdf?raw=true)
 
-Die S-Nummern entsprechen den Verweisen im Buch. Das verlinkte Inhaltsverzeichnis im PDF führt zu den einzelnen Abbildungen und zur Tabelle.
+Die S-Nummern entsprechen den Verweisen im Buch. Im aktuellen Anhang zeigen S7–S10, S13–S16 und S19–S22 die Antwortverteilungen als Swissplots. Über die Ländernamen lässt sich derselbe Fragenblock in den beiden anderen Ländern aufrufen. Die Seitenzahlen bleiben gegenüber Version 1.0 gleich. [Einzelgrafiken und Daten](ergebnisse/online/README.md) · [Anleitung zur Replikation](replikation/README.md#swissplots-im-online-anhang) · [Prüfbericht](replikation/referenz/ergebnisse/swissplots_prueflauf.tsv)
 
 | Nummern | Inhalt |
 |---|---|

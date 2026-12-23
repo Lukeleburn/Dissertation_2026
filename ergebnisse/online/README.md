@@ -10,7 +10,16 @@ Das [Verzeichnis nach S-Nummer](abbildungsdaten.tsv) führt von jedem Objekt im 
 | Durchschnittliche Parteibewertungen | [S11](Parteibewertungen_DEU_2021.csv) | [S17](Parteibewertungen_AUT_2017.csv) | [S23](Parteibewertungen_GRC_2019.csv) |
 | Parteinähe, Stärke der Parteinähe, Wahlbeteiligung und Parteiwechsel | [S12](Parteibindung_und_Wahl_DEU_2021.csv) | [S18](Parteibindung_und_Wahl_AUT_2017.csv) | [S24](Parteibindung_und_Wahl_GRC_2019.csv) |
 
-Bei den **Einstellungsbalken** gibt `pct` den demografisch gewichteten Anteil einer Antwortkategorie innerhalb des jeweiligen Profils und Items an. Die Kategorien ergeben zusammen 100 Prozent. Die ungewichteten Profilgrößen neben den Balken stehen in den Drucktabellen [14 für Deutschland](../drucktabellen/csv/tbl-lpa-posterior-deu.csv), [15 für Österreich](../drucktabellen/csv/tbl-lpa-posterior-aut.csv) und [13 für Griechenland](../drucktabellen/csv/tbl-lpa-posterior-grc.csv).
+Für die **Swissplots** gibt `pct` den demografisch gewichteten Anteil einer Antwortkategorie unter den gültigen Antworten je Profil und Frage an. Die Spalte `n_gueltig` enthält das ungewichtete *n* neben dem Balken. `n_profil` gibt die Gesamtzahl der Personen im Profil an. Beide Fallzahlen wiederholen sich je Antwortkategorie und dürfen daher nicht summiert werden. Unbesetzte Antwortstufen haben den Anteil null. Die vollständige Skala steht in `item_facet`.
+
+| Swissplots als PNG | Deutschland 2021 | Österreich 2017 | Griechenland 2019 |
+|---|---|---|---|
+| Politische Involviertheit | [S7](swissplots/S7.png) | [S13](swissplots/S13.png) | [S19](swissplots/S19.png) |
+| Einstellungen zum politischen System | [S8](swissplots/S8.png) | [S14](swissplots/S14.png) | [S20](swissplots/S20.png) |
+| Wirtschaft und Verteilung | [S9](swissplots/S9.png) | [S15](swissplots/S15.png) | [S21](swissplots/S21.png) |
+| Zuwanderung und nationale Zugehörigkeit | [S10](swissplots/S10.png) | [S16](swissplots/S16.png) | [S22](swissplots/S22.png) |
+
+[Swissplots neu zeichnen und prüfen](../../replikation/README.md#swissplots-im-online-anhang)
 
 Bei den **Parteibewertungen** ist `mean` der profilbezogene Mittelwert auf der Skala von 0 bis 10. Das demografische Gewicht einer Person und ihre posteriore Wahrscheinlichkeit für das jeweilige Profil gehen gemeinsam in die Berechnung ein.
 
